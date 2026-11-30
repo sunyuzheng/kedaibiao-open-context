@@ -1,0 +1,439 @@
+{
+  "courses": [
+    {
+      "id": "builders-effort",
+      "subject": "AI Builders",
+      "aliases": [
+        "AI Builders",
+        "AI Builder",
+        "AI buidler",
+        "AI buidlers"
+      ],
+      "facet": "duration",
+      "scope": "current",
+      "match_terms": [
+        "多久",
+        "多长时间",
+        "时间",
+        "时长",
+        "小时",
+        "分钟",
+        "要学多久",
+        "学时",
+        "how long",
+        "hours"
+      ],
+      "selector": [
+        "ai-builders-2027",
+        "主要是看视频还是读教材？一共要多少时间？",
+        "AI Builders以",
+        "sentence"
+      ]
+    },
+    {
+      "id": "architect-effort",
+      "subject": "AI Architect",
+      "aliases": [
+        "AI Architect"
+      ],
+      "facet": "duration",
+      "scope": "current",
+      "match_terms": [
+        "多久",
+        "多长时间",
+        "时间",
+        "时长",
+        "小时",
+        "分钟",
+        "要学多久",
+        "学时",
+        "how long",
+        "hours"
+      ],
+      "selector": [
+        "ai-builders-2027",
+        "主要是看视频还是读教材？一共要多少时间？",
+        "AI Architect围绕",
+        "sentence"
+      ]
+    },
+    {
+      "id": "coding-required",
+      "subject": "AI Coding",
+      "aliases": [
+        "AI Coding"
+      ],
+      "facet": "duration",
+      "scope": "current",
+      "match_terms": [
+        "多久",
+        "多长时间",
+        "时间",
+        "时长",
+        "小时",
+        "分钟",
+        "要学多久",
+        "学时",
+        "how long",
+        "hours",
+        "必修",
+        "选修",
+        "几节",
+        "几课",
+        "多少节",
+        "模块",
+        "主线",
+        "课纲",
+        "怎么学",
+        "学习路径",
+        "顺序",
+        "学习计划",
+        "课程安排",
+        "curriculum"
+      ],
+      "selector": [
+        "ai-builders-2027-curriculum",
+        "AI Coding",
+        "视频与图文",
+        "line"
+      ]
+    },
+    {
+      "id": "coding-optional",
+      "subject": "AI Coding",
+      "aliases": [
+        "AI Coding"
+      ],
+      "facet": "curriculum",
+      "scope": "current",
+      "match_terms": [
+        "必修",
+        "选修",
+        "几节",
+        "几课",
+        "多少节",
+        "模块",
+        "主线",
+        "课纲",
+        "怎么学",
+        "学习路径",
+        "顺序",
+        "学习计划",
+        "课程安排",
+        "curriculum",
+        "1.5"
+      ],
+      "selector": [
+        "ai-builders-2027-curriculum",
+        "AI时代的编程基础",
+        "1.5 ·",
+        "line"
+      ]
+    },
+    {
+      "id": "builders-modules",
+      "subject": "AI Builders",
+      "aliases": [
+        "AI Builders",
+        "AI Builder",
+        "AI buidler",
+        "AI buidlers"
+      ],
+      "facet": "curriculum",
+      "scope": "current",
+      "match_terms": [
+        "必修",
+        "选修",
+        "几节",
+        "几课",
+        "多少节",
+        "模块",
+        "主线",
+        "课纲",
+        "怎么学",
+        "学习路径",
+        "顺序",
+        "学习计划",
+        "课程安排",
+        "curriculum"
+      ],
+      "selector": [
+        "ai-builders-2027-curriculum",
+        "AI Builders",
+        "新版教材",
+        "line"
+      ]
+    },
+    {
+      "id": "plan-sequence",
+      "subject": "AI Builders 2027",
+      "aliases": [
+        "AI Builders 2027",
+        "Academy",
+        "超线性学院",
+        "完整计划",
+        "完整学习计划"
+      ],
+      "facet": "path",
+      "scope": "current",
+      "match_terms": [
+        "怎么学",
+        "顺序",
+        "学习路径",
+        "学习计划",
+        "先学",
+        "再学",
+        "入门",
+        "从哪",
+        "课程安排",
+        "怎么开始"
+      ],
+      "selector": [
+        "ai-builders-2027",
+        "三门课应该按什么顺序学？",
+        "按AI Coding",
+        "sentence"
+      ]
+    },
+    {
+      "id": "plan-access",
+      "subject": "AI Builders 2027",
+      "aliases": [
+        "AI Builders 2027",
+        "Academy",
+        "超线性学院",
+        "完整计划",
+        "完整学习计划"
+      ],
+      "facet": "access",
+      "scope": "current",
+      "match_terms": [
+        "终身",
+        "多久",
+        "会员",
+        "权益",
+        "包含",
+        "包括",
+        "单买",
+        "单独",
+        "能学",
+        "访问",
+        "有效期",
+        "购买",
+        "买",
+        "能看",
+        "保留",
+        "access"
+      ],
+      "selector": [
+        "stay-superlinear-membership",
+        "Stay Superlinear会员和AI Builders 2027，应该怎么选？",
+        "计划内",
+        "sentence"
+      ]
+    },
+    {
+      "id": "stay-access",
+      "subject": "Stay Superlinear",
+      "aliases": [
+        "Stay Superlinear",
+        "Stay会员",
+        "单独Stay",
+        "Stay"
+      ],
+      "facet": "access",
+      "scope": "current",
+      "match_terms": [
+        "终身",
+        "多久",
+        "会员",
+        "权益",
+        "包含",
+        "包括",
+        "单买",
+        "单独",
+        "能学",
+        "访问",
+        "有效期",
+        "购买",
+        "买",
+        "能看",
+        "保留",
+        "access"
+      ],
+      "selector": [
+        "stay-superlinear-membership",
+        "Stay Superlinear会员和AI Builders 2027，应该怎么选？",
+        "单独购买会员时",
+        "sentence"
+      ]
+    },
+    {
+      "id": "legacy-agentic",
+      "subject": "Agentic AI",
+      "aliases": [
+        "Agentic AI",
+        "老版Agentic"
+      ],
+      "facet": "access",
+      "scope": "legacy",
+      "match_terms": [
+        "终身",
+        "多久",
+        "会员",
+        "权益",
+        "包含",
+        "包括",
+        "单买",
+        "单独",
+        "能学",
+        "访问",
+        "有效期",
+        "购买",
+        "买",
+        "能看",
+        "保留",
+        "access",
+        "已购",
+        "老版",
+        "老学员",
+        "以前"
+      ],
+      "selector": [
+        "ai-builders-2027",
+        "三门课应该按什么顺序学？",
+        "原来的选修课",
+        "sentence"
+      ]
+    }
+  ],
+  "career": {
+    "Cornell University": {
+      "id": "yuzheng-cornell",
+      "subject": "立正",
+      "aliases": [
+        "立正",
+        "孙煜征",
+        "课代表立正",
+        "Yuzheng Sun"
+      ],
+      "facet": "education",
+      "match_terms": [
+        "学历",
+        "博士",
+        "专业",
+        "毕业",
+        "学位",
+        "康奈尔",
+        "Cornell"
+      ]
+    },
+    "Amazon": {
+      "id": "yuzheng-amazon",
+      "subject": "立正",
+      "aliases": [
+        "立正",
+        "孙煜征",
+        "课代表立正",
+        "Yuzheng Sun"
+      ],
+      "facet": "career",
+      "match_terms": [
+        "Amazon",
+        "亚马逊",
+        "履历",
+        "职业经历",
+        "工作经历",
+        "任职经历",
+        "工作过",
+        "哪些公司"
+      ]
+    },
+    "Meta": {
+      "id": "yuzheng-meta",
+      "subject": "立正",
+      "aliases": [
+        "立正",
+        "孙煜征",
+        "课代表立正",
+        "Yuzheng Sun"
+      ],
+      "facet": "career",
+      "match_terms": [
+        "Meta",
+        "Facebook",
+        "脸书",
+        "履历",
+        "职业经历",
+        "工作经历",
+        "任职经历",
+        "工作过",
+        "哪些公司"
+      ]
+    },
+    "Tencent IEG": {
+      "id": "yuzheng-tencent",
+      "subject": "立正",
+      "aliases": [
+        "立正",
+        "孙煜征",
+        "课代表立正",
+        "Yuzheng Sun"
+      ],
+      "facet": "career",
+      "match_terms": [
+        "腾讯",
+        "IEG",
+        "Tencent",
+        "履历",
+        "职业经历",
+        "工作经历",
+        "任职经历",
+        "工作过",
+        "哪些公司"
+      ]
+    },
+    "Statsig": {
+      "id": "yuzheng-statsig",
+      "subject": "立正",
+      "aliases": [
+        "立正",
+        "孙煜征",
+        "课代表立正",
+        "Yuzheng Sun"
+      ],
+      "facet": "career",
+      "match_terms": [
+        "Statsig",
+        "OpenAI",
+        "收购",
+        "布道师",
+        "履历",
+        "职业经历",
+        "工作经历",
+        "任职经历",
+        "工作过",
+        "哪些公司"
+      ]
+    },
+    "Superlinear Academy": {
+      "id": "yuzheng-academy",
+      "subject": "立正",
+      "aliases": [
+        "立正",
+        "孙煜征",
+        "课代表立正",
+        "Yuzheng Sun"
+      ],
+      "facet": "affiliation",
+      "match_terms": [
+        "创办",
+        "创始人",
+        "超线性",
+        "Superlinear",
+        "现在做什么",
+        "目前做什么"
+      ]
+    }
+  }
+}

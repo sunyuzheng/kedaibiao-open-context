@@ -22,8 +22,42 @@ SPDX-License-Identifier = "MIT"
 [[annotations]]
 path = [
   "INDEX.md",
-  "catalog/**",
-  "config/**",
+  "catalog/blog-posts.jsonl",
+  "catalog/book-chapters.jsonl",
+  "catalog/community-comments.jsonl",
+  "catalog/community-posts.jsonl",
+  "catalog/conversation-excerpts.jsonl",
+  "catalog/course-lessons.jsonl",
+  "catalog/course-pages.jsonl",
+  "catalog/english-community.jsonl",
+  "catalog/english-translations.jsonl",
+  "catalog/guest-appearances.jsonl",
+  "catalog/guest-articles.json",
+  "catalog/guest-names.json",
+  "catalog/guests.json",
+  "catalog/knowledge-bank.jsonl",
+  "catalog/profile-records.jsonl",
+  "catalog/videos.jsonl",
+  "config/attribution-overrides.json",
+  "config/audio-speaker-policy.json",
+  "config/chinese-editions-policy.json",
+  "config/community-comment-policy.json",
+  "config/community-comment-review.json",
+  "config/course-pages-policy.json",
+  "config/current-fact-routes.json",
+  "config/english-source-policy.json",
+  "config/member-course-policy.json",
+  "config/member-solo-review.json",
+  "config/member-video-policy.json",
+  "config/public-dialogue-policy.json",
+  "config/raw-turn-attribution-policy.json",
+  "config/release-snapshot.json",
+  "config/source-section-layers.json",
+  "config/speaker-names.json",
+  "config/values-conversations-policy.json",
+  "config/video-rights-overrides.json",
+  "config/video-transcript-allowlist.txt",
+  "config/zhenbenshi-course-map.json",
   "index/**",
   "release-manifest.json",
 ]
@@ -970,6 +1004,8 @@ SPDX-License-Identifier = "LicenseRef-Lizheng-Reference-Use-1.0"
 
 [[annotations]]
 path = [
+  "catalog/current-facts.json",
+  "config/public-career-snapshot.json",
   "corpus/dialogues/dialogue-circle-37189118.json",
   "corpus/dialogues/dialogue-circle-37265013.json",
   "corpus/dialogues/dialogue-circle-37700632.json",
@@ -1040,6 +1076,7 @@ path = [
   "corpus/english-community/20260526-32974544.md",
   "corpus/english-community/20260620-33792834.md",
   "corpus/english-community/20260725-34822059.md",
+  "corpus/profile/**",
 ]
 precedence = "override"
 SPDX-FileCopyrightText = "The original authors named in each file"

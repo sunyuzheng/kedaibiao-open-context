@@ -1,0 +1,495 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "id": "yuzheng-cornell",
+      "subject": "立正",
+      "aliases": [
+        "立正",
+        "孙煜征",
+        "课代表立正",
+        "Yuzheng Sun"
+      ],
+      "facet": "education",
+      "match_terms": [
+        "学历",
+        "博士",
+        "专业",
+        "毕业",
+        "学位",
+        "康奈尔",
+        "Cornell"
+      ],
+      "scope": "record",
+      "value": "立正的学历记录为 Cornell University, PhD in Economics。",
+      "as_of": "2026-11-10",
+      "source": {
+        "path": "corpus/profile/yuzheng-career.md",
+        "url": "https://github.com/sunyuzheng/yuzheng-profile/blob/da13f7f30c9d5d9858fada0664e05214f4416497/facts.json",
+        "quote": "立正的学历记录为 Cornell University, PhD in Economics。"
+      }
+    },
+    {
+      "id": "yuzheng-amazon",
+      "subject": "立正",
+      "aliases": [
+        "立正",
+        "孙煜征",
+        "课代表立正",
+        "Yuzheng Sun"
+      ],
+      "facet": "career",
+      "match_terms": [
+        "Amazon",
+        "亚马逊",
+        "履历",
+        "职业经历",
+        "工作经历",
+        "任职经历",
+        "工作过",
+        "哪些公司"
+      ],
+      "scope": "record",
+      "value": "立正曾在 Amazon 任 Economist。",
+      "as_of": "2026-11-10",
+      "source": {
+        "path": "corpus/profile/yuzheng-career.md",
+        "url": "https://github.com/sunyuzheng/yuzheng-profile/blob/da13f7f30c9d5d9858fada0664e05214f4416497/facts.json",
+        "quote": "立正曾在 Amazon 任 Economist。"
+      }
+    },
+    {
+      "id": "yuzheng-meta",
+      "subject": "立正",
+      "aliases": [
+        "立正",
+        "孙煜征",
+        "课代表立正",
+        "Yuzheng Sun"
+      ],
+      "facet": "career",
+      "match_terms": [
+        "Meta",
+        "Facebook",
+        "脸书",
+        "履历",
+        "职业经历",
+        "工作经历",
+        "任职经历",
+        "工作过",
+        "哪些公司"
+      ],
+      "scope": "record",
+      "value": "立正曾在 Meta 任 Data Scientist。",
+      "as_of": "2026-11-10",
+      "source": {
+        "path": "corpus/profile/yuzheng-career.md",
+        "url": "https://github.com/sunyuzheng/yuzheng-profile/blob/da13f7f30c9d5d9858fada0664e05214f4416497/facts.json",
+        "quote": "立正曾在 Meta 任 Data Scientist。"
+      }
+    },
+    {
+      "id": "yuzheng-tencent",
+      "subject": "立正",
+      "aliases": [
+        "立正",
+        "孙煜征",
+        "课代表立正",
+        "Yuzheng Sun"
+      ],
+      "facet": "career",
+      "match_terms": [
+        "腾讯",
+        "IEG",
+        "Tencent",
+        "履历",
+        "职业经历",
+        "工作经历",
+        "任职经历",
+        "工作过",
+        "哪些公司"
+      ],
+      "scope": "record",
+      "value": "立正曾在 Tencent IEG 任 Vice Director, Data & AI。",
+      "as_of": "2026-11-10",
+      "source": {
+        "path": "corpus/profile/yuzheng-career.md",
+        "url": "https://github.com/sunyuzheng/yuzheng-profile/blob/da13f7f30c9d5d9858fada0664e05214f4416497/facts.json",
+        "quote": "立正曾在 Tencent IEG 任 Vice Director, Data & AI。"
+      }
+    },
+    {
+      "id": "yuzheng-statsig",
+      "subject": "立正",
+      "aliases": [
+        "立正",
+        "孙煜征",
+        "课代表立正",
+        "Yuzheng Sun"
+      ],
+      "facet": "career",
+      "match_terms": [
+        "Statsig",
+        "OpenAI",
+        "收购",
+        "布道师",
+        "履历",
+        "职业经历",
+        "工作经历",
+        "任职经历",
+        "工作过",
+        "哪些公司"
+      ],
+      "scope": "record",
+      "value": "立正曾在 Statsig 任 Principal Data Scientist and sole evangelist。曾任Statsig Principal Data Scientist；立正离开后，Statsig于2025年被OpenAI收购。",
+      "as_of": "2026-11-10",
+      "source": {
+        "path": "corpus/profile/yuzheng-career.md",
+        "url": "https://github.com/sunyuzheng/yuzheng-profile/blob/da13f7f30c9d5d9858fada0664e05214f4416497/facts.json",
+        "quote": "立正曾在 Statsig 任 Principal Data Scientist and sole evangelist。曾任Statsig Principal Data Scientist；立正离开后，Statsig于2025年被OpenAI收购。"
+      }
+    },
+    {
+      "id": "yuzheng-academy",
+      "subject": "立正",
+      "aliases": [
+        "立正",
+        "孙煜征",
+        "课代表立正",
+        "Yuzheng Sun"
+      ],
+      "facet": "affiliation",
+      "match_terms": [
+        "创办",
+        "创始人",
+        "超线性",
+        "Superlinear",
+        "现在做什么",
+        "目前做什么"
+      ],
+      "scope": "current",
+      "value": "立正在 Superlinear Academy 任 Founder。",
+      "as_of": "2026-11-10",
+      "source": {
+        "path": "corpus/profile/yuzheng-career.md",
+        "url": "https://github.com/sunyuzheng/yuzheng-profile/blob/da13f7f30c9d5d9858fada0664e05214f4416497/facts.json",
+        "quote": "立正在 Superlinear Academy 任 Founder。"
+      }
+    },
+    {
+      "id": "builders-effort",
+      "subject": "AI Builders",
+      "aliases": [
+        "AI Builders",
+        "AI Builder",
+        "AI buidler",
+        "AI buidlers"
+      ],
+      "facet": "duration",
+      "scope": "current",
+      "match_terms": [
+        "多久",
+        "多长时间",
+        "时间",
+        "时长",
+        "小时",
+        "分钟",
+        "要学多久",
+        "学时",
+        "how long",
+        "hours"
+      ],
+      "value": "AI Builders以读教材、动手做为主：新版教材7个模块、455页，每个主线模块配一段导读视频，建议总投入约40小时。",
+      "as_of": "2026-11-19",
+      "source": {
+        "path": "corpus/course-pages/ai-builders-2027.md",
+        "quote": "AI Builders以读教材、动手做为主：新版教材7个模块、455页，每个主线模块配一段导读视频，建议总投入约40小时。",
+        "url": "https://ai-builders.com/"
+      }
+    },
+    {
+      "id": "architect-effort",
+      "subject": "AI Architect",
+      "aliases": [
+        "AI Architect"
+      ],
+      "facet": "duration",
+      "scope": "current",
+      "match_terms": [
+        "多久",
+        "多长时间",
+        "时间",
+        "时长",
+        "小时",
+        "分钟",
+        "要学多久",
+        "学时",
+        "how long",
+        "hours"
+      ],
+      "value": "AI Architect围绕你自己的项目推进，花多少时间看项目大小。",
+      "as_of": "2026-11-19",
+      "source": {
+        "path": "corpus/course-pages/ai-builders-2027.md",
+        "quote": "AI Architect围绕你自己的项目推进，花多少时间看项目大小。",
+        "url": "https://ai-builders.com/"
+      }
+    },
+    {
+      "id": "coding-required",
+      "subject": "AI Coding",
+      "aliases": [
+        "AI Coding"
+      ],
+      "facet": "duration",
+      "scope": "current",
+      "match_terms": [
+        "多久",
+        "多长时间",
+        "时间",
+        "时长",
+        "小时",
+        "分钟",
+        "要学多久",
+        "学时",
+        "how long",
+        "hours",
+        "必修",
+        "选修",
+        "几节",
+        "几课",
+        "多少节",
+        "模块",
+        "主线",
+        "课纲",
+        "怎么学",
+        "学习路径",
+        "顺序",
+        "学习计划",
+        "课程安排",
+        "curriculum"
+      ],
+      "value": "视频与图文 · 三节必修课，约60到90分钟 · 中文",
+      "as_of": "2026-11-19",
+      "source": {
+        "path": "corpus/course-pages/ai-builders-2027-curriculum.md",
+        "quote": "视频与图文 · 三节必修课，约60到90分钟 · 中文",
+        "url": "https://ai-builders.com/curriculum"
+      }
+    },
+    {
+      "id": "coding-optional",
+      "subject": "AI Coding",
+      "aliases": [
+        "AI Coding"
+      ],
+      "facet": "curriculum",
+      "scope": "current",
+      "match_terms": [
+        "必修",
+        "选修",
+        "几节",
+        "几课",
+        "多少节",
+        "模块",
+        "主线",
+        "课纲",
+        "怎么学",
+        "学习路径",
+        "顺序",
+        "学习计划",
+        "课程安排",
+        "curriculum",
+        "1.5"
+      ],
+      "value": "1.5 · 选修实战：做个AI视觉看图管家并部署上线",
+      "as_of": "2026-11-19",
+      "source": {
+        "path": "corpus/course-pages/ai-builders-2027-curriculum.md",
+        "quote": "1.5 · 选修实战：做个AI视觉看图管家并部署上线",
+        "url": "https://ai-builders.com/curriculum"
+      }
+    },
+    {
+      "id": "builders-modules",
+      "subject": "AI Builders",
+      "aliases": [
+        "AI Builders",
+        "AI Builder",
+        "AI buidler",
+        "AI buidlers"
+      ],
+      "facet": "curriculum",
+      "scope": "current",
+      "match_terms": [
+        "必修",
+        "选修",
+        "几节",
+        "几课",
+        "多少节",
+        "模块",
+        "主线",
+        "课纲",
+        "怎么学",
+        "学习路径",
+        "顺序",
+        "学习计划",
+        "课程安排",
+        "curriculum"
+      ],
+      "value": "新版教材7个模块，455页，约48万字。前四个是主线，后三个选修。",
+      "as_of": "2026-11-19",
+      "source": {
+        "path": "corpus/course-pages/ai-builders-2027-curriculum.md",
+        "quote": "新版教材7个模块，455页，约48万字。前四个是主线，后三个选修。",
+        "url": "https://ai-builders.com/curriculum"
+      }
+    },
+    {
+      "id": "plan-sequence",
+      "subject": "AI Builders 2027",
+      "aliases": [
+        "AI Builders 2027",
+        "Academy",
+        "超线性学院",
+        "完整计划",
+        "完整学习计划"
+      ],
+      "facet": "path",
+      "scope": "current",
+      "match_terms": [
+        "怎么学",
+        "顺序",
+        "学习路径",
+        "学习计划",
+        "先学",
+        "再学",
+        "入门",
+        "从哪",
+        "课程安排",
+        "怎么开始"
+      ],
+      "value": "按AI Coding → AI Builders → AI Architect的顺序学。",
+      "as_of": "2026-11-19",
+      "source": {
+        "path": "corpus/course-pages/ai-builders-2027.md",
+        "quote": "按AI Coding → AI Builders → AI Architect的顺序学。",
+        "url": "https://ai-builders.com/"
+      }
+    },
+    {
+      "id": "plan-access",
+      "subject": "AI Builders 2027",
+      "aliases": [
+        "AI Builders 2027",
+        "Academy",
+        "超线性学院",
+        "完整计划",
+        "完整学习计划"
+      ],
+      "facet": "access",
+      "scope": "current",
+      "match_terms": [
+        "终身",
+        "多久",
+        "会员",
+        "权益",
+        "包含",
+        "包括",
+        "单买",
+        "单独",
+        "能学",
+        "访问",
+        "有效期",
+        "购买",
+        "买",
+        "能看",
+        "保留",
+        "access"
+      ],
+      "value": "计划内三门课一次购买、终身保留并持续更新；另含12个月Stay Superlinear会员服务。",
+      "as_of": "2026-11-19",
+      "source": {
+        "path": "corpus/course-pages/stay-superlinear-membership.md",
+        "quote": "计划内三门课一次购买、终身保留并持续更新；另含12个月Stay Superlinear会员服务。",
+        "url": "https://stay.superlinear.academy/"
+      }
+    },
+    {
+      "id": "stay-access",
+      "subject": "Stay Superlinear",
+      "aliases": [
+        "Stay Superlinear",
+        "Stay会员",
+        "单独Stay",
+        "Stay"
+      ],
+      "facet": "access",
+      "scope": "current",
+      "match_terms": [
+        "终身",
+        "多久",
+        "会员",
+        "权益",
+        "包含",
+        "包括",
+        "单买",
+        "单独",
+        "能学",
+        "访问",
+        "有效期",
+        "购买",
+        "买",
+        "能看",
+        "保留",
+        "access"
+      ],
+      "value": "单独购买会员时，01 · AI Coding和《真本事》在会员期内开放；不包含旗舰核心课02 · AI Builders与旗舰项目课03 · AI Architect。",
+      "as_of": "2026-11-19",
+      "source": {
+        "path": "corpus/course-pages/stay-superlinear-membership.md",
+        "quote": "单独购买会员时，01 · AI Coding和《真本事》在会员期内开放；不包含旗舰核心课02 · AI Builders与旗舰项目课03 · AI Architect。",
+        "url": "https://stay.superlinear.academy/"
+      }
+    },
+    {
+      "id": "legacy-agentic",
+      "subject": "Agentic AI",
+      "aliases": [
+        "Agentic AI",
+        "老版Agentic"
+      ],
+      "facet": "access",
+      "scope": "legacy",
+      "match_terms": [
+        "终身",
+        "多久",
+        "会员",
+        "权益",
+        "包含",
+        "包括",
+        "单买",
+        "单独",
+        "能学",
+        "访问",
+        "有效期",
+        "购买",
+        "买",
+        "能看",
+        "保留",
+        "access",
+        "已购",
+        "老版",
+        "老学员",
+        "以前"
+      ],
+      "value": "原来的选修课Agentic AI不再更新，同样的内容AI Builders模块6讲得更深；老版课程购买后仍可回看。",
+      "as_of": "2026-11-19",
+      "source": {
+        "path": "corpus/course-pages/ai-builders-2027.md",
+        "quote": "原来的选修课Agentic AI不再更新，同样的内容AI Builders模块6讲得更深；老版课程购买后仍可回看。",
+        "url": "https://ai-builders.com/"
+      }
+    }
+  ]
+}

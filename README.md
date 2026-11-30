@@ -1,5 +1,8 @@
 # 立正 · Open Context
 
+当前课纲、权益和个人履历的来源与更新办法见[当前事实](docs/current-facts.md)。
+
+
 立正的公开资料库：以已发表的原文和媒体为依据，保存原文、精校文本，以及人物、节目和来源关系。给人和AI提供可检索、可引用、可继续开发的数据。个人网站与问问立正消费同一份版本。
 
 **[资料目录](INDEX.md)** · **[架构](docs/conversation-architecture.md)** · **[版权与许可](LICENSE.md)** · **[更新记录](CHANGELOG.md)**

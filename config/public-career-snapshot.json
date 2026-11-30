@@ -1,0 +1,39 @@
+{
+  "commit": "da13f7f30c9d5d9858fada0664e05214f4416497",
+  "commit_date": "2026-11-10",
+  "facts_file_sha256": "8d3551bd963ffc04d7ddc5e5294a05f401fdde27bb65aa4b00e24d96978420e0",
+  "career": [
+    {
+      "organization": "Cornell University",
+      "role": "PhD in Economics",
+      "stability": "durable"
+    },
+    {
+      "organization": "Amazon",
+      "role": "Economist",
+      "stability": "durable"
+    },
+    {
+      "organization": "Meta",
+      "role": "Data Scientist",
+      "stability": "durable"
+    },
+    {
+      "organization": "Tencent IEG",
+      "role": "Vice Director, Data & AI",
+      "stability": "durable"
+    },
+    {
+      "organization": "Statsig",
+      "role": "Principal Data Scientist and sole evangelist",
+      "stability": "durable",
+      "detail": "Statsig was acquired by OpenAI in 2025 after Yuzheng had left the company",
+      "expanded_zh": "曾任Statsig Principal Data Scientist；立正离开后，Statsig于2025年被OpenAI收购"
+    },
+    {
+      "organization": "Superlinear Academy",
+      "role": "Founder",
+      "stability": "current"
+    }
+  ]
+}

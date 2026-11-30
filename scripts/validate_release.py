@@ -15,6 +15,7 @@ from urllib.parse import unquote
 
 import build_index
 import derive_catalogs
+import current_facts
 import guest_profiles
 from dialogue_policy import validate_dialogues
 from validate_guest_catalog import programme_participants, validate_guest_catalog
@@ -1014,6 +1015,7 @@ def validate_rights(errors: list[str], *, verify_existing_manifest: bool = True)
         ("english-community", english_rows), ("english-translations", translation_rows),
         ("course-lessons", course_rows), ("book-chapters", book_rows), ("blog-posts", blog_rows),
         ("course-pages", course_page_rows), ("conversation-excerpts", excerpt_rows),
+        ("profile-records", read_jsonl(ROOT / current_facts.CAREER_CATALOG)),
     ], errors)
 
     return {
@@ -1141,6 +1143,7 @@ def main() -> None:
             profiles["fill_failed"] = str(exc)
         # Derived catalog fields, then generated pages: the rights map and the manifest cover both.
         try:
+            current_facts.sync(ROOT, write=True)
             derive_catalogs.write()
         except (OSError, KeyError, ValueError) as exc:
             errors.append(f"derived catalogs: {exc}")
@@ -1149,6 +1152,10 @@ def main() -> None:
         except (KeyError, ValueError) as exc:
             errors.append(f"index pages: {exc}")
         rights.write(release_paths())
+    try:
+        current_facts.sync(ROOT)
+    except (ValueError, KeyError, OSError) as exc:
+        errors.append(f"current facts: {exc}")
     validate_sensitive_data(errors)
     validate_internal_links(errors)
     derive_catalogs.validate(errors)

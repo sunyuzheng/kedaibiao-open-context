@@ -26,6 +26,9 @@
 
 ---
 
+
+[当前事实索引](catalog/current-facts.json)与[个人履历字段快照](config/public-career-snapshot.json)含来源文字，引文沿用原作者权利和各自来源许可。
+
 ## English
 
 This repository holds five kinds of material, each under its own license. The `license` field at the top of every content file says which one applies; [`REUSE.toml`](REUSE.toml) and [`release-manifest.json`](release-manifest.json) list the license of every file, and [`INDEX.md`](INDEX.md) lists what each kind contains.
@@ -49,3 +52,5 @@ Common rules:
 5. **Inclusion is not a license**: guests' words, quotations, linked pages, book layouts, trademarks, and names stay with their rights holders.
 
 [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md) explains what each kind contains and why it is classified that way.
+
+Excerpts in the [current facts index](catalog/current-facts.json) and [career snapshot](config/public-career-snapshot.json) retain their source rights.

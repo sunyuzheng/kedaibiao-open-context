@@ -400,6 +400,7 @@ def load_documents() -> list[Document]:
         "corpus/book-chapters/*.md",
         "corpus/blog-posts/*.md",
         "corpus/course-pages/*.md",
+        "corpus/profile/*.md",
         "corpus/conversation-excerpts/*.md",
     ):
         for path in sorted(ROOT.glob(pattern)):
