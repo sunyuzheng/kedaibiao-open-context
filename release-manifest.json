@@ -237,8 +237,8 @@
     },
     {
       "path": "catalog/current-facts.json",
-      "bytes": 13650,
-      "sha256": "5fb9aea36b44fd979e34122b6bc2644c2fcdb97aaf885c02003bce267a101317",
+      "bytes": 13890,
+      "sha256": "f001e2ec65edbb0693efd123e8270e169718404d187a16305c5c3215f05bbfe6",
       "license": "LicenseRef-Original-Rights-Retained"
     },
     {
@@ -333,8 +333,8 @@
     },
     {
       "path": "config/current-fact-routes.json",
-      "bytes": 8926,
-      "sha256": "4a7c1252f799f1ab287671388131d02d1f37920f231b0e9493187f8371f73755",
+      "bytes": 9166,
+      "sha256": "464bd0cdd9c8a2abf1339f0a4bf6445a21d5cc5f12b06fbfcc28cfdca6b12123",
       "license": "CC0-1.0"
     },
     {
