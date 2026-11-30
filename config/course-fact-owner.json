@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "values": {
+    "architect-effort": "93b17d3a4cb7c9f342870d71083cb2119ba6c21599962a3ded4f07f9d6adaeb1",
+    "builders-effort": "5d6f48c532bf031c075384a5dbd93594e58840240726ec51235c0e7588c34d5a",
+    "builders-modules": "32dd04ee3daf325776464b94bf4918afc2ed610fd62cff319f00a0004aa1d049",
+    "coding-optional": "7a29d3f1ebe195d138c3689bfeb364a27743c7cd6dee420628f08a524f21d483",
+    "coding-required": "1bcf9dadba04d4ce9e957cd6718d58fe75870123d77b31cc4c139fabb8f5f228",
+    "legacy-agentic": "216dc2f5caf4129df0c6e9d9b4f2cca10bee29759ff10a4b9c3d449eb7be77fc",
+    "plan-access": "bc46404a80bbe6fba56bb6d9ca11fb678c4130a7df16b9f8c8dcd724b9224310",
+    "plan-sequence": "9832a36ac39165882888ffe2589b997f0926c5bdd5761156faf79491145031cd",
+    "stay-access": "c14c42c14e21e0468c0fd5eabf096e9153728cd9bc03294ef219da8a23d0300c"
+  }
+}

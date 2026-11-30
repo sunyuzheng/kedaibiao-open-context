@@ -16,7 +16,7 @@
 
 1. 修改相应维护项目中的事实。课程团队按课程总账维护课纲及学习投入，按权益说明维护购买、单独会员和老学员条件，再更新对外说明。个人履历从公开 profile 仓库更新。保留曾经发布的旧公告和逐字稿。
 2. 在此仓库运行 `python3 scripts/current_facts.py --check-published` 只读比较现有事实与线上课程页面、公开 profile main 的相关字段。课程使用已登记的官网部署源和原有采集器。更换版面、匹配不到对应段落或产生重复时会指出需复核的来源。该命令按需执行。
-3. 课程页面沿用既有采集及审阅流程。履历先用 `python3 scripts/current_facts.py --profile-ref <公开提交SHA>` 比较；复核后加 `--apply` 更新本地。只投影已列入范围的组织、职务及适用条件，新增组织或换名须检查路由。整个个人档案、联系方式和私有资料不进入这份导出。
+3. 在课程维护项目运行 `node scripts/check-ask-facts.mjs --export-bindings <Open Context>/config/course-fact-owner.json`，导出公开事实的标识与摘要哈希。课程页面沿用既有采集及审阅流程。生成器逐条比较课程总账或权益说明的导出值与公开原文，单独改动其中一处会报告具体差异。履历先用 `python3 scripts/current_facts.py --profile-ref <公开提交SHA>` 比较；复核后加 `--apply` 更新本地。只投影已列入范围的组织、职务及适用条件，新增组织或换名须检查路由。整个个人档案、联系方式和私有资料不进入这份导出。
 4. 运行 `python3 scripts/validate_release.py --write-manifest` 生成同一版本的事实索引和可检索原文，运行无参数校验。在课程维护项目执行 `node scripts/check-ask-facts.mjs <事实索引路径>` 核对课程总账、公开权益和读者实际看到的文字。事实内容变化时更新对应维护项目，改检索别名可以只改[定位配置](../config/current-fact-routes.json)。
 5. 已批准的 Open Context main 发布沿用现有 Ask 同步流程。问答端消费同一次发布的清单和原文。已经给读者的历史回答如需更正，按存档自己的更正流程保留原问题、日期和链接。
 

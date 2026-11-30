@@ -87,7 +87,7 @@
     },
     "CC0-1.0": {
       "text": "LICENSES/CC0-1.0.txt",
-      "files": 51
+      "files": 52
     },
     "LicenseRef-Lizheng-Reference-Use-1.0": {
       "text": "LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md",
@@ -189,8 +189,8 @@
     },
     {
       "path": "REUSE.toml",
-      "bytes": 48095,
-      "sha256": "3549e1e37245472edbf55b3cc7127f80ccae0936a0350dc5c2b49d93da8fa843",
+      "bytes": 48130,
+      "sha256": "9c972c533c519637fd8466bfd8bc642096941b690178eb97ed12a42672d4caef",
       "license": null
     },
     {
@@ -323,6 +323,12 @@
       "path": "config/community-comment-review.json",
       "bytes": 183506,
       "sha256": "3a069ac8efe1410ddbc4b34be9d4f859c55456c1e0680d92111ac16214b230a5",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "config/course-fact-owner.json",
+      "bytes": 854,
+      "sha256": "a1c18995e9a5439ac06805cd0a18454d8d7b80dca5fc148e50de95f40c671cfb",
       "license": "CC0-1.0"
     },
     {
@@ -10881,8 +10887,8 @@
     },
     {
       "path": "docs/current-facts.md",
-      "bytes": 3393,
-      "sha256": "426a757d9fdf1a665fe88b987a418dd0730468e8ed807a45283d632d188147cb",
+      "bytes": 3692,
+      "sha256": "ba5b8922eb864aed8da138acdff5141b2131f7b3e29d0f255dc8eea07762e5bc",
       "license": "MIT"
     },
     {
@@ -11025,8 +11031,8 @@
     },
     {
       "path": "scripts/current_facts.py",
-      "bytes": 10559,
-      "sha256": "708a35eec040f23a087ebb19779dc7320bebe89ff1f2ef7a1990e29ee6e124e9",
+      "bytes": 11033,
+      "sha256": "87f26e12b30b07db0ea08bc0e10d66f683a0f713f269fcfe98a81581f3ca4311",
       "license": "MIT"
     },
     {
@@ -11187,8 +11193,8 @@
     },
     {
       "path": "tests/test_current_facts.py",
-      "bytes": 2404,
-      "sha256": "121d916088b237cea9aa68a84b2c06d91b0bc68f441e1586af0ef7db783d4716",
+      "bytes": 3247,
+      "sha256": "89e47abfcce876bb8f7d9fb01d04e0b1dcac8a40397178cbaf62339339fdec60",
       "license": "MIT"
     },
     {

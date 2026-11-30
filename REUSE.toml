@@ -43,6 +43,7 @@ path = [
   "config/chinese-editions-policy.json",
   "config/community-comment-policy.json",
   "config/community-comment-review.json",
+  "config/course-fact-owner.json",
   "config/course-pages-policy.json",
   "config/current-fact-routes.json",
   "config/english-source-policy.json",

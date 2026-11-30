@@ -121,12 +121,17 @@ def outputs(root):
     policy = json.loads((root / "config/current-fact-routes.json").read_text())
     pages = {r["key"]:r for r in json.loads((root/"config/course-pages-policy.json").read_text())["pages"]}
     facts, files = profile_outputs(json.loads((root/PROFILE_PIN).read_text()), policy["career"])
+    binding = json.loads((root/"config/course-fact-owner.json").read_text())
+    if binding.get("schema_version") != 1 or set(binding["values"]) != {r["id"] for r in policy["courses"]}:
+        raise ValueError("course owner and published fact IDs differ")
     for route in policy["courses"]:
         rule = route.copy()
         key, heading, prefix, unit = rule.pop("selector")
         page = pages[key]
         path = f"corpus/course-pages/{key}.md"
         value = course_value((root/path).read_text(), heading, prefix, unit)
+        if hashlib.sha256(value.encode("utf-8")).hexdigest() != binding["values"][rule["id"]]:
+            raise ValueError(f"{rule['id']}: published wording differs from course owner; reconcile and export bindings")
         facts.append({**rule, "value": value, "as_of": page["snapshot_at"],
                       "source": {"path":path, "quote":value,"url":page["source_url"]}})
     if len({r["id"] for r in facts}) != len(facts):

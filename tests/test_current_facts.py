@@ -1,6 +1,8 @@
 import copy
 import json
 from pathlib import Path
+import shutil
+import tempfile
 import sys
 import unittest
 
@@ -27,6 +29,18 @@ class CurrentFactTests(unittest.TestCase):
         for bad in (source.replace("学习投入", "已下架"), source+"\n## 学习投入\n课程需要10小时。"):
             with self.assertRaises(ValueError):
                 fetch(bad)
+
+    def test_changing_only_public_sales_copy_cannot_override_the_course_owner(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            for name in ("current-fact-routes", "course-pages-policy", "course-fact-owner", "public-career-snapshot"):
+                (root/"config").mkdir(exist_ok=True)
+                shutil.copy(ROOT/f"config/{name}.json", root/"config")
+            shutil.copytree(ROOT/"corpus/course-pages", root/"corpus/course-pages")
+            page = root/"corpus/course-pages/ai-builders-2027.md"
+            page.write_text(page.read_text().replace("建议总投入约40小时", "建议总投入约95小时"))
+            with self.assertRaisesRegex(ValueError,"builders-effort: published wording differs"):
+                facts.outputs(root)
 
     def test_profile_owner_updates_one_relationship_without_importing_personal_fields(self):
         sample = {"career":[{"organization":"Example","role":"Scientist","stability":"durable","private_note":"not public"}],
