@@ -87,7 +87,7 @@
     },
     "CC0-1.0": {
       "text": "LICENSES/CC0-1.0.txt",
-      "files": 50
+      "files": 51
     },
     "LicenseRef-Lizheng-Reference-Use-1.0": {
       "text": "LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md",
@@ -135,8 +135,8 @@
     },
     {
       "path": "INDEX.md",
-      "bytes": 11010,
-      "sha256": "a7125bb1ac740be0952ee7290bc50e4e29d3871a94d19aa6336960b6bd8a7e91",
+      "bytes": 11185,
+      "sha256": "1407d09c6735fd66d0ed6d4bc660d7f14262fadf3b3eba241ec9f12dfec41fa2",
       "license": "CC0-1.0"
     },
     {
@@ -237,8 +237,8 @@
     },
     {
       "path": "catalog/current-facts.json",
-      "bytes": 13890,
-      "sha256": "f001e2ec65edbb0693efd123e8270e169718404d187a16305c5c3215f05bbfe6",
+      "bytes": 13808,
+      "sha256": "e2a197097a7f1be8fa8f67b01054c148ae7078d7542766aa7ad8dee35d5350c4",
       "license": "LicenseRef-Original-Rights-Retained"
     },
     {
@@ -8289,8 +8289,8 @@
     },
     {
       "path": "corpus/profile/yuzheng-career.md",
-      "bytes": 1656,
-      "sha256": "a89566316037404b9218ecd4a460c8b1dfc4d7be0d6a3c73d195f422e6df0759",
+      "bytes": 1615,
+      "sha256": "dd26c7b98466ddd053f857566b42d9ed3c424654594daaf9548dff48beb92619",
       "license": "LicenseRef-Original-Rights-Retained"
     },
     {
@@ -10946,6 +10946,12 @@
       "license": "CC0-1.0"
     },
     {
+      "path": "index/current-facts.md",
+      "bytes": 550,
+      "sha256": "f09dee9e3b1d0948166beacf7dd28ebb977b5054e83787a629f465d3644841fb",
+      "license": "CC0-1.0"
+    },
+    {
       "path": "index/dialogues.md",
       "bytes": 138859,
       "sha256": "d854d66ca756dbb954b38165b2b33cdfcc0b1495fa09d759f0885ee56c51f197",
@@ -11013,14 +11019,14 @@
     },
     {
       "path": "scripts/build_index.py",
-      "bytes": 41227,
-      "sha256": "31baf0d0a9e4e6a5cf4ff99dfe4f6f7e50d01aee6d1407db85cca49199660a7e",
+      "bytes": 42136,
+      "sha256": "4243f51cf3c2a11d612dffbdcd4a0716259a4b60035c4e7723da2d7c1ce62185",
       "license": "MIT"
     },
     {
       "path": "scripts/current_facts.py",
-      "bytes": 10199,
-      "sha256": "89066bf7a9103c5413a9d6b4cadf5f5828a2ecb292f4d0e27e2316a11abc3788",
+      "bytes": 10559,
+      "sha256": "708a35eec040f23a087ebb19779dc7320bebe89ff1f2ef7a1990e29ee6e124e9",
       "license": "MIT"
     },
     {

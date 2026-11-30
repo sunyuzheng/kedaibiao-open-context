@@ -85,7 +85,11 @@ def profile_outputs(pin, rules):
             tense = "在" if scope == "current" else "曾在"
             value = f"立正{tense} {organization} 任 {role['role']}。"
         if role.get("expanded_zh"):
-            value += role["expanded_zh"] + "。"
+            # The public expanded wording often repeats the title before the chronology.
+            # Keep the complete wording whenever the chronology is not a self-contained clause.
+            expanded = role["expanded_zh"]
+            _, separator, event = expanded.partition("；")
+            value += (event if separator and event.startswith("立正离开后，") else expanded).rstrip("。") + "。"
         body.append(f"## {organization}\n\n{value}")
         facts.append({**rule, "scope": scope, "value": value, "as_of": pin["commit_date"],
                       "source": {"path": PROFILE_PATH, "url": url, "quote": value}})

@@ -44,7 +44,7 @@ data_layer: "raw"
 
 ## Statsig
 
-立正曾在 Statsig 任 Principal Data Scientist and sole evangelist。曾任Statsig Principal Data Scientist；立正离开后，Statsig于2025年被OpenAI收购。
+立正曾在 Statsig 任 Principal Data Scientist and sole evangelist。立正离开后，Statsig于2025年被OpenAI收购。
 
 ## Superlinear Academy
 

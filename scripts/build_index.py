@@ -421,6 +421,18 @@ def blog_page(root: Path) -> str:
     return "\n".join(out) + "\n"
 
 
+def current_facts_page(root: Path) -> str:
+    page = "index/current-facts.md"
+    rows = read_jsonl(root / "catalog/profile-records.jsonl")
+    lines = [GENERATED, "", "# 现行课程事实与个人履历", "",
+             link(page, "课程与会员说明", "index/course-pages.md") + " · "
+             + link(page, "维护来源与更新方法", "docs/current-facts.md") + " · "
+             + link(page, "机器可读的事实索引", "catalog/current-facts.json"), ""]
+    for row in rows:
+        lines.append(link(page, row["title"], row["corpus_path"]) + f" · [公开事实档案]({row['url']})")
+    return "\n".join(lines) + "\n"
+
+
 def course_pages_page(root: Path) -> str:
     page = "index/course-pages.md"
     rows = read_jsonl(root / "catalog/course-pages.jsonl")
@@ -495,6 +507,7 @@ def hub_page(root: Path) -> str:
         ["《真本事》课程文字稿", f"{count('course-lessons')} 份", link(page, "按课程顺序", "index/zhenbenshi-course.md"), link(page, "corpus/course-lessons/", "corpus/course-lessons/"), reference],
         ["《Growth Data Analytics Playbook》中文版", f"{count('book-chapters')} 份", link(page, "按章节", "index/growth-data-analytics-playbook-zh.md"), link(page, "corpus/book-chapters/", "corpus/book-chapters/"), reference],
         ["Statsig博客文章中文版", f"{count('blog-posts')} 篇", link(page, "按日期", "index/statsig-blog.md"), link(page, "corpus/blog-posts/", "corpus/blog-posts/"), reference],
+        ["当前事实与职业履历", "课程与个人", link(page, "按事实来源", "index/current-facts.md"), link(page, "事实索引", "catalog/current-facts.json"), "引文沿用各自来源的权利"],
         ["课程站与会员站页面（快照）", f"{count('course-pages')} 页", link(page, "按页面", "index/course-pages.md"), link(page, "corpus/course-pages/", "corpus/course-pages/"), f"{cc_by}；学员评价等别人的话不收"],
         ["社区帖子", f"{count('community-posts')} 篇", link(page, "按年份", "index/community-posts.md"), link(page, "corpus/community-posts/", "corpus/community-posts/"), cc_by],
         ["社区评论", f"{comments} 条", f"[在帖子目录末尾](index/community-posts.md#{comments_anchor})", link(page, "corpus/community-comments/", "corpus/community-comments/"), cc_by],
@@ -610,6 +623,7 @@ PAGES = {
     "index/growth-data-analytics-playbook-zh.md": book_page,
     "index/statsig-blog.md": blog_page,
     "index/course-pages.md": course_pages_page,
+    "index/current-facts.md": current_facts_page,
     "index/community-posts.md": community_page,
     "index/videos.md": video_page,
     "index/short-videos.md": shorts_page,

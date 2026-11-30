@@ -141,12 +141,12 @@
         "哪些公司"
       ],
       "scope": "record",
-      "value": "立正曾在 Statsig 任 Principal Data Scientist and sole evangelist。曾任Statsig Principal Data Scientist；立正离开后，Statsig于2025年被OpenAI收购。",
+      "value": "立正曾在 Statsig 任 Principal Data Scientist and sole evangelist。立正离开后，Statsig于2025年被OpenAI收购。",
       "as_of": "2026-11-10",
       "source": {
         "path": "corpus/profile/yuzheng-career.md",
         "url": "https://github.com/sunyuzheng/yuzheng-profile/blob/da13f7f30c9d5d9858fada0664e05214f4416497/facts.json",
-        "quote": "立正曾在 Statsig 任 Principal Data Scientist and sole evangelist。曾任Statsig Principal Data Scientist；立正离开后，Statsig于2025年被OpenAI收购。"
+        "quote": "立正曾在 Statsig 任 Principal Data Scientist and sole evangelist。立正离开后，Statsig于2025年被OpenAI收购。"
       }
     },
     {
