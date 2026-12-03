@@ -274,8 +274,8 @@
     },
     {
       "path": "catalog/guests.json",
-      "bytes": 1083385,
-      "sha256": "094ce80580089d874e7b71ca5ab602ce113cdedc70ebab270cb4ac808aa404df",
+      "bytes": 1083073,
+      "sha256": "0ded77c7107533672c20feb1d5874615a4266ad77530d51c0439fbbbf702cfe3",
       "license": "CC0-1.0"
     },
     {
