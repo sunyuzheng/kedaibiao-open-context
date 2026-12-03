@@ -9,6 +9,7 @@ import json
 import math
 import re
 from dataclasses import dataclass
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
@@ -381,12 +382,37 @@ def parse_markdown(path: Path) -> list[Document]:
     return documents
 
 
+def video_access_catalog(root: Path) -> dict:
+    path = root / "catalog/videos.jsonl"
+    if not path.is_file():
+        return {}
+    return {row["id"]: row for row in map(json.loads, path.read_text(encoding="utf-8").splitlines())
+            if row.get("source_visibility") and (row.get("membership_verified_at") or row.get("metadata_verified_at"))}
+
+
+def current_media_access(snapshot: dict, catalog: dict) -> dict:
+    """Overlay a later observation of media access, keeping the admitted text and its rights."""
+    row = catalog.get(snapshot["id"], {})
+    checked = row.get("membership_verified_at") or row.get("metadata_verified_at")
+    admitted = snapshot.get("public_verified_at")
+    if not checked or not admitted:
+        return snapshot
+    def instant(value):
+        time = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return time if time.tzinfo else time.replace(tzinfo=timezone.utc)
+    if instant(checked) <= instant(admitted):
+        return snapshot
+    fields = {k: row.get(k, "") for k in ("source_visibility", "membership_platform", "membership_url", "membership_verified_at")}
+    return {**snapshot, **fields}
+
+
 def load_documents() -> list[Document]:
     docs: list[Document] = []
     full_ids: set[str] = set()
     structured = []
+    video_access = video_access_catalog(ROOT)
     for path in sorted(ROOT.glob("corpus/dialogues/*.json")):
-        structured.extend(parse_raw_dialogue(path))
+        structured.extend(parse_raw_dialogue(path, video_access=video_access))
     structured_ids = {doc.source_id for doc in structured}
     for pattern in (
         "context/*.md",
@@ -564,7 +590,7 @@ ACT_LABELS = {"statement": "陈述", "question": "提问", "introduction": "介�
               "joke": "玩笑", "reported-other": "转述"}
 
 
-def parse_raw_dialogue(path: Path) -> list[Document]:
+def parse_raw_dialogue(path: Path, *, video_access: dict | None = None) -> list[Document]:
     """Load an explicitly supplied structured source, preserving unknown speakers.
 
     Two kinds of chunks come from one file, each line "[hh:mm:ss] words". Transcript chunks hold
@@ -580,6 +606,10 @@ def parse_raw_dialogue(path: Path) -> list[Document]:
     data = json.loads(path.read_text(encoding="utf-8"))
     if data.get("schema_version") != 1 or data.get("data_layer") != "raw":
         raise ValueError("Expected a versioned raw dialogue source")
+    if video_access is None and path.parent == ROOT / "corpus/dialogues":
+        video_access = video_access_catalog(ROOT)
+    if video_access:
+        data = current_media_access(data, video_access)
     units = data.get("units")
     if not isinstance(units, list) or not units:
         raise ValueError("Raw dialogue has no source units")

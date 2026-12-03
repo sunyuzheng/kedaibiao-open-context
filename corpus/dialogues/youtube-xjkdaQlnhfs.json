@@ -1,0 +1,288 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-xjkdaQlnhfs",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-26",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "e8d7c6687defa869e593e6443ce47cfca26a58e0a30c847f9e3a355b47c37693",
+    "caption_units_sha256": "00abb2b86e5de0154dc1cc3a98570d3036d497fbab7d61f4288ebd3cc2ed98db",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "e8d7c6687defa869e593e6443ce47cfca26a58e0a30c847f9e3a355b47c37693",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 27
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 43,
+  "source_family": "https://www.youtube.com/watch?v=xjkdaQlnhfs",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=xjkdaQlnhfs",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "不再找一堆理由：想做的事，我开始立刻去做",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.4929999999999999,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.053,
+      "text": "我意识到我最近身上"
+    },
+    {
+      "end_seconds": 3.173,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 1.4929999999999999,
+      "text": "出现了两个比较大的变化"
+    },
+    {
+      "end_seconds": 5.173,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.173,
+      "text": "第一个就是我越来越敢说"
+    },
+    {
+      "end_seconds": 6.693,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 5.173,
+      "text": "我自己想要什么\n不想要什么"
+    },
+    {
+      "end_seconds": 7.893,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.773,
+      "text": "我想干什么\n不想干什么了"
+    },
+    {
+      "end_seconds": 9.173,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 8.293,
+      "text": "之前我会找一堆理由"
+    },
+    {
+      "end_seconds": 11.733,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 9.653,
+      "text": "现在我觉得，就是我想干"
+    },
+    {
+      "end_seconds": 13.013,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.813,
+      "text": "我不想干\n这个是最重要的"
+    },
+    {
+      "end_seconds": 15.333,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.573,
+      "text": "那第二个呢\n就是我想干的事情"
+    },
+    {
+      "end_seconds": 16.373,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.333,
+      "text": "我会立刻去做"
+    },
+    {
+      "end_seconds": 18.174,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.134,
+      "text": "就为什么不呢"
+    },
+    {
+      "end_seconds": 19.694,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 18.414,
+      "text": "就是你想干的事情\n为什么不呢"
+    },
+    {
+      "end_seconds": 21.214,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.334,
+      "text": "举个具体的例子吧"
+    },
+    {
+      "end_seconds": 23.374,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 21.774,
+      "text": "我是在10月16号的时候"
+    },
+    {
+      "end_seconds": 24.814,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 23.374,
+      "text": "想要出一本英文书"
+    },
+    {
+      "end_seconds": 27.507,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.134,
+      "text": "然后昨天，10月20号"
+    },
+    {
+      "end_seconds": 28.947,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.507,
+      "text": "这本书已经通过审核"
+    },
+    {
+      "end_seconds": 29.826999999999998,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.947,
+      "text": "然后已经上架了"
+    },
+    {
+      "end_seconds": 31.107,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.147,
+      "text": "这本书在中间呢"
+    },
+    {
+      "end_seconds": 32.547,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 31.187,
+      "text": "我其实是用AI"
+    },
+    {
+      "end_seconds": 33.747,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 32.787,
+      "text": "帮我整理了很多东西"
+    },
+    {
+      "end_seconds": 35.507,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 33.987,
+      "text": "但是我其实\n自己改了十一轮"
+    },
+    {
+      "end_seconds": 37.107,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 35.827,
+      "text": "10月18号的时候"
+    },
+    {
+      "end_seconds": 38.627,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 37.347,
+      "text": "它开始提交审核"
+    },
+    {
+      "end_seconds": 39.901,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 38.781,
+      "text": "整个书重过了很多次"
+    },
+    {
+      "end_seconds": 41.661,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 40.221,
+      "text": "但是花了四天的时间"
+    },
+    {
+      "end_seconds": 42.381,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 41.661,
+      "text": "就出了一本书"
+    }
+  ],
+  "video_id": "xjkdaQlnhfs",
+  "yuzheng_stance_weight": "not-evidence"
+}

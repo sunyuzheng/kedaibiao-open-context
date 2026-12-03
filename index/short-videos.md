@@ -2,7 +2,7 @@
 
 # 短视频
 
-已盘点 131 条 Shorts；99 条有文字，32 条保留视频目录与待补原因。以各条实际来源权限为准，栏目可见不代表视频免会员。
+已盘点 155 条 Shorts；123 条有文字，32 条保留视频目录与待补原因。以各条实际来源权限为准，栏目可见不代表视频免会员。
 
 保留短片自己的时间轴；有明确长片关联时共享来源关系，时间点仍定位到短片。字幕来源与逐字质量、说话人归属分别记录，嘉宾发言和转述不能直接当成立正的立场。
 
@@ -10,6 +10,30 @@
 
 | 日期 | 短视频 | 文字 | 状态 |
 | --- | --- | --- | --- |
+| 2026-12-03 | [我把900万字交给AI，它开始质疑提问本身](https://www.youtube.com/watch?v=aOBw_FK5B6U) | [文字](../corpus/dialogues/youtube-aOBw_FK5B6U.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-12-02 | [OpenRouter 上，Google 反超了 Anthropic。换模型真有这么容易？](https://www.youtube.com/watch?v=LTNpXVz3UVo) | [文字](../corpus/dialogues/youtube-LTNpXVz3UVo.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-12-02 | [月薪最危险的错觉：以为它会一直发下去](https://www.youtube.com/watch?v=Z8EnjilKFzk) | [文字](../corpus/dialogues/youtube-Z8EnjilKFzk.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-12-01 | [AI产品还没开始演示，用户就走了：问题在哪？](https://www.youtube.com/watch?v=-S66GfzcnyE) | [文字](../corpus/dialogues/youtube--S66GfzcnyE.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-30 | [老板一旦陷入两难，信任是怎么被消耗掉的？](https://www.youtube.com/watch?v=8dg29IHxgIc) | [文字](../corpus/dialogues/youtube-8dg29IHxgIc.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-29 | [9块9引流课是通用做法，为什么我偏偏不做？](https://www.youtube.com/watch?v=lgvoGnU1XbI) | [文字](../corpus/dialogues/youtube-lgvoGnU1XbI.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-28 | [只听课、记知识点，为什么还是学不好AI？](https://www.youtube.com/watch?v=3DanVhDsQ9E) | [文字](../corpus/dialogues/youtube-3DanVhDsQ9E.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-27 | [我持有OpenAI的股票，为什么却不希望它一家独大？](https://www.youtube.com/watch?v=GHR-O8O6C5w) | [文字](../corpus/dialogues/youtube-GHR-O8O6C5w.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-26 | [不再找一堆理由：想做的事，我开始立刻去做](https://www.youtube.com/watch?v=xjkdaQlnhfs) | [文字](../corpus/dialogues/youtube-xjkdaQlnhfs.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-25 | [Apple Watch Ultra 按一下就录音，回到表盘继续录](https://www.youtube.com/watch?v=XhI2fvtB9GY) | [文字](../corpus/dialogues/youtube-XhI2fvtB9GY.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-25 | [买东西希望越来越便宜，做生意却不能只打价格战](https://www.youtube.com/watch?v=HfdnZQHOCJk) | [文字](../corpus/dialogues/youtube-HfdnZQHOCJk.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-24 | [“机器人”多了一个“人”，我们就更想把它做成人？](https://www.youtube.com/watch?v=IXnngF5E3XA) | [文字](../corpus/dialogues/youtube-IXnngF5E3XA.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-23 | [没那么容易刷到红果，竟成了一种竞争优势](https://www.youtube.com/watch?v=JqDxeJhci6Q) | [文字](../corpus/dialogues/youtube-JqDxeJhci6Q.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-23 | [黄仁勋复职：别听阴谋论，这是一场他赢了的权力斗争](https://www.youtube.com/watch?v=ZwlW9DpzZ50) | [文字](../corpus/dialogues/youtube-ZwlW9DpzZ50.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-22 | [产品前三版可以扔掉，但别把力气用错地方](https://www.youtube.com/watch?v=tpcT9UEj1tg) | [文字](../corpus/dialogues/youtube-tpcT9UEj1tg.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-21 | [AI用得很熟，却还没发挥出来？给它一个“不合理”的目标](https://www.youtube.com/watch?v=g5T73kL_1b0) | [文字](../corpus/dialogues/youtube-g5T73kL_1b0.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-20 | [升职材料，别只写「我做了什么」](https://www.youtube.com/watch?v=uIuUgHSkzSk) | [文字](../corpus/dialogues/youtube-uIuUgHSkzSk.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-19 | [401(k)不在活期里，就不算存下的钱吗？](https://www.youtube.com/watch?v=fwk4SL7aAVg) | [文字](../corpus/dialogues/youtube-fwk4SL7aAVg.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-18 | [做一件事，最正当的理由可以是：我想做](https://www.youtube.com/watch?v=pv-mzH6FVr8) | [文字](../corpus/dialogues/youtube-pv-mzH6FVr8.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-17 | [创业风险，先看失败会让你损失多少](https://www.youtube.com/watch?v=yOX8R6YJ7qs) | [文字](../corpus/dialogues/youtube-yOX8R6YJ7qs.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-16 | [逐字稿能提高效果，但我想先练另一种能力](https://www.youtube.com/watch?v=_eLp3cVYXJA) | [文字](../corpus/dialogues/youtube-_eLp3cVYXJA.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-15 | [内耗太重？把想法交给AI，先试五分钟](https://www.youtube.com/watch?v=OSF7Hj9jE7Q) | [文字](../corpus/dialogues/youtube-OSF7Hj9jE7Q.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-14 | [数据不是石油：你攒的数据，谁真的需要？](https://www.youtube.com/watch?v=oXKMzsITAho) | [文字](../corpus/dialogues/youtube-oXKMzsITAho.json) | 已收录 · 发布字幕，未逐字听校 |
+| 2026-11-13 | [做业务，别把产品、增长、运营的顺序搞反](https://www.youtube.com/watch?v=E4R14rKCB7A) | [文字](../corpus/dialogues/youtube-E4R14rKCB7A.json) | 已收录 · 发布字幕，未逐字听校 |
 | 2026-11-12 | [你担心的未来，有多少真的发生过？](https://www.youtube.com/watch?v=NitVYSZ5-0U) | [文字](../corpus/dialogues/youtube-NitVYSZ5-0U.json) | 已收录 · 发布字幕，未逐字听校 |
 | 2026-11-12 | [黄仁勋辞职：没有他就没有英伟达，命运却握在董事会手里](https://www.youtube.com/watch?v=sp8U8lYrpvM) | [文字](../corpus/dialogues/youtube-sp8U8lYrpvM.json) | 已收录 · 发布字幕，未逐字听校 |
 | 2026-11-11 | [那段无能为力的日子，我老婆教我：Ride the wave](https://www.youtube.com/watch?v=84EM7CrDc6M) | [文字](../corpus/dialogues/youtube-84EM7CrDc6M.json) | 已收录 · 发布字幕，未逐字听校 |

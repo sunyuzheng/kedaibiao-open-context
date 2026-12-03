@@ -15,6 +15,18 @@ SPEC.loader.exec_module(MODULE)
 
 
 class SearchTests(unittest.TestCase):
+    def test_later_membership_check_applies_to_media_only(self):
+        snapshot = dict(id="youtube-example", public_verified_at="2026-11-01T20:53:43Z",
+                        source_visibility="public", text_access="public", license="historic-text-licence")
+        row = dict(source_visibility="members-only", text_access="metadata-only", membership_platform="youtube",
+                   membership_url="https://www.youtube.com/example/join", membership_verified_at="2026-12-02")
+        access = MODULE.current_media_access(snapshot, {snapshot["id"]: row})
+        self.assertEqual((access["source_visibility"], access["membership_url"]), ("members-only", row["membership_url"]))
+        self.assertEqual((access["text_access"], access["license"]), ("public", snapshot["license"]))
+        self.assertEqual(snapshot["source_visibility"], "public")
+        row["membership_verified_at"] = "2026-11-01T13:53:42-07:00"
+        self.assertEqual(MODULE.current_media_access(snapshot, {snapshot["id"]: row}), snapshot)
+
     def test_long_context_is_split_on_sections(self):
         body = "简介\n\n## 第一节\n\n内容甲\n\n## 第二节\n\n内容乙"
         chunks = MODULE.chunk_markdown(body, "context")

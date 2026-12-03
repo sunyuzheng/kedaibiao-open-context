@@ -1,0 +1,711 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-_eLp3cVYXJA",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-16",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "12c1fefcba669c6f96aff25ed618bd86086765ebb4a590dc0dc448b52ed82ace",
+    "caption_units_sha256": "60be7fafab4d77405498d5167e657d7a6cf0ddf1fcc9ecc0ed7c424bfd27c2c1",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "12c1fefcba669c6f96aff25ed618bd86086765ebb4a590dc0dc448b52ed82ace",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 74
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 145,
+  "source_family": "https://www.youtube.com/watch?v=_eLp3cVYXJA",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=_eLp3cVYXJA",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "逐字稿能提高效果，但我想先练另一种能力",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.267,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.147,
+      "text": "有很多人认为"
+    },
+    {
+      "end_seconds": 3.267,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 1.267,
+      "text": "做自媒体一定要写逐字稿"
+    },
+    {
+      "end_seconds": 4.88,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.36,
+      "text": "但写逐字稿的问题是什么？"
+    },
+    {
+      "end_seconds": 6.8,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 5.12,
+      "text": "写逐字稿的问题就会让你"
+    },
+    {
+      "end_seconds": 10.0,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.28,
+      "text": "把很多很多的时间，用来写这个逐字稿"
+    },
+    {
+      "end_seconds": 12.21,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.37,
+      "text": "最后你录制的时候呢，也很紧张"
+    },
+    {
+      "end_seconds": 13.89,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.61,
+      "text": "到最后呢，你就没有办法"
+    },
+    {
+      "end_seconds": 17.01,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.21,
+      "text": "很好地去享受你的录制了"
+    },
+    {
+      "end_seconds": 18.29,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.09,
+      "text": "就比如说我现在，我在这儿"
+    },
+    {
+      "end_seconds": 19.33,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 18.29,
+      "text": "一个很好的天气"
+    },
+    {
+      "end_seconds": 20.77,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.33,
+      "text": "我可以到外面跟大家聊天，对吧？"
+    },
+    {
+      "end_seconds": 22.45,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.77,
+      "text": "然后如果是录制逐字稿的话"
+    },
+    {
+      "end_seconds": 25.65,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.77,
+      "text": "我这儿要放一个这样的提词器"
+    },
+    {
+      "end_seconds": 28.05,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.01,
+      "text": "但逐字稿确实是"
+    },
+    {
+      "end_seconds": 30.29,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.05,
+      "text": "如果说你把逐字稿写得好的话"
+    },
+    {
+      "end_seconds": 31.97,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.53,
+      "text": "是可以给你带来更多的流量"
+    },
+    {
+      "end_seconds": 34.25,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 32.73,
+      "text": "因为你打磨得更清楚嘛"
+    },
+    {
+      "end_seconds": 36.17,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 34.25,
+      "text": "然后每句话 hook、\nhook、hook，是吧？"
+    },
+    {
+      "end_seconds": 37.37,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.25,
+      "text": "retention、\nretention、retention"
+    },
+    {
+      "end_seconds": 38.49,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 37.37,
+      "text": "就是留存高了"
+    },
+    {
+      "end_seconds": 39.93,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 38.49,
+      "text": "然后你每一句都很抓人"
+    },
+    {
+      "end_seconds": 42.09,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 40.57,
+      "text": "是可以，但是——"
+    },
+    {
+      "end_seconds": 44.64,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 42.81,
+      "text": "总之就是，我觉得短期"
+    },
+    {
+      "end_seconds": 45.84,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 44.64,
+      "text": "你为了追逐一个目标的话"
+    },
+    {
+      "end_seconds": 47.52,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 45.84,
+      "text": "它是一个很好的方式"
+    },
+    {
+      "end_seconds": 48.88,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 47.84,
+      "text": "但是长期来说的话"
+    },
+    {
+      "end_seconds": 50.88,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 49.2,
+      "text": "我还是觉得大家起码有一个"
+    },
+    {
+      "end_seconds": 54.16,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 51.52,
+      "text": "不使用逐字稿，就可以录视频的能力"
+    },
+    {
+      "end_seconds": 56.64,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 54.16,
+      "text": "这样的话，你就可以随时随地地去录"
+    },
+    {
+      "end_seconds": 57.6,
+      "id": "cue-30",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 56.64,
+      "text": "随时随地地去发"
+    },
+    {
+      "end_seconds": 60.8,
+      "id": "cue-31",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 57.92,
+      "text": "你其实会更喜欢跟镜头表达"
+    },
+    {
+      "end_seconds": 63.49,
+      "id": "cue-32",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 61.09,
+      "text": "像我前面做了一下那个问问立正嘛"
+    },
+    {
+      "end_seconds": 65.73,
+      "id": "cue-33",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 63.57,
+      "text": "然后我才发现，就是我为了做那个"
+    },
+    {
+      "end_seconds": 67.65,
+      "id": "cue-34",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 65.73,
+      "text": "去把我的所有\ncontext 收集到一起"
+    },
+    {
+      "end_seconds": 68.77,
+      "id": "cue-35",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 67.97,
+      "text": "大家可以猜一下"
+    },
+    {
+      "end_seconds": 72.45,
+      "id": "cue-36",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 68.93,
+      "text": "就是我所有发的帖子，加上我的视频"
+    },
+    {
+      "end_seconds": 74.05,
+      "id": "cue-37",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 72.77,
+      "text": "那个文稿都扒下来"
+    },
+    {
+      "end_seconds": 75.41,
+      "id": "cue-38",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 74.05,
+      "text": "然后让AI进行了精校"
+    },
+    {
+      "end_seconds": 76.69,
+      "id": "cue-39",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 75.89,
+      "text": "加起来有多少字儿？"
+    },
+    {
+      "end_seconds": 77.65,
+      "id": "cue-40",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 76.85,
+      "text": "还有两本书"
+    },
+    {
+      "end_seconds": 80.69,
+      "id": "cue-41",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 78.53,
+      "text": "加起来是1100多万字"
+    },
+    {
+      "end_seconds": 82.29,
+      "id": "cue-42",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 81.01,
+      "text": "就是我的两本书加起来"
+    },
+    {
+      "end_seconds": 84.61,
+      "id": "cue-43",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 82.69,
+      "text": "中文书加英文书，是90万字"
+    },
+    {
+      "end_seconds": 86.93,
+      "id": "cue-44",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 85.01,
+      "text": "所以说对应的，它是一个"
+    },
+    {
+      "end_seconds": 89.57,
+      "id": "cue-45",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 87.33,
+      "text": "二十多本书的这样的数量"
+    },
+    {
+      "end_seconds": 90.69,
+      "id": "cue-46",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 90.05,
+      "text": "我还是挺吃惊的"
+    },
+    {
+      "end_seconds": 92.147,
+      "id": "cue-47",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 90.947,
+      "text": "就是我吃惊是因为有这么多"
+    },
+    {
+      "end_seconds": 93.267,
+      "id": "cue-48",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 92.307,
+      "text": "然后我也没有想到有这么多"
+    },
+    {
+      "end_seconds": 95.347,
+      "id": "cue-49",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 93.587,
+      "text": "我以为可能是两三百万的这种级别"
+    },
+    {
+      "end_seconds": 96.913,
+      "id": "cue-50",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 95.633,
+      "text": "然后为什么能积累这么多？"
+    },
+    {
+      "end_seconds": 99.313,
+      "id": "cue-51",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 97.233,
+      "text": "就是因为我在跟大家聊天的时候"
+    },
+    {
+      "end_seconds": 100.113,
+      "id": "cue-52",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 99.313,
+      "text": "我是很享受的"
+    },
+    {
+      "end_seconds": 102.353,
+      "id": "cue-53",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 100.273,
+      "text": "我是在跟朋友聊天的方式一样"
+    },
+    {
+      "end_seconds": 103.633,
+      "id": "cue-54",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 102.433,
+      "text": "然后我是在这样的一个地方"
+    },
+    {
+      "end_seconds": 104.353,
+      "id": "cue-55",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 103.633,
+      "text": "想到什么说什么"
+    },
+    {
+      "end_seconds": 105.633,
+      "id": "cue-56",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 104.673,
+      "text": "虽然说我脑子里边"
+    },
+    {
+      "end_seconds": 107.953,
+      "id": "cue-57",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 105.873,
+      "text": "其实已经有了一个大概的"
+    },
+    {
+      "end_seconds": 111.117,
+      "id": "cue-58",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 108.113,
+      "text": "这种叫 milestone 吧，\n就是这个里程碑"
+    },
+    {
+      "end_seconds": 113.677,
+      "id": "cue-59",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 111.277,
+      "text": "就是我今天要跟大家聊的，我知道"
+    },
+    {
+      "end_seconds": 114.477,
+      "id": "cue-60",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 113.757,
+      "text": "我要聊几件事儿"
+    },
+    {
+      "end_seconds": 117.837,
+      "id": "cue-61",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 114.797,
+      "text": "我要聊，你写逐字稿"
+    },
+    {
+      "end_seconds": 119.677,
+      "id": "cue-62",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 117.837,
+      "text": "可以帮助你提升视频的效果"
+    },
+    {
+      "end_seconds": 120.717,
+      "id": "cue-63",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 119.677,
+      "text": "但是不写逐字稿"
+    },
+    {
+      "end_seconds": 123.037,
+      "id": "cue-64",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 120.717,
+      "text": "可能让你更喜欢视频这件事儿"
+    },
+    {
+      "end_seconds": 124.877,
+      "id": "cue-65",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 123.437,
+      "text": "我要给大家举一个例子"
+    },
+    {
+      "end_seconds": 125.837,
+      "id": "cue-66",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 124.957,
+      "text": "用我自己的例子"
+    },
+    {
+      "end_seconds": 127.677,
+      "id": "cue-67",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 126.237,
+      "text": "然后我要去跟大家聊"
+    },
+    {
+      "end_seconds": 129.757,
+      "id": "cue-68",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 127.997,
+      "text": "就是这个里程碑的这件事儿"
+    },
+    {
+      "end_seconds": 131.677,
+      "id": "cue-69",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 129.757,
+      "text": "就是我今天要把什么观点给表达清楚？"
+    },
+    {
+      "end_seconds": 133.677,
+      "id": "cue-70",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 131.917,
+      "text": "表达清楚了，我这些视频就录完了"
+    },
+    {
+      "end_seconds": 135.994,
+      "id": "cue-71",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 133.994,
+      "text": "虽然说，它可能不像写逐字稿一样"
+    },
+    {
+      "end_seconds": 139.434,
+      "id": "cue-72",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 136.234,
+      "text": "大家听着，那么一句话抓一句话"
+    },
+    {
+      "end_seconds": 142.394,
+      "id": "cue-73",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 139.754,
+      "text": "但是我觉得，\n起码我把观点给大家分享了"
+    },
+    {
+      "end_seconds": 144.714,
+      "id": "cue-74",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 142.474,
+      "text": "然后我自己录这个视频本身，\n也是开心的"
+    }
+  ],
+  "video_id": "_eLp3cVYXJA",
+  "yuzheng_stance_weight": "not-evidence"
+}

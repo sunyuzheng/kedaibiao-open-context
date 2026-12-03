@@ -1,0 +1,225 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-HfdnZQHOCJk",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-25",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "051fd6d5756e60e9568849c277512558aff3ad5761934ec16139397dcaa630a4",
+    "caption_units_sha256": "56cb5c83a4c45358e6f89b0244304afb5949292ffb280c274bc83f7771e0d3c1",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "051fd6d5756e60e9568849c277512558aff3ad5761934ec16139397dcaa630a4",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 20
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 39,
+  "source_family": "https://www.youtube.com/watch?v=HfdnZQHOCJk",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=HfdnZQHOCJk",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "买东西希望越来越便宜，做生意却不能只打价格战",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.9729999999999999,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.053,
+      "text": "我们在做消费者的时候"
+    },
+    {
+      "end_seconds": 3.573,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 1.9729999999999999,
+      "text": "希望东西越来越便宜"
+    },
+    {
+      "end_seconds": 5.413,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.893,
+      "text": "但是我们在做\n生产端的时候"
+    },
+    {
+      "end_seconds": 6.773,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 5.413,
+      "text": "希望东西越来越贵"
+    },
+    {
+      "end_seconds": 10.053,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.173,
+      "text": "所以说大家\n无论是个人成长"
+    },
+    {
+      "end_seconds": 12.373,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.213,
+      "text": "还是做生意\n还是在找职业规划"
+    },
+    {
+      "end_seconds": 14.853,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.173,
+      "text": "要去那种通胀的环境"
+    },
+    {
+      "end_seconds": 16.133,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.933,
+      "text": "而不是通缩的环境"
+    },
+    {
+      "end_seconds": 18.373,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 16.453,
+      "text": "通胀的环境就是\n东西越来越贵"
+    },
+    {
+      "end_seconds": 20.613,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 18.453,
+      "text": "通缩的环境就是\n东西越来越便宜"
+    },
+    {
+      "end_seconds": 22.895,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 21.135,
+      "text": "如果大家只管价格的话"
+    },
+    {
+      "end_seconds": 25.855,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 23.295,
+      "text": "那其实是很难\n通过这个利润"
+    },
+    {
+      "end_seconds": 27.295,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.855,
+      "text": "来驱动进一步的研发"
+    },
+    {
+      "end_seconds": 28.815,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.295,
+      "text": "驱动下一个创新"
+    },
+    {
+      "end_seconds": 30.175,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 29.135,
+      "text": "大家没有差异化的时候"
+    },
+    {
+      "end_seconds": 32.015,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.175,
+      "text": "就更只能比拼价格"
+    },
+    {
+      "end_seconds": 33.375,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 32.255,
+      "text": "然后东西就会陷入"
+    },
+    {
+      "end_seconds": 35.362,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 33.522,
+      "text": "价格竞争和内卷的循环"
+    },
+    {
+      "end_seconds": 36.882,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 35.682,
+      "text": "我们是希望识别"
+    },
+    {
+      "end_seconds": 38.322,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 37.122,
+      "text": "然后避免这样的环境的"
+    }
+  ],
+  "video_id": "HfdnZQHOCJk",
+  "yuzheng_stance_weight": "not-evidence"
+}

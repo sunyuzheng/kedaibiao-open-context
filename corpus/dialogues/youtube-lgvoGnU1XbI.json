@@ -1,0 +1,288 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-lgvoGnU1XbI",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-29",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "972214233ee71baef3e8fc76b0726690e24586544baa4241357a0e652da085d6",
+    "caption_units_sha256": "ada03b0c4775fa3f5ec064bc86340dc403851abfd8cb8503b17df8c33a7abdd8",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "972214233ee71baef3e8fc76b0726690e24586544baa4241357a0e652da085d6",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 27
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 48,
+  "source_family": "https://www.youtube.com/watch?v=lgvoGnU1XbI",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=lgvoGnU1XbI",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "9块9引流课是通用做法，为什么我偏偏不做？",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 2.707,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.067,
+      "text": "昨天有一个做知识付费的\n朋友问我"
+    },
+    {
+      "end_seconds": 4.533,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 2.707,
+      "text": "为什么不做那种9块9的"
+    },
+    {
+      "end_seconds": 8.433,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.593,
+      "text": "引流课，这是\n中国的知识付费"
+    },
+    {
+      "end_seconds": 10.273,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 8.433,
+      "text": "可以说几乎的通用做法"
+    },
+    {
+      "end_seconds": 11.073,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.273,
+      "text": "就是你不可能不做"
+    },
+    {
+      "end_seconds": 12.433,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.313,
+      "text": "但是我没做，为什么"
+    },
+    {
+      "end_seconds": 14.113,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.833,
+      "text": "因为我觉得9块9课"
+    },
+    {
+      "end_seconds": 17.153,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.273,
+      "text": "就是一个\n我价值观上无法认同的东西"
+    },
+    {
+      "end_seconds": 20.033,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 18.433,
+      "text": "这个课的唯一目的"
+    },
+    {
+      "end_seconds": 21.233,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.033,
+      "text": "就是把你给引进来"
+    },
+    {
+      "end_seconds": 22.113,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 21.233,
+      "text": "然后你已经付了款"
+    },
+    {
+      "end_seconds": 24.087,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.647,
+      "text": "在里边反复地宣传"
+    },
+    {
+      "end_seconds": 25.847,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 24.087,
+      "text": "它那个所谓的\n更高客单价的东西"
+    },
+    {
+      "end_seconds": 27.447,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.847,
+      "text": "然后去进行转化\n的这么一个步骤"
+    },
+    {
+      "end_seconds": 30.167,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.247,
+      "text": "之所以IP们\n或者说是这些人"
+    },
+    {
+      "end_seconds": 32.202,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.167,
+      "text": "会设置这个9块9的门槛"
+    },
+    {
+      "end_seconds": 33.562,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 32.442,
+      "text": "就是为了转化"
+    },
+    {
+      "end_seconds": 35.162,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 33.562,
+      "text": "就是为了洗出来\n一群人去转化"
+    },
+    {
+      "end_seconds": 36.362,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 35.402,
+      "text": "然后我就不想干这件事儿"
+    },
+    {
+      "end_seconds": 38.362,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.842,
+      "text": "然后我觉得\n我用免费的东西"
+    },
+    {
+      "end_seconds": 39.322,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 38.362,
+      "text": "大家来，大家觉得好"
+    },
+    {
+      "end_seconds": 41.002,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 39.322,
+      "text": "然后去买我\n后面的那些东西"
+    },
+    {
+      "end_seconds": 42.522,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 41.322,
+      "text": "一个是会员"
+    },
+    {
+      "end_seconds": 43.802,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 42.602,
+      "text": "给你提供行动的场所"
+    },
+    {
+      "end_seconds": 44.922,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 43.962,
+      "text": "一个是AI的课程"
+    },
+    {
+      "end_seconds": 46.762,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 44.922,
+      "text": "给你提供一个\n系统的培训就行了"
+    },
+    {
+      "end_seconds": 47.915,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 47.035,
+      "text": "价值观不符，就不做了呗"
+    }
+  ],
+  "video_id": "lgvoGnU1XbI",
+  "yuzheng_stance_weight": "not-evidence"
+}

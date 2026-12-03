@@ -14,7 +14,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from rights import LICENSE_TEXTS, REFERENCE_USE, RETAINED
-from search import appearance_transcript_bindings
+from search import appearance_transcript_bindings, current_media_access, video_access_catalog
 
 ROOT = Path(__file__).resolve().parents[1]
 GENERATED = "<!-- 由 scripts/build_index.py 根据 catalog/ 生成，请不要手改。Generated from catalog/; do not edit by hand. -->"
@@ -164,7 +164,7 @@ def community_page(root: Path) -> str:
         "",
         "# 社区帖子与评论",
         "",
-        f"立正在超线性学院（Superlinear Academy）发布的 {len(posts)} 篇帖子和 {len(comments)} 条评论，按发布时间从新到旧排列。全文按{license_link(page, 'CC-BY-4.0')}开放，注明作者和出处即可转载、改编。",
+        f"立正在超线性学院（Superlinear Academy）发布的 {len(posts)} 篇帖子和 {len(comments)} 条评论，按发布时间从新到旧排列。收录的第一方文字采用{license_link(page, 'CC-BY-4.0')}。节选另有标注，文中第三方引文保留原权利。",
         "",
         f"- **会员空间**：{members} 篇原帖发在需要会员的空间，作者已授权开放这些帖子的正文；同一页面上其他成员的内容不在这里。",
         f"- **机器可读**：{link(page, 'catalog/community-posts.jsonl', 'catalog/community-posts.jsonl')} · {link(page, 'catalog/community-comments.jsonl', 'catalog/community-comments.jsonl')}",
@@ -175,6 +175,8 @@ def community_page(root: Path) -> str:
         body = []
         for row in rows:
             tags = [cell(row.get("space") or "")]
+            if row.get("text_coverage") == "excerpt":
+                tags.append("原文节选")
             if row.get("source_visibility") == "members-only":
                 tags.append("会员空间")
             body.append([day(row.get("published_at")), link(page, row["title"], row["corpus_path"]), " · ".join(t for t in tags if t), f"[原帖]({row['url']})"])
@@ -302,7 +304,8 @@ def video_page(root: Path) -> str:
         body = [
             [day(row.get("published_at")), f"[{cell(row['title'])}]({row['url']})",
              link(page, "全文", row["corpus_path"]) if row.get("transcript_included")
-             else link(page, "原稿", row["dialogue_path"]) if row.get("dialogue_path") else "—", video_kind(row)]
+             else link(page, "原稿", row["dialogue_path"]) if row.get("dialogue_path") else "—",
+             video_kind(row) + (" · 会员视频" if row.get("source_visibility") == "members-only" and not row.get("transcript_included") else "")]
             for row in rows
         ]
         out += ["", f"## {year}（{len(rows)} 条）", "", *table(["日期", "视频", "字幕", "类型"], body)]
@@ -355,14 +358,14 @@ def knowledge_bank_page(root: Path) -> str:
         "",
         "# Knowledge Bank 目录",
         "",
-        f"超线性学院 Knowledge Bank 的 {len(rows)} 篇公开文章。立正本人的 {full} 篇有全文，链接到社区帖子全文；其他作者的文章这里只列标题、作者、日期和链接，全文请到原站阅读，权利归原作者。",
+        f"超线性学院 Knowledge Bank 的 {len(rows)} 篇公开文章。立正本人的 {full} 篇有全文。收录节选的文章另有标注。其他作者的文章这里只列标题、作者、日期和链接，全文请到原站阅读，权利归原作者。",
         "",
         f"机器可读：{link(page, 'catalog/knowledge-bank.jsonl', 'catalog/knowledge-bank.jsonl')}",
     ]
     for year, group in by_year(rows):
         body = [
             [day(row.get("published_at")), f"[{cell(row['title'])}]({row['url']})", cell(row.get("author")),
-             link(page, "全文", row["corpus_path"]) if row.get("full_text_included") else "—"]
+             link(page, "节选" if row.get("text_coverage") == "excerpt" else "全文", row["corpus_path"]) if row.get("corpus_path") else "—"]
             for row in group
         ]
         out += ["", f"## {year}（{len(group)} 篇）", "", *table(["日期", "标题", "作者", "全文"], body)]
@@ -530,7 +533,7 @@ def hub_page(root: Path) -> str:
     listed = [
         ["视频目录", f"{len(videos)} 条", link(page, "视频目录", "index/videos.md"), link(page, "catalog/videos.jsonl", "catalog/videos.jsonl"), f"{groups['listed']} 条只有目录、没有字幕"],
         ["其中：短视频", f"{len(shorts)} 条", link(page, "短视频目录", "index/short-videos.md"), link(page, "catalog/videos.jsonl", "catalog/videos.jsonl"), "分别列出文字与待补原因"],
-        ["Knowledge Bank", f"{len(kb)} 篇", link(page, "Knowledge Bank 目录", "index/knowledge-bank.md"), link(page, "catalog/knowledge-bank.jsonl", "catalog/knowledge-bank.jsonl"), f"立正的 {sum(bool(r.get('full_text_included')) for r in kb)} 篇有全文，其他作者只列标题和链接"],
+        ["Knowledge Bank", f"{len(kb)} 篇", link(page, "Knowledge Bank 目录", "index/knowledge-bank.md"), link(page, "catalog/knowledge-bank.jsonl", "catalog/knowledge-bank.jsonl"), f"立正的 {sum(bool(r.get('full_text_included')) for r in kb)} 篇有全文，节选另标，其他作者只列标题和链接"],
     ]
     appearances_path = root / "catalog/guest-appearances.jsonl"
     if appearances_path.exists():
@@ -602,8 +605,10 @@ def dialogue_page(root: Path) -> str:
         for identity, appearance in appearance_transcript_bindings(read_jsonl(appearances_path)).items():
             participants[identity] = [p["speaker_name"] for p in appearance["participants"]]
     rows = []
+    video_access = video_access_catalog(root)
     for binding in policy["records"]:
         data = json.loads((root / binding["corpus_path"]).read_text())
+        data = current_media_access(data, video_access)
         rows.append({**data, "corpus_path": binding["corpus_path"], "participant_names": "；".join(participants.get(data["id"], []))})
     out = [GENERATED, "", "# 对谈原文", "",
         "原文保留每句文字、时间码、发言归属和质量记录，直接参与检索。节目参与者来自共享嘉宾目录或独立的做客节目目录。",
@@ -612,7 +617,8 @@ def dialogue_page(root: Path) -> str:
         *table(["日期", "原文", "节目参与者目录", "文字待核项", "媒体", "许可"], [
             [cell(day(row["published_at"])), link(page, row["title"], row["corpus_path"]),
              cell(row.get("participant_names") or "目录未列姓名"), str(row["quality"]["unresolved_count"]),
-             link(page, "原媒体", row["source_url"]), license_link(page, row["license"])] for row in newest_first(rows)], numeric={3})]
+             link(page, "频道会员观看" if row.get("source_visibility") == "members-only" and row.get("membership_platform") == "youtube" else "原媒体", row["source_url"]),
+             license_link(page, row["license"])] for row in newest_first(rows)], numeric={3})]
     return "\n".join(out) + "\n"
 
 

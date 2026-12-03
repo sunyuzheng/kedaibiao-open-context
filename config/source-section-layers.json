@@ -70,6 +70,160 @@
       "writer": "AI",
       "content_origin": "ai-synthesis",
       "generation_method": "source-declared-ai-written"
+    },
+    {
+      "path": "corpus/community-posts/20261007-ivanka-russell-work-ai-life-20261006-37189118.md",
+      "source_id": "circle-37189118",
+      "source_sha256": "8c25d471e17fe00eae60131c47d1c90e6e502d97d4d098b3883bf91346d0e7fb",
+      "layer": "derived",
+      "whole_body": true,
+      "writer": "整理者（未确认）",
+      "content_origin": "published-editorial-adaptation",
+      "generation_method": "source-declared-editorial-adaptation",
+      "classification_basis": "公开回放页以节目导读、对谈整理或大师课高光的形式发表。所载转述按伴读文字使用，逐字发言须核对原节目。"
+    },
+    {
+      "path": "corpus/community-posts/20261008-where-yages-engineering-ability-comes-from-37223193.md",
+      "source_id": "circle-37223193",
+      "source_sha256": "1221b97aa9a128982d3eec815fcd89eef305ce40831f982dd312eec363cd5cdf",
+      "layer": "derived",
+      "whole_body": true,
+      "writer": "整理者（未确认）",
+      "content_origin": "published-editorial-adaptation",
+      "generation_method": "source-declared-editorial-adaptation",
+      "classification_basis": "公开回放页以节目导读、对谈整理或大师课高光的形式发表。所载转述按伴读文字使用，逐字发言须核对原节目。"
+    },
+    {
+      "path": "corpus/community-posts/20261009-shuyang-good-business-20261008-37265013.md",
+      "source_id": "circle-37265013",
+      "source_sha256": "3ba5f925473412b5fb2441de0cb261b8033b67cc78a400272c1947da78155116",
+      "layer": "derived",
+      "whole_body": true,
+      "writer": "整理者（未确认）",
+      "content_origin": "published-editorial-adaptation",
+      "generation_method": "source-declared-editorial-adaptation",
+      "classification_basis": "公开回放页以节目导读、对谈整理或大师课高光的形式发表。所载转述按伴读文字使用，逐字发言须核对原节目。"
+    },
+    {
+      "path": "corpus/community-posts/20261010-lvbai-one-sword-marketing-compounding-37291602.md",
+      "source_id": "circle-37291602",
+      "source_sha256": "c835afe766f77bc22fca6cedb88193e3a55ee0334214d2aba0562cf8da3bd967",
+      "layer": "derived",
+      "whole_body": true,
+      "writer": "整理者（未确认）",
+      "content_origin": "published-editorial-adaptation",
+      "generation_method": "source-declared-editorial-adaptation",
+      "classification_basis": "公开回放页以节目导读、对谈整理或大师课高光的形式发表。所载转述按伴读文字使用，逐字发言须核对原节目。"
+    },
+    {
+      "path": "corpus/community-posts/20261010-chang-chen-find-the-right-users-37298777.md",
+      "source_id": "circle-37298777",
+      "source_sha256": "fac6beccb795a089f6e080978a5948ce16ccc2caa6a0136756234c669bde24a3",
+      "layer": "derived",
+      "whole_body": true,
+      "writer": "整理者（未确认）",
+      "content_origin": "published-editorial-adaptation",
+      "generation_method": "source-declared-editorial-adaptation",
+      "classification_basis": "公开回放页以节目导读、对谈整理或大师课高光的形式发表。所载转述按伴读文字使用，逐字发言须核对原节目。"
+    },
+    {
+      "path": "corpus/community-posts/20261014-harvard-jeff-not-just-studying-37399401.md",
+      "source_id": "circle-37399401",
+      "source_sha256": "0218302f2103eeab2339695bd35acccc54ec022ccfbb83a12a7d6f88e7d36b5f",
+      "layer": "derived",
+      "whole_body": true,
+      "writer": "整理者（未确认）",
+      "content_origin": "published-editorial-adaptation",
+      "generation_method": "source-declared-editorial-adaptation",
+      "classification_basis": "公开回放页以节目导读、对谈整理或大师课高光的形式发表。所载转述按伴读文字使用，逐字发言须核对原节目。"
+    },
+    {
+      "path": "corpus/community-posts/20261023-hanhan-lizheng-work-to-business-37700632.md",
+      "source_id": "circle-37700632",
+      "source_sha256": "89f5155fdf062c09a5e05bb7f96561639478bcd2477247cfb97387b9483a34d9",
+      "layer": "derived",
+      "whole_body": true,
+      "writer": "整理者（未确认）",
+      "content_origin": "published-editorial-adaptation",
+      "generation_method": "source-declared-editorial-adaptation",
+      "classification_basis": "公开回放页以节目导读、对谈整理或大师课高光的形式发表。所载转述按伴读文字使用，逐字发言须核对原节目。"
+    },
+    {
+      "path": "corpus/community-posts/20261027-minggao-lizheng-ai-partner-37814395.md",
+      "source_id": "circle-37814395",
+      "source_sha256": "fdd2205ab3dfed761e93c6efcd340d9cd9953a5772f31a6a4a9447c8133c7967",
+      "layer": "derived",
+      "whole_body": true,
+      "writer": "整理者（未确认）",
+      "content_origin": "published-editorial-adaptation",
+      "generation_method": "source-declared-editorial-adaptation",
+      "classification_basis": "公开回放页以节目导读、对谈整理或大师课高光的形式发表。所载转述按伴读文字使用，逐字发言须核对原节目。"
+    },
+    {
+      "path": "corpus/community-posts/20261029-ai-answers-what-courses-give-37889138.md",
+      "source_id": "circle-37889138",
+      "source_sha256": "c89f3b5c79d9a7d7993de5f8b7612f8bf847a419da2e0b931c1f82b3e08d2c9c",
+      "layer": "derived",
+      "whole_body": true,
+      "writer": "整理者（未确认）",
+      "content_origin": "published-editorial-adaptation",
+      "generation_method": "source-declared-editorial-adaptation",
+      "classification_basis": "公开回放页以节目导读、对谈整理或大师课高光的形式发表。所载转述按伴读文字使用，逐字发言须核对原节目。"
+    },
+    {
+      "path": "corpus/community-posts/20261108-davin-dong-how-ai-companies-hire-38228965.md",
+      "source_id": "circle-38228965",
+      "source_sha256": "f9808ee70a07bac196f5c01b75ffbb5ef976f4e69bc79ae764bef7447bd8fb9c",
+      "layer": "derived",
+      "whole_body": true,
+      "writer": "整理者（未确认）",
+      "content_origin": "published-editorial-adaptation",
+      "generation_method": "source-declared-editorial-adaptation",
+      "classification_basis": "公开回放页以节目导读、对谈整理或大师课高光的形式发表。所载转述按伴读文字使用，逐字发言须核对原节目。"
+    },
+    {
+      "path": "corpus/community-posts/20261121-live-qa-lizheng-03-replay-38639774.md",
+      "source_id": "circle-38639774",
+      "source_sha256": "11e4719196a7e10db9d88ee32bdf95b514e7efe0e756cab38c51371f8dd1f991",
+      "layer": "derived",
+      "whole_body": true,
+      "writer": "整理者（未确认）",
+      "content_origin": "published-editorial-adaptation",
+      "generation_method": "source-declared-editorial-adaptation",
+      "classification_basis": "公开回放页以节目导读、对谈整理或大师课高光的形式发表。所载转述按伴读文字使用，逐字发言须核对原节目。"
+    },
+    {
+      "path": "corpus/community-posts/20261123-thomas-joe-lizheng-event-replay-38696435.md",
+      "source_id": "circle-38696435",
+      "source_sha256": "f6d9de6c544765024422a0bd91b2c839b2c5cae2cf1839b65711c3a9b0db752b",
+      "layer": "derived",
+      "whole_body": true,
+      "writer": "整理者（未确认）",
+      "content_origin": "published-editorial-adaptation",
+      "generation_method": "source-declared-editorial-adaptation",
+      "classification_basis": "公开回放页以节目导读、对谈整理或大师课高光的形式发表。所载转述按伴读文字使用，逐字发言须核对原节目。"
+    },
+    {
+      "path": "corpus/community-posts/20261124-lynn-lizheng-event-replay-38735513.md",
+      "source_id": "circle-38735513",
+      "source_sha256": "b614a47f819e96b4b5d42a8d5509c9684c6420ab05271aab9704259eca56ff1f",
+      "layer": "derived",
+      "whole_body": true,
+      "writer": "整理者（未确认）",
+      "content_origin": "published-editorial-adaptation",
+      "generation_method": "source-declared-editorial-adaptation",
+      "classification_basis": "公开回放页以节目导读、对谈整理或大师课高光的形式发表。所载转述按伴读文字使用，逐字发言须核对原节目。"
+    },
+    {
+      "path": "corpus/community-posts/20261125-zimeiti-live-replay-lizheng-jiabin-38756976.md",
+      "source_id": "circle-38756976",
+      "source_sha256": "012d07df910ce4e9993b6ac5bf278c139bbbcdc4034c772a17feb203d9d9c187",
+      "layer": "derived",
+      "whole_body": true,
+      "writer": "整理者（未确认）",
+      "content_origin": "published-editorial-adaptation",
+      "generation_method": "source-declared-editorial-adaptation",
+      "classification_basis": "公开回放页以节目导读、对谈整理或大师课高光的形式发表。所载转述按伴读文字使用，逐字发言须核对原节目。"
     }
   ]
 }

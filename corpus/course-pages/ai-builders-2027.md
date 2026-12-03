@@ -4,8 +4,8 @@ title: "AI Builders 2027课程页：三门课学什么、怎么学、价格、�
 author: "Yuzheng Sun"
 publisher: "Yuzheng Sun"
 original_author: "Yuzheng Sun"
-snapshot_at: "2026-11-19"
-published_at: "2026-11-19"
+snapshot_at: "2026-12-02"
+published_at: "2026-12-02"
 content_status: "current"
 rights_scope: "first-party"
 license: "CC-BY-4.0"
@@ -33,7 +33,7 @@ attribution_note: "超线性学院官方页面上的文字，由立正和鸭哥�
 
 # AI Builders 2027课程页：三门课学什么、怎么学、价格、两位老师和常见问题
 
-> 原页面：[https://ai-builders.com/](https://ai-builders.com/) · 本份文字取自 2026-11-19 的页面。
+> 原页面：[https://ai-builders.com/](https://ai-builders.com/) · 本份文字取自 2026-12-02 的页面。
 
 ### 同样的AI， 为什么有人用得更好？
 
@@ -241,7 +241,7 @@ AI Builders教材今年11月刚整本重写，现在买到的就是新版；另�
 
 - 12个月会员 · 另赠Stay Superlinear会员：闭门大师课：请嘉宾来讲的直播课，有回放 · 鸭哥自己在用的一套AI技能包（Skills Registry） · 做好的应用一键部署上线（AI Builder Space） · 带着工作和项目问题来问（会员Q&A） · 了解完整会员权益
 
-- 一年以后 · 想续会员：按创始会员价（Founding价）$149/年（¥999/年），连续续费价格不变（限前3,000名会员）。 · 不续：三门课、以后的更新和课程评论区都照常；用AI Builder Space部署的应用再保留一年。
+- 一年以后 · 想续会员：按创始会员价（Founding价）$149/年（¥999/年），连续续费价格不变（限前3,000名会员）。 · 不续：三门课、以后的更新和课程评论区都照常。用AI Builder Space部署的应用，从首次部署之日起至少保留一年；满一年不代表会自动删掉。
 
 - 证书 · AI Builders、AI Architect中文版结业证书
 
@@ -281,7 +281,7 @@ AI Builders教材今年11月刚整本重写，现在买到的就是新版；另�
 
 ## 人在国内能学吗？
 
-能。最好能用上Claude Code或Codex；用不了的话，换成DeepSeek这类国内能直接用的模型也可以，学的方法是一样的。
+能，不一定要用国外模型。鸭哥实测WorkBuddy搭配GLM 5.3 Flash可以跟课，体验比GPT差一些。如果已有使用国外工具的条件，也可以选择Codex。
 
 #### 怎么学
 
@@ -295,7 +295,7 @@ AI Builders教材今年11月刚整本重写，现在买到的就是新版；另�
 
 ## 学这门课，AI工具要另外花钱吗？
 
-要。课程不含AI工具的订阅费，自己订一个AI编程工具的Pro档就够，比如Claude Code或Codex。
+要，课程不含AI工具的订阅费。正常跟课、做练习，ChatGPT Plus通常就够了，可以按每月约20美元估算。做自己的大型项目时，如果用量增加、Plus不够用，再考虑升级。
 
 ## 三门课应该按什么顺序学？
 
@@ -313,7 +313,7 @@ AI Builders 2027是本页的完整学习计划，包含AI Coding、AI Builders�
 
 ## 会员到期不续费，我部署的应用还在吗？
 
-还在。用AI Builder Space部署的应用，会员到期后再保留一年。三门课、以后的更新和课程评论区不受会员到期影响。
+用AI Builder Space部署的应用，从首次部署之日起至少保留一年；满一年不代表会自动删掉。三门课、以后的更新和课程评论区不受会员到期影响。
 
 ## 刚加入Stay Superlinear，后来想学AI Builders 2027怎么办？
 

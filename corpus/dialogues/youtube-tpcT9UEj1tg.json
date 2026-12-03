@@ -1,0 +1,468 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-tpcT9UEj1tg",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-22",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "512d72ab98752111971cf4036939ea6b586106ff54f8a49d67f120d1e0bb71b1",
+    "caption_units_sha256": "ab50292d50aef2c910c48e8914ae69dc76aad5deb00a6956ada1bb50afde543b",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "512d72ab98752111971cf4036939ea6b586106ff54f8a49d67f120d1e0bb71b1",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 47
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 83,
+  "source_family": "https://www.youtube.com/watch?v=tpcT9UEj1tg",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=tpcT9UEj1tg",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "产品前三版可以扔掉，但别把力气用错地方",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.9729999999999999,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.053,
+      "text": "做产品有这么\n几个第一性原理"
+    },
+    {
+      "end_seconds": 4.773,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 2.8529999999999998,
+      "text": "第一，没有人可以想清楚"
+    },
+    {
+      "end_seconds": 6.133,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.773,
+      "text": "你这个产品\n应该长什么样子"
+    },
+    {
+      "end_seconds": 7.413,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.213,
+      "text": "没有人可以想清楚标准"
+    },
+    {
+      "end_seconds": 9.093,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.973,
+      "text": "第二呢，就是迭代"
+    },
+    {
+      "end_seconds": 10.773,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 9.253,
+      "text": "你要在迭代的过程中"
+    },
+    {
+      "end_seconds": 12.053,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.773,
+      "text": "人脑才能想清楚"
+    },
+    {
+      "end_seconds": 14.373,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.373,
+      "text": "然后迭代的\n第一版、第二版、第三版"
+    },
+    {
+      "end_seconds": 15.493,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.373,
+      "text": "你都直接可以扔掉"
+    },
+    {
+      "end_seconds": 17.413,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.813,
+      "text": "你在第四版的时候\n应该重做"
+    },
+    {
+      "end_seconds": 19.733,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.413,
+      "text": "才有可能把这个\n产品做到八十分"
+    },
+    {
+      "end_seconds": 22.583,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.263,
+      "text": "数据是有的\n我们做实验的时候"
+    },
+    {
+      "end_seconds": 25.383,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.583,
+      "text": "就会发现80%的hypothesis\n都是错的"
+    },
+    {
+      "end_seconds": 27.223,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.703,
+      "text": "就是所有\n上实验的这些东西"
+    },
+    {
+      "end_seconds": 28.583,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.383,
+      "text": "三分之一是负向的"
+    },
+    {
+      "end_seconds": 30.183,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.583,
+      "text": "三分之一是没有效果的"
+    },
+    {
+      "end_seconds": 31.143,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.183,
+      "text": "三分之一是正向的"
+    },
+    {
+      "end_seconds": 31.783,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 31.143,
+      "text": "而且正向的理由"
+    },
+    {
+      "end_seconds": 33.783,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 31.783,
+      "text": "经常和大家说的\n那个理由还不一样"
+    },
+    {
+      "end_seconds": 35.223,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 33.783,
+      "text": "而且正向的数量级"
+    },
+    {
+      "end_seconds": 36.263,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 35.623,
+      "text": "大家想的还不一样"
+    },
+    {
+      "end_seconds": 38.423,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.663,
+      "text": "第二个呢，就是一个产品"
+    },
+    {
+      "end_seconds": 41.863,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 39.383,
+      "text": "如果说你去做\n任何一个大产品"
+    },
+    {
+      "end_seconds": 43.463,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 41.863,
+      "text": "你都会发现第一版\n第二版第三版"
+    },
+    {
+      "end_seconds": 45.543,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 43.543,
+      "text": "你写一本书\n第一版第二版第三版"
+    },
+    {
+      "end_seconds": 48.093,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 45.543,
+      "text": "你想个idea\n第一版第二版第三版"
+    },
+    {
+      "end_seconds": 49.613,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 48.253,
+      "text": "都不重要，你就是要重写"
+    },
+    {
+      "end_seconds": 51.053,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 49.613,
+      "text": "重写到第三版\n第四版的时候"
+    },
+    {
+      "end_seconds": 52.493,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 51.373,
+      "text": "你才能搞清楚这个东西"
+    },
+    {
+      "end_seconds": 53.693,
+      "id": "cue-30",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 52.493,
+      "text": "到底什么是好\n什么是不好"
+    },
+    {
+      "end_seconds": 55.093,
+      "id": "cue-31",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 53.893,
+      "text": "再有一个道理\n就是一定要去"
+    },
+    {
+      "end_seconds": 55.893,
+      "id": "cue-32",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 55.093,
+      "text": "work on the\nconstraint"
+    },
+    {
+      "end_seconds": 56.693,
+      "id": "cue-33",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 55.893,
+      "text": "of the business"
+    },
+    {
+      "end_seconds": 58.533,
+      "id": "cue-34",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 56.933,
+      "text": "这个是经济学\n古老的一个原理"
+    },
+    {
+      "end_seconds": 59.973,
+      "id": "cue-35",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 58.693,
+      "text": "就是叫做TOC"
+    },
+    {
+      "end_seconds": 62.327,
+      "id": "cue-36",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 60.053,
+      "text": "Theory of \nConstraints"
+    },
+    {
+      "end_seconds": 64.247,
+      "id": "cue-37",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 62.567,
+      "text": "你在一个生产流程里边"
+    },
+    {
+      "end_seconds": 67.207,
+      "id": "cue-38",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 65.047,
+      "text": "你要看到\n什么地方是卡住的"
+    },
+    {
+      "end_seconds": 68.967,
+      "id": "cue-39",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 67.607,
+      "text": "如果说其他地方转得再快"
+    },
+    {
+      "end_seconds": 72.087,
+      "id": "cue-40",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 68.967,
+      "text": "但是整个business\n的这个链条里边"
+    },
+    {
+      "end_seconds": 73.927,
+      "id": "cue-41",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 72.087,
+      "text": "卡住的那一环\n没有优化的话"
+    },
+    {
+      "end_seconds": 75.367,
+      "id": "cue-42",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 74.247,
+      "text": "那你整个business\n的output"
+    },
+    {
+      "end_seconds": 76.087,
+      "id": "cue-43",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 75.367,
+      "text": "还是不能上升"
+    },
+    {
+      "end_seconds": 76.967,
+      "id": "cue-44",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 76.087,
+      "text": "你应该把所有的资源"
+    },
+    {
+      "end_seconds": 79.047,
+      "id": "cue-45",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 77.207,
+      "text": "都怼到这个constraint\nof the business"
+    },
+    {
+      "end_seconds": 81.047,
+      "id": "cue-46",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 79.287,
+      "text": "去提高这里的\nthroughput"
+    },
+    {
+      "end_seconds": 83.047,
+      "id": "cue-47",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 81.447,
+      "text": "然后整个business\n才能做得更好"
+    }
+  ],
+  "video_id": "tpcT9UEj1tg",
+  "yuzheng_stance_weight": "not-evidence"
+}

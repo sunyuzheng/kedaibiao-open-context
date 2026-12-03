@@ -492,7 +492,11 @@ def validate_catalog_bindings(catalogs: list[tuple[str, list[dict]]], errors: li
             errors.append(f"{name}: duplicate source IDs")
         for row in rows:
             label = f"{name}:{row.get('id')}"
-            included = bool(row.get("full_text_included") or row.get("transcript_included"))
+            excerpt = row.get("text_coverage") == "excerpt"
+            if excerpt and (name not in {"community-posts", "knowledge-bank"} or
+                            row.get("full_text_included") is not False or not authorized_publisher_text(row)):
+                errors.append(f"{label}: invalid first-party article excerpt")
+            included = bool(row.get("full_text_included") or row.get("transcript_included") or excerpt)
             validate_provenance(row, label, errors, full_text=included)
             relative = row.get("corpus_path")
             if bool(relative) != included:
@@ -510,7 +514,7 @@ def validate_catalog_bindings(catalogs: list[tuple[str, list[dict]]], errors: li
                 errors.append(f"{label}: bound corpus file is missing: {relative}")
                 continue
             meta = metadata_cache.setdefault(relative, read_markdown(path)[0])
-            for field in ("id", "title", "published_at", "rights_scope", *PROVENANCE_FIELDS):
+            for field in ("id", "title", "published_at", "rights_scope", "text_coverage", *PROVENANCE_FIELDS):
                 if field == "source_visibility" and row.get("source_type") not in {"video-transcript", "video-translation"}:
                     # A catalog's public discovery surface can link to an
                     # author-authorized body originally from a member space.
@@ -866,8 +870,11 @@ def validate_rights(errors: list[str], *, verify_existing_manifest: bool = True)
                 errors.append(f"{row.get('id')}: unexpected {label} ID")
             if not authorized_publisher_text(row):
                 errors.append(f"{row.get('id')}: non-first-party {label} content")
-            if not row.get("full_text_included") or not row.get("corpus_path"):
-                errors.append(f"{row.get('id')}: missing {label} full text")
+            is_excerpt = label == "community post" and row.get("text_coverage") == "excerpt"
+            if (not row.get("corpus_path") or
+                    (is_excerpt and row.get("full_text_included") is not False) or
+                    (not is_excerpt and row.get("full_text_included") is not True)):
+                errors.append(f"{row.get('id')}: inconsistent {label} text coverage")
             if not str(row.get("url", "")).startswith("https://www.superlinear.academy/"):
                 errors.append(f"{row.get('id')}: unexpected {label} source URL")
 

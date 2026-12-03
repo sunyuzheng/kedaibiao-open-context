@@ -1,0 +1,306 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-LTNpXVz3UVo",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-12-02",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "f80f5f38bd3b00198e1e1f5945fc580a8dcada82504294fad00f14fe45e94d48",
+    "caption_units_sha256": "9511ceeec6f348de6d1e7b023d4eae000e10edc528f98cf696c02d1d313be728",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "f80f5f38bd3b00198e1e1f5945fc580a8dcada82504294fad00f14fe45e94d48",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 29
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 60,
+  "source_family": "https://www.youtube.com/watch?v=LTNpXVz3UVo",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=LTNpXVz3UVo",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "OpenRouter 上，Google 反超了 Anthropic。换模型真有这么容易？",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 2.09,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.13,
+      "text": "大语言模型到底有没有壁垒？"
+    },
+    {
+      "end_seconds": 4.83,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 2.1,
+      "text": "最近又有很多人拿着 OpenRouter 上的数据"
+    },
+    {
+      "end_seconds": 6.567,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.833,
+      "text": "就说：“事实证明，"
+    },
+    {
+      "end_seconds": 8.967,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.587,
+      "text": "大语言模型完全是一个 commodity，"
+    },
+    {
+      "end_seconds": 10.197,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 8.987,
+      "text": "大家没有任何忠诚度。”"
+    },
+    {
+      "end_seconds": 11.5,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.22,
+      "text": "有没有忠诚度另说。"
+    },
+    {
+      "end_seconds": 13.27,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.52,
+      "text": "这个数据不能说明这件事。为什么？"
+    },
+    {
+      "end_seconds": 15.45,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.28,
+      "text": "因为它是典型的 selection bias。"
+    },
+    {
+      "end_seconds": 18.7,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.5,
+      "text": "你选的样本，是使用 OpenRouter 的人。"
+    },
+    {
+      "end_seconds": 20.5,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 18.733,
+      "text": "镜头前的你听说过 OpenRouter 吗？"
+    },
+    {
+      "end_seconds": 21.857,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.507,
+      "text": "大家可以在这个工具上"
+    },
+    {
+      "end_seconds": 23.7,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 21.867,
+      "text": "调度很多不同的模型。"
+    },
+    {
+      "end_seconds": 25.583,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 23.7,
+      "text": "就像我，哪怕我不用 OpenRouter，"
+    },
+    {
+      "end_seconds": 27.663,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.593,
+      "text": "我使用 Codex、Claude Code，"
+    },
+    {
+      "end_seconds": 28.853,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.673000000000002,
+      "text": "也使用 Antigravity，"
+    },
+    {
+      "end_seconds": 30.43,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.89,
+      "text": "包括 Cursor。一个任务，"
+    },
+    {
+      "end_seconds": 31.803,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.66,
+      "text": "先让 Codex 去做，"
+    },
+    {
+      "end_seconds": 34.283,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 31.813,
+      "text": "接下来让 Claude Code 接手，"
+    },
+    {
+      "end_seconds": 36.103,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 34.293,
+      "text": "直接在 Cursor 里做，都可以。"
+    },
+    {
+      "end_seconds": 37.843,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.153,
+      "text": "可是对于绝大多数人，"
+    },
+    {
+      "end_seconds": 39.2,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 37.87,
+      "text": "你使用 Codex，用着用着，"
+    },
+    {
+      "end_seconds": 40.81,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 39.22,
+      "text": "会跑去用 Claude Code 吗？很难。"
+    },
+    {
+      "end_seconds": 44.087,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 40.847,
+      "text": "这需要建设一套 Context Infrastructure。"
+    },
+    {
+      "end_seconds": 46.337,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 44.117,
+      "text": "怎么建设这样的 Context Infrastructure？"
+    },
+    {
+      "end_seconds": 48.747,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.357,
+      "text": "我们社区里有专门的免费公开课。"
+    },
+    {
+      "end_seconds": 50.403,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 48.803,
+      "text": "两节，每节十几分钟。"
+    },
+    {
+      "end_seconds": 53.693,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 50.423,
+      "text": "用完以后，你就可以在模型之间无缝切换。"
+    },
+    {
+      "end_seconds": 56.853,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 53.7,
+      "text": "但是，这个事并不是完全没有门槛。"
+    },
+    {
+      "end_seconds": 59.533,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 56.867,
+      "text": "我觉得不要用错误的数据得出错误的结论。"
+    }
+  ],
+  "video_id": "LTNpXVz3UVo",
+  "yuzheng_stance_weight": "not-evidence"
+}

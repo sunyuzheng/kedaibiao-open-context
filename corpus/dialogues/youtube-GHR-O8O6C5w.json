@@ -1,0 +1,801 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-GHR-O8O6C5w",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-27",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "c865cdb47cce8bf17209237bc3b6167ac6103e5e1860f56b770bb8e552a1e8cc",
+    "caption_units_sha256": "e4523d98ae5be444cb220b0ed47b0075301d0f3f24c14469f8855e8123a66b74",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "c865cdb47cce8bf17209237bc3b6167ac6103e5e1860f56b770bb8e552a1e8cc",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 84
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 154,
+  "source_family": "https://www.youtube.com/watch?v=GHR-O8O6C5w",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=GHR-O8O6C5w",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "我持有OpenAI的股票，为什么却不希望它一家独大？",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 2.62,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.06,
+      "text": "为什么我手上有\n一大笔OpenAI的股票"
+    },
+    {
+      "end_seconds": 4.38,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 2.62,
+      "text": "但是我并不希望OpenAI"
+    },
+    {
+      "end_seconds": 5.58,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.38,
+      "text": "赢下整个AI市场"
+    },
+    {
+      "end_seconds": 7.9,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.14,
+      "text": "这话说得有点自私\n又有点无私"
+    },
+    {
+      "end_seconds": 9.58,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.98,
+      "text": "但其实完全是自私的角度"
+    },
+    {
+      "end_seconds": 12.14,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.22,
+      "text": "为什么我手上有\n一大笔OpenAI的股票"
+    },
+    {
+      "end_seconds": 14.46,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.14,
+      "text": "是因为我之前在\nStatsig这家公司打工"
+    },
+    {
+      "end_seconds": 16.54,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.78,
+      "text": "然后Statsig后来\n被OpenAI收购了"
+    },
+    {
+      "end_seconds": 17.5,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 16.54,
+      "text": "我手上的这些股票"
+    },
+    {
+      "end_seconds": 19.26,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.5,
+      "text": "就全都变成\nOpenAI的股票了"
+    },
+    {
+      "end_seconds": 21.26,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.9,
+      "text": "大家熟悉我的话应该知道"
+    },
+    {
+      "end_seconds": 22.54,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 21.26,
+      "text": "我一直非常看好OpenAI"
+    },
+    {
+      "end_seconds": 24.14,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.54,
+      "text": "然后我也觉得\nOpenAI是一个"
+    },
+    {
+      "end_seconds": 25.9,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 24.38,
+      "text": "就这个股票有\n很多卖的机会"
+    },
+    {
+      "end_seconds": 26.78,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 26.06,
+      "text": "我都是没有卖的"
+    },
+    {
+      "end_seconds": 29.02,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.26,
+      "text": "但同时呢\n我又特别不希望"
+    },
+    {
+      "end_seconds": 30.38,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 29.18,
+      "text": "OpenAI一家独大"
+    },
+    {
+      "end_seconds": 31.66,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.46,
+      "text": "去吃下所有的AI市场"
+    },
+    {
+      "end_seconds": 33.9,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 31.98,
+      "text": "我希望Anthropic\nGemini"
+    },
+    {
+      "end_seconds": 35.58,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 34.06,
+      "text": "和各种国产的模型"
+    },
+    {
+      "end_seconds": 37.42,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 35.9,
+      "text": "都是它强有力的竞争对手"
+    },
+    {
+      "end_seconds": 39.9,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 37.74,
+      "text": "我希望未来有\n很多家模型公司"
+    },
+    {
+      "end_seconds": 42.06,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 40.22,
+      "text": "而不希望收敛\n到几个少数巨头"
+    },
+    {
+      "end_seconds": 43.5,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 42.22,
+      "text": "不知道大家记不记得"
+    },
+    {
+      "end_seconds": 46.06,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 44.22,
+      "text": "外卖大战或者打车大战"
+    },
+    {
+      "end_seconds": 46.94,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.06,
+      "text": "就是当时"
+    },
+    {
+      "end_seconds": 49.26,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 47.033,
+      "text": "Uber、滴滴在\n那打架的时候"
+    },
+    {
+      "end_seconds": 50.14,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 49.26,
+      "text": "烧了很多很多钱"
+    },
+    {
+      "end_seconds": 51.74,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 50.22,
+      "text": "快的\n可能很多人都没有听说过"
+    },
+    {
+      "end_seconds": 53.74,
+      "id": "cue-30",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 51.74,
+      "text": "这个公司\n那个时候也是一个"
+    },
+    {
+      "end_seconds": 55.66,
+      "id": "cue-31",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 53.74,
+      "text": "非常有名的公司\n有一个很好的退出"
+    },
+    {
+      "end_seconds": 58.14,
+      "id": "cue-32",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 55.98,
+      "text": "然后包括小红书\n就是各种公司"
+    },
+    {
+      "end_seconds": 60.3,
+      "id": "cue-33",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 58.14,
+      "text": "它们在补贴这些用户"
+    },
+    {
+      "end_seconds": 63.93,
+      "id": "cue-34",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 61.34,
+      "text": "去收割市场的这件事儿"
+    },
+    {
+      "end_seconds": 65.37,
+      "id": "cue-35",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 64.09,
+      "text": "会发生很多次"
+    },
+    {
+      "end_seconds": 69.13,
+      "id": "cue-36",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 65.61,
+      "text": "什么意思呢，就是\n在一个东西的早期"
+    },
+    {
+      "end_seconds": 70.97,
+      "id": "cue-37",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 69.29,
+      "text": "不管是谷歌、Netflix"
+    },
+    {
+      "end_seconds": 72.81,
+      "id": "cue-38",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 71.21,
+      "text": "还是像Uber、滴滴"
+    },
+    {
+      "end_seconds": 74.49,
+      "id": "cue-39",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 73.05,
+      "text": "或者是各种外卖的时候"
+    },
+    {
+      "end_seconds": 77.53,
+      "id": "cue-40",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 74.73,
+      "text": "其实资本是在\n补贴这些应用的"
+    },
+    {
+      "end_seconds": 78.49,
+      "id": "cue-41",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 77.77,
+      "text": "它们是要干嘛"
+    },
+    {
+      "end_seconds": 79.77,
+      "id": "cue-42",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 78.49,
+      "text": "它们是烧出来一个巨头"
+    },
+    {
+      "end_seconds": 82.4,
+      "id": "cue-43",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 80.24,
+      "text": "这个时候它们是\n花很多很多的钱"
+    },
+    {
+      "end_seconds": 83.44,
+      "id": "cue-44",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 82.48,
+      "text": "赔很多很多的钱"
+    },
+    {
+      "end_seconds": 84.48,
+      "id": "cue-45",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 83.76,
+      "text": "但是没有关系"
+    },
+    {
+      "end_seconds": 86.08,
+      "id": "cue-46",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 84.56,
+      "text": "它们只要把市场\n给抢下来就行了"
+    },
+    {
+      "end_seconds": 87.68,
+      "id": "cue-47",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 86.48,
+      "text": "现在我们的AI工具"
+    },
+    {
+      "end_seconds": 89.04,
+      "id": "cue-48",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 87.84,
+      "text": "很多时候就是在这种情况"
+    },
+    {
+      "end_seconds": 89.76,
+      "id": "cue-49",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 89.12,
+      "text": "大家看到了吗"
+    },
+    {
+      "end_seconds": 91.12,
+      "id": "cue-50",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 90.0,
+      "text": "各种各样天量的融资"
+    },
+    {
+      "end_seconds": 93.28,
+      "id": "cue-51",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 91.12,
+      "text": "甚至都可以直接\n带着巨额的亏损"
+    },
+    {
+      "end_seconds": 94.56,
+      "id": "cue-52",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 93.6,
+      "text": "去上IPO"
+    },
+    {
+      "end_seconds": 96.78,
+      "id": "cue-53",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 94.62,
+      "text": "就是为了让用户\n形成他们的习惯"
+    },
+    {
+      "end_seconds": 97.473,
+      "id": "cue-54",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 96.913,
+      "text": "那之后呢"
+    },
+    {
+      "end_seconds": 100.113,
+      "id": "cue-55",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 98.033,
+      "text": "大家如果去看\n市面上的所有东西"
+    },
+    {
+      "end_seconds": 101.873,
+      "id": "cue-56",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 100.113,
+      "text": "Instagram、\nFacebook、Google"
+    },
+    {
+      "end_seconds": 103.313,
+      "id": "cue-57",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 102.113,
+      "text": "然后各种各样的东西"
+    },
+    {
+      "end_seconds": 105.553,
+      "id": "cue-58",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 103.793,
+      "text": "它们全都是价格越来越高"
+    },
+    {
+      "end_seconds": 106.993,
+      "id": "cue-59",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 105.633,
+      "text": "然后体验越来越差"
+    },
+    {
+      "end_seconds": 109.993,
+      "id": "cue-60",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 107.913,
+      "text": "这就是一个商业模式吧"
+    },
+    {
+      "end_seconds": 110.873,
+      "id": "cue-61",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 109.993,
+      "text": "或者说这就是一个"
+    },
+    {
+      "end_seconds": 112.233,
+      "id": "cue-62",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 110.953,
+      "text": "资本利益最大化的方式"
+    },
+    {
+      "end_seconds": 114.793,
+      "id": "cue-63",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 112.553,
+      "text": "我们没有办法抵御\n这件事情的发生"
+    },
+    {
+      "end_seconds": 117.513,
+      "id": "cue-64",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 115.033,
+      "text": "但是我们希望\n通过更多的竞争"
+    },
+    {
+      "end_seconds": 119.593,
+      "id": "cue-65",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 117.753,
+      "text": "可以让这件事情\n来得晚一点"
+    },
+    {
+      "end_seconds": 121.273,
+      "id": "cue-66",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 119.673,
+      "text": "我们可以多有一些"
+    },
+    {
+      "end_seconds": 122.713,
+      "id": "cue-67",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 121.353,
+      "text": "好的使用AI的体验"
+    },
+    {
+      "end_seconds": 126.003,
+      "id": "cue-68",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 123.123,
+      "text": "我希望大家在\n使用AI的时候"
+    },
+    {
+      "end_seconds": 127.043,
+      "id": "cue-69",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 126.403,
+      "text": "也是要注意"
+    },
+    {
+      "end_seconds": 129.523,
+      "id": "cue-70",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 127.283,
+      "text": "你一定要把\n自己的上下文留给自己"
+    },
+    {
+      "end_seconds": 131.603,
+      "id": "cue-71",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 129.763,
+      "text": "你的上下文\n不要绑定在模型"
+    },
+    {
+      "end_seconds": 133.443,
+      "id": "cue-72",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 131.923,
+      "text": "不要绑定在它的云服务器"
+    },
+    {
+      "end_seconds": 135.683,
+      "id": "cue-73",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 133.603,
+      "text": "不要绑定在它的Cloud\nComputer里边"
+    },
+    {
+      "end_seconds": 136.723,
+      "id": "cue-74",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 136.003,
+      "text": "你要想方设法地"
+    },
+    {
+      "end_seconds": 139.233,
+      "id": "cue-75",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 136.883,
+      "text": "把所有属于自己的东西\n留给自己"
+    },
+    {
+      "end_seconds": 140.993,
+      "id": "cue-76",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 139.473,
+      "text": "这些东西我们都是\n在课程里面有教的"
+    },
+    {
+      "end_seconds": 141.713,
+      "id": "cue-77",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 140.993,
+      "text": "如果感兴趣的话"
+    },
+    {
+      "end_seconds": 142.593,
+      "id": "cue-78",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 141.713,
+      "text": "可以直接去看我们课程"
+    },
+    {
+      "end_seconds": 144.273,
+      "id": "cue-79",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 142.593,
+      "text": "或者看我们社区里面\n都是有讲"
+    },
+    {
+      "end_seconds": 144.833,
+      "id": "cue-80",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 144.273,
+      "text": "其实很简单"
+    },
+    {
+      "end_seconds": 147.233,
+      "id": "cue-81",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 144.833,
+      "text": "就是把这些东西用\nMarkdown file"
+    },
+    {
+      "end_seconds": 148.673,
+      "id": "cue-82",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 147.793,
+      "text": "给存到本地就行了"
+    },
+    {
+      "end_seconds": 150.913,
+      "id": "cue-83",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 148.993,
+      "text": "但是背后的重要性"
+    },
+    {
+      "end_seconds": 153.633,
+      "id": "cue-84",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 151.153,
+      "text": "其实很多时候是\n远超大家理解的"
+    }
+  ],
+  "video_id": "GHR-O8O6C5w",
+  "yuzheng_stance_weight": "not-evidence"
+}

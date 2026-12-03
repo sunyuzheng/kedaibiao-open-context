@@ -5806,6 +5806,26 @@
       ],
       "guest_title": "B2B团队；曾任Grow Therapy数据副总裁、Instacart增长与广告数据科学高级总监",
       "guest_company": "OpenAI"
+    },
+    {
+      "entity_id": "guest:jared-diamond",
+      "entity_type": "person",
+      "display_name": "贾雷德·戴蒙德",
+      "aliases": [
+        "贾雷德·戴蒙德",
+        "Jared Diamond",
+        "戴蒙德教授"
+      ],
+      "slug": "jared-diamond",
+      "alias_slugs": [
+        "jared-diamond"
+      ],
+      "primary_source_id": "youtube-432bDTinv3A",
+      "thumbnail_url": "https://img.youtube.com/vi/432bDTinv3A/hqdefault.jpg",
+      "community_resources": [],
+      "guest_company": "UCLA",
+      "guest_title": "教授，《枪炮、病菌与钢铁》作者",
+      "guest_en_name": "Jared Diamond"
     }
   ],
   "sources": [
@@ -9946,6 +9966,58 @@
       "thumbnail_url": "https://img.youtube.com/vi/72qufa9iXeI/hqdefault.jpg",
       "published_at": "2026-10-19",
       "metadata_verified_at": "2026-11-12T23:40:09.319498+00:00"
+    },
+    {
+      "source_id": "youtube-V1syfxHEhKs",
+      "video_id": "V1syfxHEhKs",
+      "source_type": "youtube",
+      "url": "https://www.youtube.com/watch?v=V1syfxHEhKs",
+      "title": "她证明，学AI真的很容易：学到什么发什么，半年涨到10万粉",
+      "thumbnail_url": "https://img.youtube.com/vi/V1syfxHEhKs/hqdefault.jpg",
+      "published_at": "2026-11-22",
+      "metadata_verified_at": "2026-12-03T00:54:12.089709+00:00",
+      "description": "麻省理工长毛兔（Jenny）不是程序员：本科学工业工程，做过产品经理、数据分析和管理咨询，没做过软件开发。2025年春天，她下班和周末开始学vibe coding，主线是做出好用的东西，路上学到什么，这周就在小红书上发什么。2025年9月她有两三万粉，半年后到了10万。她觉得这算技术小白的优势：多数人也是从零开始，她刚学会的基本操作，正是他们要学的。\n\n她不先把工具和知识学一遍再动手，而是挑自己或身边人的一个需求直接做，不会的边做边问AI。第一个上线的产品是圣诞卡片生成器，有几千人用过。发信太多，邮件服务把她的账号冻结了；生成图片的API费用她自己垫了三位数美元，那段时间每天修到凌晨三四点。她现在先在Claude里聊清楚，让它写成文档，再进Claude Code按开发计划一项项做，最近开始用Codex做检查。她也讲了为什么对非程序员来说，打开终端是个大决定。立正补充了技术小白要跨的三道坎：不怕编程界面、会看报错、能把模糊的需求说清楚。\n\n做内容这边，她一周发三条：周日一次录完，分开剪，每条只把内容讲清楚；不找对标、不写开头钩子、不接商单。后半段还聊了为什么太技术的博主反而留不住人，她理想中的商单怎么接，一位百万粉、从不接广告的博主做了个App冲上多国榜首，以及分发会不会成为普通人赚钱的关键，这一点两人看法不同。\n\n嘉宾：麻省理工长毛兔，AI与vibe coding学习博主\n\n不怕AI天天变，就来超线性学院。学点真本事，做点真东西。\n免费加入：https://www.superlinear.academy/ （也可以在App Store搜「超线性学院」）\n\n章节：\n00:00 开场片段\n01:01 有主业、没开发背景，下班学AI\n05:04 起步：从Readdy、n8n到Lovable\n08:44 第一个上线产品几千人用，花了多少钱\n10:14 AI产品为什么更像制造业\n14:30 上线了才学得到：凌晨三点修bug，最怕没人用\n18:56 小红书怎么从1.8万涨到10万粉\n22:31 为什么太技术的博主反而留不住人\n24:00 3分钟视频录20分钟：表达靠剪辑，不写逐字稿\n28:31 连字都不打了：语音输入\n31:22 一周三更的关键：把每条视频的成本降下来\n34:31 不选题、不写钩子、不变现，内容从哪来\n38:10 新手该不该用OpenClaw\n41:14 学AI最大的问题是工具太多？\n45:01 她的工作流：先聊天，再写文档，再进Claude Code\n48:43 为什么打开终端是个大决定\n52:01 Claude和Codex怎么混用\n54:21 基本操作值不值得分享\n56:09 技术小白的学习误区：只学工具、先学后做\n61:40 MD文件太多怎么管，要不要做“第二大脑”\n67:16 主业、创业、自媒体，时间从哪来\n68:52 为什么不接商单：先试用，再决定接不接\n72:01 只给不索取：百万粉博主的App冲上榜首\n73:40 敢不敢做知识付费\n75:07 学AI像学游泳：别用学生思维学手艺\n79:00 技术小白要跨过的三道坎\n82:16 没有生意逼着，学AI有什么用\n85:14 个人品牌：分发会不会是普通人赚钱的关键\n90:08 要不要找对标？开头钩子只对陌生人重要"
+    },
+    {
+      "source_id": "youtube-432bDTinv3A",
+      "video_id": "432bDTinv3A",
+      "source_type": "youtube",
+      "url": "https://www.youtube.com/watch?v=432bDTinv3A",
+      "title": "一个人的成功，有多少是赶上了好时候？｜《枪炮、病菌与钢铁》作者戴蒙德教授",
+      "thumbnail_url": "https://img.youtube.com/vi/432bDTinv3A/hqdefault.jpg",
+      "published_at": "2026-11-13",
+      "metadata_verified_at": "2026-12-03T00:54:12.089709+00:00",
+      "description": "一个人的成功有多少靠投胎，靠运气，靠努力？其实，如果我们不追求大结果，就想过好小日子，也能从这些成功者身上学到很多方法。但问题是，围绕这些成功者的叙事，大多都被污染了，我们都被误导了。\n\n所以，《枪炮、病菌与钢铁》作者，UCLA教授，贾雷德·戴蒙德出了一本新书，去挖掘人类历史成功者，真正成功的原因。这些故事很多丑陋，巧合，但都很真实。\n\n比如常见的误区是领导者需要“有魅力”，但戴蒙德教授研究发现，“有魅力”只是十六种方法之一。历史上有大把的领导者，是没有魅力的。他也在视频里抨击了商学院，连成功原因都搞错了，教的东西自然也南辕北辙。\n\n戴蒙德快50岁才当爸爸，他意识到，未来不取决于他研究了半辈子的胆囊和肠道，而取决于世界的状况、历史和地理，于是转去写《枪炮、病菌与钢铁》。这期视频最后，他回望自己一生：每一年，在当时看来都像世界历史上最糟的一年。但人类历史总在滚滚向前。他也希望这本新书，能帮助年轻人们，看清历史，从而看清未来。\n\n这期视频播客信息密度很高，有点小烧脑。因为这视频浓缩他几百页的新书，而新书又浓缩了他一生的智慧与研究。90分钟时长，全都是难得一见的干货。但如果你希望听一些真正的智慧，不容错过。\n\n00:00 开场\n01:14 中文怎样改变了我的思考方式？\n11:30 换掉一个领导者，什么时候结果真的会变？\n13:50 选工作时，为什么要分清香水公司和铁路公司？\n16:58 没有贝索斯也会有网购，那云计算呢？\n25:23 我跟戴蒙德的分歧：乔布斯究竟改变了什么？\n28:50 在新几内亚看鸟，记住鸟名到底有什么用？\n34:41 花十万美元去商学院，能学会哪一种领导力？\n37:32 天时、地利、人和，戴蒙德怎么看孟子？\n41:33 一个人跳舞，第二个人加入，谁发起了这场运动？\n51:47 历史只发生一次，怎么判断是谁起了作用？\n1:02:36 谁能通过戴蒙德的「哈姆雷特测试」？\n1:09:29 地理决定一万年，那我们活的这几十年呢？\n1:13:25 当了爸爸以后，2050 年有了不同的意思\n1:19:02 孩子长大时，世界会变成什么样？\n1:26:41 89 岁回望，哪一年最像历史上最糟的一年？\n\n不怕AI天天变，就来超线性学院：https://www.superlinear.academy/community"
+    },
+    {
+      "source_id": "youtube-YgtyiKWk0NY",
+      "video_id": "YgtyiKWk0NY",
+      "source_type": "youtube",
+      "url": "https://www.youtube.com/watch?v=YgtyiKWk0NY",
+      "title": "假工作从哪来，怎么脱身？对话杨天楠｜会员完整版",
+      "thumbnail_url": "https://img.youtube.com/vi/YgtyiKWk0NY/hqdefault.jpg",
+      "published_at": "2026-10-29",
+      "metadata_verified_at": "2026-12-03T00:54:12.089709+00:00"
+    },
+    {
+      "source_id": "youtube-oJrIo_J2szM",
+      "video_id": "oJrIo_J2szM",
+      "source_type": "youtube",
+      "url": "https://www.youtube.com/watch?v=oJrIo_J2szM",
+      "title": "对话Zoom早期投资人夏淳：华人创业的文化与使命感、AI对白领工作的重构，以及人的新角色与心力劳动｜会员完整版",
+      "thumbnail_url": "https://img.youtube.com/vi/oJrIo_J2szM/hqdefault.jpg",
+      "published_at": "2026-10-20",
+      "metadata_verified_at": "2026-12-03T00:54:12.089709+00:00"
+    },
+    {
+      "source_id": "youtube-Vptyc_v2tAs",
+      "video_id": "Vptyc_v2tAs",
+      "source_type": "youtube",
+      "url": "https://www.youtube.com/watch?v=Vptyc_v2tAs",
+      "title": "对谈郑昌熙（李飞飞收购）：具身智能、世界模型与机器人仿真｜科研评价、大厂孵化与创业选择",
+      "thumbnail_url": "https://img.youtube.com/vi/Vptyc_v2tAs/hqdefault.jpg",
+      "published_at": "2026-10-07",
+      "metadata_verified_at": "2026-12-03T00:54:12.089709+00:00"
     }
   ],
   "appearances": [
@@ -12502,13 +12574,13 @@
     {
       "entity_id": "guest:yang-tiannan",
       "source_id": "youtube-ur-HjD422ig",
-      "index": 0,
+      "index": 1,
       "is_primary": true
     },
     {
       "entity_id": "guest:chun-xia",
       "source_id": "youtube-gQzvscl6Y2I",
-      "index": 0,
+      "index": 1,
       "is_primary": true
     },
     {
@@ -12520,7 +12592,7 @@
     {
       "entity_id": "guest:changxi-zheng",
       "source_id": "youtube-y6kRa1vGAwA",
-      "index": 0,
+      "index": 1,
       "is_primary": true
     },
     {
@@ -12557,6 +12629,36 @@
       "entity_id": "guest:marco-casalaina",
       "source_id": "youtube-72qufa9iXeI",
       "index": 4,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:changmaotu",
+      "source_id": "youtube-V1syfxHEhKs",
+      "index": 2,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:jared-diamond",
+      "source_id": "youtube-432bDTinv3A",
+      "index": 0,
+      "is_primary": true
+    },
+    {
+      "entity_id": "guest:yang-tiannan",
+      "source_id": "youtube-YgtyiKWk0NY",
+      "index": 0,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:chun-xia",
+      "source_id": "youtube-oJrIo_J2szM",
+      "index": 0,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:changxi-zheng",
+      "source_id": "youtube-Vptyc_v2tAs",
+      "index": 0,
       "is_primary": false
     }
   ],

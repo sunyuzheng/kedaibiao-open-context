@@ -2,18 +2,51 @@
 
 # 社区帖子与评论
 
-立正在超线性学院（Superlinear Academy）发布的 253 篇帖子和 362 条评论，按发布时间从新到旧排列。全文按[CC BY 4.0](../LICENSES/CC-BY-4.0.txt)开放，注明作者和出处即可转载、改编。
+立正在超线性学院（Superlinear Academy）发布的 286 篇帖子和 362 条评论，按发布时间从新到旧排列。收录的第一方文字采用[CC BY 4.0](../LICENSES/CC-BY-4.0.txt)。节选另有标注，文中第三方引文保留原权利。
 
-- **会员空间**：99 篇原帖发在需要会员的空间，作者已授权开放这些帖子的正文；同一页面上其他成员的内容不在这里。
+- **会员空间**：101 篇原帖发在需要会员的空间，作者已授权开放这些帖子的正文；同一页面上其他成员的内容不在这里。
 - **机器可读**：[catalog/community-posts.jsonl](../catalog/community-posts.jsonl) · [catalog/community-comments.jsonl](../catalog/community-comments.jsonl)
 
 ## 帖子
 
-### 2026（148 篇）
+### 2026（181 篇）
 
 | 日期 | 标题 | 空间 | 原帖 |
 | --- | --- | --- | --- |
+| 2026-11-30 | [写字楼是下一个工厂：AI拿走的，是人最薄的那层智能](../corpus/community-posts/20261130-office-next-factory-38913632.md) | Knowledge Bank | [原帖](https://www.superlinear.academy/c/ai-resources/office-next-factory) |
+| 2026-11-26 | [不要在沙漠里摆摊：看懂流量的「形状」](../corpus/community-posts/20261126-traffic-shape-location-vs-attention-38783499.md) | 论坛 · 原文节选 | [原帖](https://www.superlinear.academy/c/posts/traffic-shape-location-vs-attention) |
+| 2026-11-25 | [死磕自媒体｜AI让生产越来越便宜，分发越来越值钱](../corpus/community-posts/20261125-zimeiti-live-replay-lizheng-jiabin-38756976.md) | 活动回放 · 原文节选 | [原帖](https://www.superlinear.academy/c/recording/zimeiti-live-replay-lizheng-jiabin) |
+| 2026-11-24 | [做客《离钱近一点》：我是一块正在融化的冰](../corpus/community-posts/20261124-lynn-lizheng-event-replay-38735513.md) | 活动回放 · 原文节选 | [原帖](https://www.superlinear.academy/c/recording/lynn-lizheng-event-replay) |
+| 2026-11-23 | [做客《小火车商业进化论》：放弃可能性，守住生命力](../corpus/community-posts/20261123-thomas-joe-lizheng-event-replay-38696435.md) | 活动回放 · 原文节选 | [原帖](https://www.superlinear.academy/c/recording/thomas-joe-lizheng-event-replay) |
+| 2026-11-22 | [公司每天为一个程序员花1800美元，为他的AI只花80，这说明AI的发展才刚刚开始](../corpus/community-posts/20261122-to-b-token-ceiling-38665646.md) | Knowledge Bank | [原帖](https://www.superlinear.academy/c/ai-resources/to-b-token-ceiling) |
+| 2026-11-21 | [为什么越厉害的工程师，越难把AI用起来？｜切问·立正03](../corpus/community-posts/20261121-live-qa-lizheng-03-replay-38639774.md) | 活动回放 · 原文节选 | [原帖](https://www.superlinear.academy/c/recording/live-qa-lizheng-03-replay) |
+| 2026-11-18 | [Anthropic招股书六问：野心是取代所有知识工作｜历史最大IPO](../corpus/community-posts/20261118-anthropic-ipo-s1-38538993.md) | 论坛 | [原帖](https://www.superlinear.academy/c/posts/anthropic-ipo-s1) |
+| 2026-11-17 | [怎么办好一个活动：普通人撬动人脉、空手套白狼的捷径](../corpus/community-posts/20261117-tl-dr-b2364d-38503663.md) | Main Community · 原文节选 · 会员空间 | [原帖](https://www.superlinear.academy/c/main/tl-dr-b2364d) |
+| 2026-11-17 | [用Fable 5.2重做ai-builders.com，结果还是迭代了35版：聪明的AI反而更容易踩一些新坑](../corpus/community-posts/20261117-ai-builders-redesign-2026-11-38502425.md) | Share Your Projects | [原帖](https://www.superlinear.academy/c/share-your-projects/ai-builders-redesign-2026-11) |
+| 2026-11-11 | [早就该做却一直没做的事，不是难，是不熟](../corpus/community-posts/20261111-not-hard-just-unfamiliar-38318577.md) | Main Community · 会员空间 | [原帖](https://www.superlinear.academy/c/main/not-hard-just-unfamiliar) |
+| 2026-11-10 | [Agent的下一个突破，在文件系统](../corpus/community-posts/20261110-agent-file-system-38269355.md) | Knowledge Bank | [原帖](https://www.superlinear.academy/c/ai-resources/agent-file-system) |
 | 2026-11-09 | [假工作的终结：AI让它先爆炸，再贬值｜做客刘润读书会](../corpus/community-posts/20261109-liurun-end-of-fake-work-20261102-38234972.md) | 活动回放 | [原帖](https://www.superlinear.academy/c/recording/liurun-end-of-fake-work-20261102) |
+| 2026-11-08 | [过去一年看了三千多份简历的AI公司CEO，现在这样挑人｜董有超大师课高光](../corpus/community-posts/20261108-davin-dong-how-ai-companies-hire-38228965.md) | 活动回放 · 原文节选 | [原帖](https://www.superlinear.academy/c/recording/davin-dong-how-ai-companies-hire) |
+| 2026-11-06 | [AIE上海幕后：50多位嘉宾、千人大会，小团队如何无感用AI接住几十轮改动？](../corpus/community-posts/20261106-aie-shanghai-ai-workflow-retrospective-38191495.md) | Knowledge Bank · 原文节选 | [原帖](https://www.superlinear.academy/c/ai-resources/aie-shanghai-ai-workflow-retrospective) |
+| 2026-10-31 | [短视频剪辑，我已经全部交给AI了｜为什么不让AI去点剪映](../corpus/community-posts/20261031-short-video-editing-with-ai-37977675.md) | Knowledge Bank | [原帖](https://www.superlinear.academy/c/ai-resources/short-video-editing-with-ai) |
+| 2026-10-29 | [AI能提供所有答案时，学习的目的是什么？｜公开课](../corpus/community-posts/20261029-ai-answers-what-courses-give-37889138.md) | 活动回放 | [原帖](https://www.superlinear.academy/c/recording/ai-answers-what-courses-give) |
+| 2026-10-28 | [Superlinear Press出版吕白畅销书《从零开始做内容》英文版](../corpus/community-posts/20261028-content-creation-from-zero-to-one-37832180.md) | Share Your Projects · 原文节选 | [原帖](https://www.superlinear.academy/c/share-your-projects/content-creation-from-zero-to-one) |
+| 2026-10-27 | [一线AI交流机会：Stripe、Raytone、Manus等公司来社区直播](../corpus/community-posts/20261027-aie-friends-live-sessions-37830866.md) | 社区公告 | [原帖](https://www.superlinear.academy/c/start-here/aie-friends-live-sessions) |
+| 2026-10-27 | [功成名就的大佬们需要学AI吗？｜沈明高博士对话课代表立正](../corpus/community-posts/20261027-minggao-lizheng-ai-partner-37814395.md) | 活动回放 | [原帖](https://www.superlinear.academy/c/recording/minggao-lizheng-ai-partner) |
+| 2026-10-23 | [做客《上桌》：赚钱需要四步，打工只需要一步](../corpus/community-posts/20261023-hanhan-lizheng-work-to-business-37700632.md) | 活动回放 | [原帖](https://www.superlinear.academy/c/recording/hanhan-lizheng-work-to-business) |
+| 2026-10-21 | [我的新书：AI来了以后，什么还留得下来？（附前三章试读）](../corpus/community-posts/20261021-feels-like-progress-37631993.md) | Share Your Projects · 原文节选 | [原帖](https://www.superlinear.academy/c/share-your-projects/feels-like-progress) |
+| 2026-10-16 | [把超线性学院装进Chrome：新标签页插件和深绿主题](../corpus/community-posts/20261016-chrome-new-tab-37492745.md) | Share Your Projects | [原帖](https://www.superlinear.academy/c/share-your-projects/chrome-new-tab) |
+| 2026-10-14 | [哈佛一哥Jeff：我最难的，从来不是读书](../corpus/community-posts/20261014-harvard-jeff-not-just-studying-37399401.md) | 活动回放 · 原文节选 | [原帖](https://www.superlinear.academy/c/recording/harvard-jeff-not-just-studying) |
+| 2026-10-12 | [这座城有两万五千多盏灯，其中一盏是你](../corpus/community-posts/20261012-community-city-37325281.md) | Share Your Projects · 原文节选 | [原帖](https://www.superlinear.academy/c/share-your-projects/community-city) |
+| 2026-10-10 | [增长是有方法的，只是你还不知道｜陈唱大师课高光](../corpus/community-posts/20261010-chang-chen-find-the-right-users-37298777.md) | 活动回放 · 原文节选 | [原帖](https://www.superlinear.academy/c/recording/chang-chen-find-the-right-users) |
+| 2026-10-10 | [吕白：我只打了一把剑](../corpus/community-posts/20261010-lvbai-one-sword-marketing-compounding-37291602.md) | 活动回放 · 原文节选 | [原帖](https://www.superlinear.academy/c/recording/lvbai-one-sword-marketing-compounding) |
+| 2026-10-09 | [AIE上海社区五折｜11月5-6日，在上海和中美AI大咖面对面](../corpus/community-posts/20261009-aie-shanghai-2026-community-50-off-37279473.md) | 社区公告 · 原文节选 | [原帖](https://www.superlinear.academy/c/start-here/aie-shanghai-2026-community-50-off) |
+| 2026-10-09 | [做客《中国好生意》：按十年来做知识付费](../corpus/community-posts/20261009-shuyang-good-business-20261008-37265013.md) | 活动回放 | [原帖](https://www.superlinear.academy/c/recording/shuyang-good-business-20261008) |
+| 2026-10-08 | [问问立正有App了：直接问我讲过的内容，免费、不用登录](../corpus/community-posts/20261008-ask-lizheng-app-37225750.md) | 社区公告 | [原帖](https://www.superlinear.academy/c/start-here/ask-lizheng-app) |
+| 2026-10-08 | [鸭哥的工程能力，是从哪儿来的？](../corpus/community-posts/20261008-where-yages-engineering-ability-comes-from-37223193.md) | 活动回放 | [原帖](https://www.superlinear.academy/c/recording/where-yages-engineering-ability-comes-from) |
+| 2026-10-07 | [做客《不止牛马》：别拿考试的规则打工](../corpus/community-posts/20261007-ivanka-russell-work-ai-life-20261006-37189118.md) | 活动回放 | [原帖](https://www.superlinear.academy/c/recording/ivanka-russell-work-ai-life-20261006) |
+| 2026-10-05 | [同样五个问题，问问立正、ChatGPT和Claude，哪份回答更有帮助？来投票](../corpus/community-posts/20261005-five-ai-answers-vote-2026-10-05-37135522.md) | 论坛 · 原文节选 | [原帖](https://www.superlinear.academy/c/posts/five-ai-answers-vote-2026-10-05) |
+| 2026-10-05 | [复盘「问问立正」：放下对产品的执念，听AI的，反而找到了自己的价值](../corpus/community-posts/20261005-ask-lizheng-not-just-a-wrapper-37109260.md) | Share Your Projects · 原文节选 | [原帖](https://www.superlinear.academy/c/share-your-projects/ask-lizheng-not-just-a-wrapper) |
 | 2026-10-03 | [AI替你做出来以后，你还会什么？｜哥大客座课程回放](../corpus/community-posts/20261003-columbia-ai-learning-and-judgment-20261002-37077565.md) | 活动回放 | [原帖](https://www.superlinear.academy/c/recording/columbia-ai-learning-and-judgment-20261002) |
 | 2026-10-02 | [问问立正：直接问我讲过的内容，Founding Member不限次](../corpus/community-posts/20261002-ask-lizheng-37030030.md) | Toolbox | [原帖](https://www.superlinear.academy/c/tools/ask-lizheng) |
 | 2026-10-01 | [建议每个人都用Opus 5.5做一下个人主页](../corpus/community-posts/20261001-personal-homepage-with-opus-5-5-36993423.md) | Share Your Projects | [原帖](https://www.superlinear.academy/c/share-your-projects/personal-homepage-with-opus-5-5) |

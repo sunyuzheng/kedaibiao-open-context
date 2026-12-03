@@ -2,14 +2,22 @@
 
 # Knowledge Bank 目录
 
-超线性学院 Knowledge Bank 的 169 篇公开文章。立正本人的 36 篇有全文，链接到社区帖子全文；其他作者的文章这里只列标题、作者、日期和链接，全文请到原站阅读，权利归原作者。
+超线性学院 Knowledge Bank 的 177 篇公开文章。立正本人的 40 篇有全文。收录节选的文章另有标注。其他作者的文章这里只列标题、作者、日期和链接，全文请到原站阅读，权利归原作者。
 
 机器可读：[catalog/knowledge-bank.jsonl](../catalog/knowledge-bank.jsonl)
 
-## 2026（35 篇）
+## 2026（43 篇）
 
 | 日期 | 标题 | 作者 | 全文 |
 | --- | --- | --- | --- |
+| 2026-11-30 | [写字楼是下一个工厂：AI拿走的，是人最薄的那层智能](https://www.superlinear.academy/c/ai-resources/office-next-factory) | Yuzheng Sun | [全文](../corpus/community-posts/20261130-office-next-factory-38913632.md) |
+| 2026-11-22 | [公司每天为一个程序员花1800美元，为他的AI只花80，这说明AI的发展才刚刚开始](https://www.superlinear.academy/c/ai-resources/to-b-token-ceiling) | Yuzheng Sun | [全文](../corpus/community-posts/20261122-to-b-token-ceiling-38665646.md) |
+| 2026-11-13 | [规矩越多 AI 越笨？Context Infrastructure（下）](https://www.superlinear.academy/c/ai-resources/context-infrastructure-2) | Yan Wang 鸭哥 | — |
+| 2026-11-10 | [Agent的下一个突破，在文件系统](https://www.superlinear.academy/c/ai-resources/agent-file-system) | Yuzheng Sun | [全文](../corpus/community-posts/20261110-agent-file-system-38269355.md) |
+| 2026-11-07 | [AI 不好用，不是模型的锅：Context Infrastructure（上）](https://www.superlinear.academy/c/ai-resources/context-infrastructure-1) | Yan Wang 鸭哥 | — |
+| 2026-11-06 | [AIE上海幕后：50多位嘉宾、千人大会，小团队如何无感用AI接住几十轮改动？](https://www.superlinear.academy/c/ai-resources/aie-shanghai-ai-workflow-retrospective) | Yuzheng Sun | [节选](../corpus/community-posts/20261106-aie-shanghai-ai-workflow-retrospective-38191495.md) |
+| 2026-11-03 | [AI这么蠢，还不如我自己干](https://www.superlinear.academy/c/ai-resources/ai-99f1f4) | Yan Wang 鸭哥 | — |
+| 2026-10-31 | [短视频剪辑，我已经全部交给AI了｜为什么不让AI去点剪映](https://www.superlinear.academy/c/ai-resources/short-video-editing-with-ai) | Yuzheng Sun | [全文](../corpus/community-posts/20261031-short-video-editing-with-ai-37977675.md) |
 | 2026-09-30 | [假学习的终结](https://www.superlinear.academy/c/ai-resources/fake-learning) | Yuzheng Sun | [全文](../corpus/community-posts/20260930-fake-learning-36978220.md) |
 | 2026-09-20 | [通过Jev，辨清AI新技术的叙事陷阱：谁替你决定了什么叫“厉害”？](https://www.superlinear.academy/c/ai-resources/ai-builders-learning-path) | Yuzheng Sun | [全文](../corpus/community-posts/20260920-ai-builders-learning-path-36380668.md) |
 | 2026-09-18 | [AI接过工作之后，人生的问题才刚刚开始](https://www.superlinear.academy/c/ai-resources/ai-limits-and-human-renaissance) | Yuzheng Sun | [全文](../corpus/community-posts/20260918-ai-limits-and-human-renaissance-36602509.md) |

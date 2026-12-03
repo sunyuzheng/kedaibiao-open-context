@@ -2,16 +2,25 @@
 
 # 立正主讲文字稿
 
-249 份单人主讲文字稿，按发布时间从新到旧排列。
+258 份单人主讲文字稿，按发布时间从新到旧排列。
 
 文字稿可直接阅读；会员视频的观看权限见原视频。
 
 [对谈索引](../index/dialogues.md) · [全部视频目录](../index/videos.md)
 
-## 2026（41 份）
+## 2026（50 份）
 
 | 日期 | 文字稿 | 视频 | 类型 |
 | --- | --- | --- | --- |
+| 2026-12-02 | [如何获得和保持财富自由?](../corpus/videos/20261202-N2_JRTa8bsA.md) | [原视频](https://www.youtube.com/watch?v=N2_JRTa8bsA) | 本人主讲 |
+| 2026-11-29 | [满屏都是AI做的垃圾，还要不要 build in public？](../corpus/videos/20261129-xVOkuX-cnTQ.md) | [原视频](https://www.youtube.com/watch?v=xVOkuX-cnTQ) | 本人主讲 |
+| 2026-11-24 | [认清这件事，才能获得想要的结果](../corpus/videos/20261124-WBe_Ny4Nxt4.md) | [原视频](https://www.youtube.com/watch?v=WBe_Ny4Nxt4) | 本人主讲 |
+| 2026-11-20 | [ChatGPT大改版变成WorkBuddy？是大胆且高风险的决定](../corpus/videos/20261120-hmvUkQewwTA.md) | [原视频](https://www.youtube.com/watch?v=hmvUkQewwTA) | 本人主讲 |
+| 2026-11-19 | [Anthropic是下一张AI船票，还是历史最大资本泡沫？](../corpus/videos/20261119-tOCXPnwkT4s.md) | [原视频](https://www.youtube.com/watch?v=tOCXPnwkT4s) | 本人主讲 |
+| 2026-11-17 | [如何找到值得做的工作和事业？｜理解游戏](../corpus/videos/20261117-mBTfhUD9HVI.md) | [原视频](https://www.youtube.com/watch?v=mBTfhUD9HVI) | 本人主讲 |
+| 2026-11-06 | [为什么有人几个月就能打穿，有人几年还在原地打转？](../corpus/videos/20261106-tzZkoye6b7E.md) | [原视频](https://www.youtube.com/watch?v=tzZkoye6b7E) | 本人主讲 |
+| 2026-11-01 | [我把6年视频做成了AI：提示词一个字没写，一天上线｜问问立正](../corpus/videos/20261101-5-z-DkvUkUE.md) | [原视频](https://www.youtube.com/watch?v=5-z-DkvUkUE) | 本人主讲 |
+| 2026-10-13 | [为什么真正能改命的建议，听起来总像正确的废话？](../corpus/videos/20261013-CkCpxseXrP0.md) | [原视频](https://www.youtube.com/watch?v=CkCpxseXrP0) | 本人主讲 |
 | 2026-10-06 | [AI时代，为什么必须要做“个人网站”？](../corpus/videos/20261006-qvbOuVEcSWs.md) | [原视频](https://www.youtube.com/watch?v=qvbOuVEcSWs) | 本人主讲 |
 | 2026-09-25 | [如何炒作一个AI概念？以Jev为例…](../corpus/videos/20260925-kYuolIPDeRQ.md) | [原视频](https://www.youtube.com/watch?v=kYuolIPDeRQ) | 本人主讲 |
 | 2026-09-21 | [赚钱的机会，为什么总被自己分析没了？](../corpus/videos/20260921-ub6OSZJSOMw.md) | [原视频](https://www.youtube.com/watch?v=ub6OSZJSOMw) | 会员 · 本人主讲 |

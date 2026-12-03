@@ -1,0 +1,189 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-pv-mzH6FVr8",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-18",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "83d438b2488a138fe0518bc6f400fe1f02c609d20e86bf8eb855430d1b38ec3e",
+    "caption_units_sha256": "c02eccffb6791559057e95a59a3b48699be29498ae8f84788965e65f1f4f05a4",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "83d438b2488a138fe0518bc6f400fe1f02c609d20e86bf8eb855430d1b38ec3e",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 16
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 30,
+  "source_family": "https://www.youtube.com/watch?v=pv-mzH6FVr8",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=pv-mzH6FVr8",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "做一件事，最正当的理由可以是：我想做",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 0.953,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.153,
+      "text": "我问大家一个问题"
+    },
+    {
+      "end_seconds": 3.593,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 1.593,
+      "text": "我们做一件事儿，或者不做一件事儿"
+    },
+    {
+      "end_seconds": 4.953,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.833,
+      "text": "最大的理由是什么？"
+    },
+    {
+      "end_seconds": 8.473,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 5.193,
+      "text": "就是最成立、最正当的理由是什么？"
+    },
+    {
+      "end_seconds": 10.842,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 9.242,
+      "text": "最大的理由，或者最正当的理由"
+    },
+    {
+      "end_seconds": 12.362,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.842,
+      "text": "就是我想做，或者我不想做"
+    },
+    {
+      "end_seconds": 13.722,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.522,
+      "text": "其他的东西，全都是借口"
+    },
+    {
+      "end_seconds": 15.722,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.882,
+      "text": "就是我因为什么什么东西"
+    },
+    {
+      "end_seconds": 16.922,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.722,
+      "text": "我不得不去做这件事儿"
+    },
+    {
+      "end_seconds": 17.962,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 16.922,
+      "text": "我因为要照顾大家"
+    },
+    {
+      "end_seconds": 19.482,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.962,
+      "text": "所以说我不得不去吃这个"
+    },
+    {
+      "end_seconds": 20.456,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.576,
+      "text": "我因为要养家糊口"
+    },
+    {
+      "end_seconds": 21.896,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.456,
+      "text": "所以说我不得不做那样的选择"
+    },
+    {
+      "end_seconds": 24.216,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.296,
+      "text": "那些东西呢，\n其实大多数时候都不成立的"
+    },
+    {
+      "end_seconds": 27.176,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 24.616,
+      "text": "真正重要的，或者说甚至是唯一的理由"
+    },
+    {
+      "end_seconds": 29.256,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.176,
+      "text": "就是我想做，或者我不想做"
+    }
+  ],
+  "video_id": "pv-mzH6FVr8",
+  "yuzheng_stance_weight": "not-evidence"
+}

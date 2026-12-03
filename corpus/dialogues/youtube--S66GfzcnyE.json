@@ -1,0 +1,450 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube--S66GfzcnyE",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-12-01",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "243c2e37303a11f74a35370f282df8ca7b62a089ef4e502aaf16e6716c0ecc69",
+    "caption_units_sha256": "44c4003af6322ee7eecc9b48226fd749c35cda3deccae48a26bb14b9d496ebd9",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "243c2e37303a11f74a35370f282df8ca7b62a089ef4e502aaf16e6716c0ecc69",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 45
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 89,
+  "source_family": "https://www.youtube.com/watch?v=-S66GfzcnyE",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=-S66GfzcnyE",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "AI产品还没开始演示，用户就走了：问题在哪？",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.427,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.067,
+      "text": "今天有一个朋友找到我"
+    },
+    {
+      "end_seconds": 3.907,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 1.427,
+      "text": "想让我帮他宣传\n一款AI的App"
+    },
+    {
+      "end_seconds": 6.947,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.947,
+      "text": "我看了一眼\n这个App的官网"
+    },
+    {
+      "end_seconds": 8.867,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.3469999999999995,
+      "text": "我就说：对不起\n我不感兴趣"
+    },
+    {
+      "end_seconds": 10.627,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 8.947,
+      "text": "他说你jump to\nconclusion"
+    },
+    {
+      "end_seconds": 12.787,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.347,
+      "text": "我给你半小时的时间"
+    },
+    {
+      "end_seconds": 14.707,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.187,
+      "text": "来给你演示一下这个App"
+    },
+    {
+      "end_seconds": 15.907,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.787,
+      "text": "到底好用在哪儿"
+    },
+    {
+      "end_seconds": 17.347,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 16.147,
+      "text": "请它的创始人\n来给你讲一下"
+    },
+    {
+      "end_seconds": 18.147,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.347,
+      "text": "这个App好用在哪儿"
+    },
+    {
+      "end_seconds": 20.067,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 18.467,
+      "text": "然后你再说你要不要用"
+    },
+    {
+      "end_seconds": 20.867,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.467,
+      "text": "我说"
+    },
+    {
+      "end_seconds": 22.3,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 21.02,
+      "text": "我确实jump to\nconclusion"
+    },
+    {
+      "end_seconds": 25.66,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.7,
+      "text": "但这恰恰是现在AI App"
+    },
+    {
+      "end_seconds": 27.18,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 26.3,
+      "text": "最重要的那个点"
+    },
+    {
+      "end_seconds": 28.14,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.58,
+      "text": "什么意思呢"
+    },
+    {
+      "end_seconds": 31.1,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.94,
+      "text": "比如说NBA\n最重要的点是什么"
+    },
+    {
+      "end_seconds": 34.06,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 31.58,
+      "text": "你可以说\n各方面的球技等等"
+    },
+    {
+      "end_seconds": 36.46,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 34.46,
+      "text": "你首先要强壮\n然后你要高"
+    },
+    {
+      "end_seconds": 37.44,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.48,
+      "text": "你想要打NBA的话"
+    },
+    {
+      "end_seconds": 38.8,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 37.76,
+      "text": "你一定要足够高才行"
+    },
+    {
+      "end_seconds": 40.96,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 38.8,
+      "text": "你如果一米七的话\n你再怎么厉害"
+    },
+    {
+      "end_seconds": 42.72,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 41.36,
+      "text": "都很难在NBA里边活下来"
+    },
+    {
+      "end_seconds": 44.08,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 42.72,
+      "text": "所以说你首先\n要有一个身高"
+    },
+    {
+      "end_seconds": 46.58,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 44.58,
+      "text": "然后再是强壮、\n球技等等这些东西"
+    },
+    {
+      "end_seconds": 48.793,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.953,
+      "text": "那你AI App的话是什么"
+    },
+    {
+      "end_seconds": 51.993,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 48.953,
+      "text": "AI App就是你要能吸引人"
+    },
+    {
+      "end_seconds": 54.233,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 52.393,
+      "text": "你的这个主页看了以后\n让我想用"
+    },
+    {
+      "end_seconds": 57.331,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 55.011,
+      "text": "它就是在做\n一个很大的东西"
+    },
+    {
+      "end_seconds": 59.011,
+      "id": "cue-30",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 57.731,
+      "text": "讲了一个很大的概念"
+    },
+    {
+      "end_seconds": 60.211,
+      "id": "cue-31",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 59.331,
+      "text": "然后这个很大的概念呢"
+    },
+    {
+      "end_seconds": 61.605,
+      "id": "cue-32",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 60.325,
+      "text": "既不是一个很疼的东西"
+    },
+    {
+      "end_seconds": 62.965,
+      "id": "cue-33",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 61.685,
+      "text": "我又不相信它能解决"
+    },
+    {
+      "end_seconds": 65.605,
+      "id": "cue-34",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 63.285,
+      "text": "所以说这就已经pass了"
+    },
+    {
+      "end_seconds": 66.885,
+      "id": "cue-35",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 65.605,
+      "text": "也就是说，在这个时代"
+    },
+    {
+      "end_seconds": 69.365,
+      "id": "cue-36",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 66.885,
+      "text": "大家如果想要去\n做AI应用的话"
+    },
+    {
+      "end_seconds": 71.685,
+      "id": "cue-37",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 69.765,
+      "text": "你还是要想好\n你解决什么问题"
+    },
+    {
+      "end_seconds": 72.965,
+      "id": "cue-38",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 71.685,
+      "text": "和你的这个团队体量"
+    },
+    {
+      "end_seconds": 75.525,
+      "id": "cue-39",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 73.285,
+      "text": "能不能匹配你\n解决的那个问题"
+    },
+    {
+      "end_seconds": 77.205,
+      "id": "cue-40",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 75.845,
+      "text": "千万不要说越大越好"
+    },
+    {
+      "end_seconds": 78.565,
+      "id": "cue-41",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 77.365,
+      "text": "可能是越具体越好"
+    },
+    {
+      "end_seconds": 81.307,
+      "id": "cue-42",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 78.885,
+      "text": "当你的团队\n已经足够厉害了"
+    },
+    {
+      "end_seconds": 82.507,
+      "id": "cue-43",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 81.307,
+      "text": "市场上有足够的知名度了"
+    },
+    {
+      "end_seconds": 86.153,
+      "id": "cue-44",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 82.793,
+      "text": "你真的是可以到打\nNBA的级别了以后"
+    },
+    {
+      "end_seconds": 88.233,
+      "id": "cue-45",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 86.393,
+      "text": "你再去说解决那个大问题"
+    }
+  ],
+  "video_id": "-S66GfzcnyE",
+  "yuzheng_stance_weight": "not-evidence"
+}

@@ -1,8 +1,8 @@
 {
-  "snapshot_at": "2026-11-12",
+  "snapshot_at": "2026-12-02",
   "source_snapshots": {
-    "community_posts": "2026-10-03",
-    "knowledge_bank": "2026-10-03",
+    "community_posts": "2026-12-02",
+    "knowledge_bank": "2026-12-02",
     "english_community": "2026-09-17",
     "community_comments": "2026-08-30",
     "video_inventory": "2026-09-30",
@@ -17,8 +17,9 @@
     "values_conversations": "2026-10-04",
     "public_dialogues": "2026-11-01",
     "guest_catalog": "2026-11-01",
-    "video_incremental": "2026-11-01",
-    "guest_appearances": "2026-10-16",
-    "public_shorts": "2026-11-12"
+    "video_incremental": "2026-12-02",
+    "guest_appearances": "2026-12-02",
+    "public_shorts": "2026-12-02",
+    "course_pages": "2026-12-02"
   }
 }

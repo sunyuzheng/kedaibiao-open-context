@@ -1,0 +1,297 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-Z8EnjilKFzk",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-12-02",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "f217383e8dc74e3ab2fcd5b896d9473db23d0386752181b0f923cacb9b8e13dc",
+    "caption_units_sha256": "04ec06e27785c1a3d55076a8508726eebf92e33f1eb1fba4fad094d23077b9bc",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "f217383e8dc74e3ab2fcd5b896d9473db23d0386752181b0f923cacb9b8e13dc",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 28
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 57,
+  "source_family": "https://www.youtube.com/watch?v=Z8EnjilKFzk",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=Z8EnjilKFzk",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "月薪最危险的错觉：以为它会一直发下去",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 0.923,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.053,
+      "text": "比起创业来说"
+    },
+    {
+      "end_seconds": 3.323,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.933,
+      "text": "打工是一个风险极大的东西"
+    },
+    {
+      "end_seconds": 5.883,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.333,
+      "text": "因为打工的风险你完全不可控"
+    },
+    {
+      "end_seconds": 7.163,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 5.893,
+      "text": "就是你可能做得好好的"
+    },
+    {
+      "end_seconds": 8.203,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.173,
+      "text": "但是老板看你不爽"
+    },
+    {
+      "end_seconds": 9.323,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 8.213,
+      "text": "或者老板自己被干掉了"
+    },
+    {
+      "end_seconds": 10.743,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 9.333,
+      "text": "或者你的整个业务被裁掉了"
+    },
+    {
+      "end_seconds": 11.77,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.92,
+      "text": "很难控制"
+    },
+    {
+      "end_seconds": 13.03,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.027,
+      "text": "完全没有办法预见"
+    },
+    {
+      "end_seconds": 15.85,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.3,
+      "text": "其实这个是很可怕的一个风险"
+    },
+    {
+      "end_seconds": 17.59,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.86,
+      "text": "就是完全不可控的风险"
+    },
+    {
+      "end_seconds": 19.69,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.86,
+      "text": "但是还有一个更可怕的东西"
+    },
+    {
+      "end_seconds": 21.91,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.7,
+      "text": "就是这个反而是一个\n更潜移默化的东西"
+    },
+    {
+      "end_seconds": 24.39,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.1,
+      "text": "是你错以为你的工资很稳"
+    },
+    {
+      "end_seconds": 26.33,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 24.42,
+      "text": "就不知道为什么月薪\n就会让人有这种感觉"
+    },
+    {
+      "end_seconds": 27.45,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 26.34,
+      "text": "就是你今天领着月薪的"
+    },
+    {
+      "end_seconds": 30.39,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.46,
+      "text": "你就会觉得这个月薪你可以领几十年"
+    },
+    {
+      "end_seconds": 33.67,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.58,
+      "text": "这也就是为什么很多打工的人\n他会背30年的房贷"
+    },
+    {
+      "end_seconds": 34.79,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 33.7,
+      "text": "然后这个三十年房贷"
+    },
+    {
+      "end_seconds": 38.785,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 35.455,
+      "text": "一定是建立在\n“这个工我可以打30年”的基础之上"
+    },
+    {
+      "end_seconds": 40.625,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 38.975,
+      "text": "他们这个房贷背的是非常高的"
+    },
+    {
+      "end_seconds": 42.085,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 40.815,
+      "text": "更不要提日常的很多消费了"
+    },
+    {
+      "end_seconds": 44.483,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 42.095,
+      "text": "就是大家非常善于\n把自己的月薪花完，因为觉得"
+    },
+    {
+      "end_seconds": 46.585,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 44.493,
+      "text": "就下个月一定会领来月薪"
+    },
+    {
+      "end_seconds": 50.185,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.935,
+      "text": "如果说你正确地认识到了\n打工的真正的风险"
+    },
+    {
+      "end_seconds": 52.665,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 50.295,
+      "text": "然后你能去做相应的规划的话"
+    },
+    {
+      "end_seconds": 54.425,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 52.855,
+      "text": "我相信很多人他的财务规划"
+    },
+    {
+      "end_seconds": 56.505,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 54.535,
+      "text": "会完全用另外一种方式去规划好"
+    }
+  ],
+  "video_id": "Z8EnjilKFzk",
+  "yuzheng_stance_weight": "not-evidence"
+}

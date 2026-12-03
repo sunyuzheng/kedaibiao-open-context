@@ -1,0 +1,108 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-E4R14rKCB7A",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-13",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "16031e17dd582cbfd7c334f294102f3f9386980826cfe89f9714b953aa88f268",
+    "caption_units_sha256": "6f634238d1dcde250419e4dfdaff3bb0948387303efed8e320a118b2d6b1e3d2",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "16031e17dd582cbfd7c334f294102f3f9386980826cfe89f9714b953aa88f268",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 7
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 18,
+  "source_family": "https://www.youtube.com/watch?v=E4R14rKCB7A",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=E4R14rKCB7A",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "做业务，别把产品、增长、运营的顺序搞反",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 2.627,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.147,
+      "text": "我们在做一个业务，\n做一个 business 的时候"
+    },
+    {
+      "end_seconds": 4.547,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 2.947,
+      "text": "我们有很多事情需要排序"
+    },
+    {
+      "end_seconds": 7.987,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.867,
+      "text": "那这个优先级的原则应该是"
+    },
+    {
+      "end_seconds": 10.627,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 8.467,
+      "text": "内容，或者说是核心产品"
+    },
+    {
+      "end_seconds": 13.667,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.107,
+      "text": "大于增长，包括转化的增长"
+    },
+    {
+      "end_seconds": 15.347,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.227,
+      "text": "大于运营"
+    },
+    {
+      "end_seconds": 17.507,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.747,
+      "text": "大家千万不要把这个顺序给搞反了"
+    }
+  ],
+  "video_id": "E4R14rKCB7A",
+  "yuzheng_stance_weight": "not-evidence"
+}

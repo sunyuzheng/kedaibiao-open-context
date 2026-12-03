@@ -43,9 +43,9 @@
         "课程既讲AI思维",
         "尊敬的[经理"
       ],
-      "snapshot_at": "2026-11-19",
-      "html_sha256": "5a6454ee77d7776682cd9926810c68ad0f2d9f5da5a5b76cf3e49b5d8aeb0ab4",
-      "text_sha256": "4d1a28066a6d45112a8cd70a839294dcdb77c5997fdfef0990128a6aef0a594a"
+      "snapshot_at": "2026-12-02",
+      "html_sha256": "8e92005b4d053bf3f2ca17722db24afd9a83bfa4c09539953971fa2374fb0a0a",
+      "text_sha256": "61387d08c3f21f8b0164ae5c1732ea47448a47ad89f6eea5bd551341099838c9"
     },
     {
       "key": "ai-builders-2027-curriculum",
@@ -119,9 +119,9 @@
         "下一场",
         "已匿名并压缩整理"
       ],
-      "snapshot_at": "2026-11-19",
-      "html_sha256": "c4f594df50f0ac3f01e7717f8210fc9c6cf837731f3a26e889cf835fa473fbd3",
-      "text_sha256": "f71450c40c6457143b07fc69860ffd63b464478c61b0783f472d2588205eddbc"
+      "snapshot_at": "2026-12-02",
+      "html_sha256": "3c55bea0ea6216cec5044185d11d1f81c7563e9412f6ef6f6f9d5cda15c0aefe",
+      "text_sha256": "ce5ac8783f8c76228dddc40ad753bf2ca77ba13f6f37c79d210e87df149a3924"
     }
   ]
 }

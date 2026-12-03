@@ -1,0 +1,747 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-ZwlW9DpzZ50",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-23",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "74577597ad76040528eac116af9652dc073152e8e1e00aa1fea075ec7055e58c",
+    "caption_units_sha256": "b9ba301564d70c4e5fcfeb69f97ec13e99a0f5e0dd3a2a6395ddefc257f1426e",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "74577597ad76040528eac116af9652dc073152e8e1e00aa1fea075ec7055e58c",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 78
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 119,
+  "source_family": "https://www.youtube.com/watch?v=ZwlW9DpzZ50",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=ZwlW9DpzZ50",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "黄仁勋复职：别听阴谋论，这是一场他赢了的权力斗争",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.6,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.05,
+      "text": "黄仁勋回归英伟达"
+    },
+    {
+      "end_seconds": 3.2,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 1.6,
+      "text": "这当然是一个巨大的好事儿"
+    },
+    {
+      "end_seconds": 4.24,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.2,
+      "text": "其实我在频道上"
+    },
+    {
+      "end_seconds": 6.4,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.24,
+      "text": "只支持过两个CEO"
+    },
+    {
+      "end_seconds": 7.6,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.4,
+      "text": "第一个是Sam Altman"
+    },
+    {
+      "end_seconds": 10.24,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.6,
+      "text": "在他这个董事会的宫斗的时候"
+    },
+    {
+      "end_seconds": 12.72,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.24,
+      "text": "我专门发视频去支持他"
+    },
+    {
+      "end_seconds": 14.08,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.72,
+      "text": "然后就是黄仁勋"
+    },
+    {
+      "end_seconds": 15.12,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.08,
+      "text": "当然，我支持他们不是说"
+    },
+    {
+      "end_seconds": 16.4,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.12,
+      "text": "觉得他们一定会回归"
+    },
+    {
+      "end_seconds": 17.04,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 16.4,
+      "text": "因为这个东西"
+    },
+    {
+      "end_seconds": 19.28,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.04,
+      "text": "董事会在美国就是权力非常大的"
+    },
+    {
+      "end_seconds": 20.48,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.28,
+      "text": "我支持他们完全是因为"
+    },
+    {
+      "end_seconds": 22.8,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.48,
+      "text": "他们对人类科技做出的贡献"
+    },
+    {
+      "end_seconds": 24.0,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.8,
+      "text": "我相信有他们的存在"
+    },
+    {
+      "end_seconds": 25.457,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 24.0,
+      "text": "人类会有一个更好的未来"
+    },
+    {
+      "end_seconds": 26.737,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.457,
+      "text": "如果没有他们的存在的话"
+    },
+    {
+      "end_seconds": 28.109,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 26.737,
+      "text": "很多事情都不会发生"
+    },
+    {
+      "end_seconds": 29.389,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.109,
+      "text": "那他回归了以后"
+    },
+    {
+      "end_seconds": 31.309,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 29.389,
+      "text": "这个事件呢，也让我发现"
+    },
+    {
+      "end_seconds": 32.189,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 31.309,
+      "text": "就是中国的自媒体"
+    },
+    {
+      "end_seconds": 33.789,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 32.189,
+      "text": "特别愿意讲阴谋论"
+    },
+    {
+      "end_seconds": 35.469,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 33.789,
+      "text": "就是每个人都信誓旦旦的"
+    },
+    {
+      "end_seconds": 36.669,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 35.469,
+      "text": "然后什么民主党"
+    },
+    {
+      "end_seconds": 39.149,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.669,
+      "text": "然后是这个达里奥"
+    },
+    {
+      "end_seconds": 40.349,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 39.149,
+      "text": "然后是卢比奥"
+    },
+    {
+      "end_seconds": 41.149,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 40.349,
+      "text": "等等等等"
+    },
+    {
+      "end_seconds": 42.829,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 41.149,
+      "text": "就是仿佛他们就是亲历现场"
+    },
+    {
+      "end_seconds": 44.029,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 42.829,
+      "text": "然后他们这个都知道"
+    },
+    {
+      "end_seconds": 44.909,
+      "id": "cue-30",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 44.029,
+      "text": "那个都知道"
+    },
+    {
+      "end_seconds": 47.309,
+      "id": "cue-31",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 44.909,
+      "text": "我在很早的时候，小时候就"
+    },
+    {
+      "end_seconds": 48.989,
+      "id": "cue-32",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 47.309,
+      "text": "看到过很多这样的"
+    },
+    {
+      "end_seconds": 50.509,
+      "id": "cue-33",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 48.989,
+      "text": "所谓「大棋党」的文章"
+    },
+    {
+      "end_seconds": 51.149,
+      "id": "cue-34",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 50.509,
+      "text": "你就知道了"
+    },
+    {
+      "end_seconds": 52.509,
+      "id": "cue-35",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 51.149,
+      "text": "就是这个世界上所有的东西"
+    },
+    {
+      "end_seconds": 53.709,
+      "id": "cue-36",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 52.509,
+      "text": "你要非要把它联系起来"
+    },
+    {
+      "end_seconds": 55.389,
+      "id": "cue-37",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 53.709,
+      "text": "然后说是因为A导致了B"
+    },
+    {
+      "end_seconds": 57.728,
+      "id": "cue-38",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 55.389,
+      "text": "你全都可以去讲，做猜想的"
+    },
+    {
+      "end_seconds": 59.648,
+      "id": "cue-39",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 57.728,
+      "text": "然后你全都可以做出来"
+    },
+    {
+      "end_seconds": 62.208,
+      "id": "cue-40",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 59.648,
+      "text": "看上去非常信誓旦旦"
+    },
+    {
+      "end_seconds": 64.128,
+      "id": "cue-41",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 62.208,
+      "text": "看上去非常有道理的那种揣测"
+    },
+    {
+      "end_seconds": 65.248,
+      "id": "cue-42",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 64.128,
+      "text": "但是这其实没有意义"
+    },
+    {
+      "end_seconds": 66.608,
+      "id": "cue-43",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 65.248,
+      "text": "就是你要知道"
+    },
+    {
+      "end_seconds": 69.008,
+      "id": "cue-44",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 66.608,
+      "text": "这是一个大家的脑子中的幻觉"
+    },
+    {
+      "end_seconds": 69.808,
+      "id": "cue-45",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 69.008,
+      "text": "然后他们说出来的"
+    },
+    {
+      "end_seconds": 71.248,
+      "id": "cue-46",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 69.808,
+      "text": "很多时候也是为了博眼球"
+    },
+    {
+      "end_seconds": 72.768,
+      "id": "cue-47",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 71.248,
+      "text": "仿佛显得他们知道一些"
+    },
+    {
+      "end_seconds": 73.648,
+      "id": "cue-48",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 72.768,
+      "text": "别人不知道的东西"
+    },
+    {
+      "end_seconds": 75.408,
+      "id": "cue-49",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 73.648,
+      "text": "仿佛显得他们格局高"
+    },
+    {
+      "end_seconds": 77.483,
+      "id": "cue-50",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 75.408,
+      "text": "或者说是这个思想复杂"
+    },
+    {
+      "end_seconds": 78.203,
+      "id": "cue-51",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 77.483,
+      "text": "其实完全没有"
+    },
+    {
+      "end_seconds": 79.563,
+      "id": "cue-52",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 78.203,
+      "text": "他们都是胡说八道"
+    },
+    {
+      "end_seconds": 80.363,
+      "id": "cue-53",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 79.563,
+      "text": "反而是美国这边"
+    },
+    {
+      "end_seconds": 82.523,
+      "id": "cue-54",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 80.363,
+      "text": "大家很多时候是在法律"
+    },
+    {
+      "end_seconds": 83.723,
+      "id": "cue-55",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 82.523,
+      "text": "或者说公司的章程"
+    },
+    {
+      "end_seconds": 85.323,
+      "id": "cue-56",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 83.723,
+      "text": "或者说这个事件本身"
+    },
+    {
+      "end_seconds": 87.483,
+      "id": "cue-57",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 85.323,
+      "text": "它到底，比如说间谍是真是假"
+    },
+    {
+      "end_seconds": 88.703,
+      "id": "cue-58",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 87.483,
+      "text": "去评价的"
+    },
+    {
+      "end_seconds": 90.143,
+      "id": "cue-59",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 88.703,
+      "text": "所以说，我们还是更加的"
+    },
+    {
+      "end_seconds": 91.183,
+      "id": "cue-60",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 90.143,
+      "text": "在这种事情上"
+    },
+    {
+      "end_seconds": 93.183,
+      "id": "cue-61",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 91.183,
+      "text": "尤其应该就事论事一些"
+    },
+    {
+      "end_seconds": 95.663,
+      "id": "cue-62",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 93.183,
+      "text": "我觉得这个是很重要的一个点"
+    },
+    {
+      "end_seconds": 96.943,
+      "id": "cue-63",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 95.663,
+      "text": "另外就是"
+    },
+    {
+      "end_seconds": 97.983,
+      "id": "cue-64",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 96.943,
+      "text": "黄仁勋回归以后"
+    },
+    {
+      "end_seconds": 99.423,
+      "id": "cue-65",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 97.983,
+      "text": "他的权力会变多还是变少？"
+    },
+    {
+      "end_seconds": 100.703,
+      "id": "cue-66",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 99.423,
+      "text": "我觉得好像是"
+    },
+    {
+      "end_seconds": 102.223,
+      "id": "cue-67",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 100.703,
+      "text": "也有很多人的错误理解"
+    },
+    {
+      "end_seconds": 103.743,
+      "id": "cue-68",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 102.223,
+      "text": "因为他的这个回归公告上说"
+    },
+    {
+      "end_seconds": 105.263,
+      "id": "cue-69",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 103.743,
+      "text": "会给他更多的监管"
+    },
+    {
+      "end_seconds": 106.543,
+      "id": "cue-70",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 105.263,
+      "text": "但是这种事情上，就是"
+    },
+    {
+      "end_seconds": 107.967,
+      "id": "cue-71",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 106.543,
+      "text": "它是一个典型的权力斗争"
+    },
+    {
+      "end_seconds": 109.727,
+      "id": "cue-72",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 107.967,
+      "text": "权力斗争，黄仁勋就是赢了"
+    },
+    {
+      "end_seconds": 111.007,
+      "id": "cue-73",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 109.727,
+      "text": "所以说董事会就是失败了"
+    },
+    {
+      "end_seconds": 113.087,
+      "id": "cue-74",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 111.007,
+      "text": "他不可能，董事会权力斗争"
+    },
+    {
+      "end_seconds": 113.967,
+      "id": "cue-75",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 113.087,
+      "text": "失败的情况下"
+    },
+    {
+      "end_seconds": 115.647,
+      "id": "cue-76",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 113.967,
+      "text": "还能给他带来更强的监管"
+    },
+    {
+      "end_seconds": 117.567,
+      "id": "cue-77",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 115.647,
+      "text": "所以说，黄仁勋未来的这个权力"
+    },
+    {
+      "end_seconds": 118.933,
+      "id": "cue-78",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 117.567,
+      "text": "一定是会更大的"
+    }
+  ],
+  "video_id": "ZwlW9DpzZ50",
+  "yuzheng_stance_weight": "not-evidence"
+}

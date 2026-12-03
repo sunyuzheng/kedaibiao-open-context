@@ -28,14 +28,21 @@ def timestamp(value):
 
 def captions(raw, duration, *, automatic=False):
     rows = []
+    last_start = 0
     for block in re.split(r"\n\s*\n", raw.replace("\r\n", "\n")):
         lines = block.splitlines()
         match = next((re.match(r"(\d{2}:\d{2}:\d{2}[.,]\d+) --> (\d{2}:\d{2}:\d{2}[.,]\d+)", s) for s in lines if " --> " in s), None)
         if not match:
             continue
         a, b = map(timestamp, match.groups())
+        if not 0 <= a <= b <= duration + 3 or a < last_start:
+            raise ValueError("invalid_caption_text_or_timebase")
+        last_start = a
         line = lines.index(match.string)
         content = lines[line + 1:]
+        # A published VTT may clear its display with a timed whitespace-only cue.
+        if not any(part.strip() for part in content):
+            continue
         if automatic:
             # YouTube rolling captions repeat the previous row in a 10ms cue.
             # Keep only new word-timed rows, preserving their words and order.
@@ -43,7 +50,7 @@ def captions(raw, duration, *, automatic=False):
             if not content:
                 continue
         text = html.unescape(re.sub(r"<[^>]*>", "", " ".join(content))).strip()
-        if not text or not 0 <= a <= b <= duration + 3 or (rows and a < rows[-1]["start_seconds"]):
+        if not text:
             raise ValueError("invalid_caption_text_or_timebase")
         rows.append(dict(id=f"cue-{len(rows) + 1}", start_seconds=a, end_seconds=b, text=text,
                          speaker_id="unknown", speaker_name="", speaker_status="unresolved"))

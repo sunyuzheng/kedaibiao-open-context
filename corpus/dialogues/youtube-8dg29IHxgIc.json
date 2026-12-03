@@ -1,0 +1,648 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-8dg29IHxgIc",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-30",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "1be1ccc8be2a1bd5dc809c9d961d50dc48396217fc632749efaa8ab1ae269958",
+    "caption_units_sha256": "a7b97f6ebb4e0cf6341cf5129f309689094a0fd09987680038e768999de19b69",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "1be1ccc8be2a1bd5dc809c9d961d50dc48396217fc632749efaa8ab1ae269958",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 67
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 110,
+  "source_family": "https://www.youtube.com/watch?v=8dg29IHxgIc",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=8dg29IHxgIc",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "老板一旦陷入两难，信任是怎么被消耗掉的？",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 2.7,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.06,
+      "text": "职业发展，千万\n不要让老板觉得难做"
+    },
+    {
+      "end_seconds": 4.14,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 2.7,
+      "text": "当老板觉得难做的时候"
+    },
+    {
+      "end_seconds": 5.26,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.22,
+      "text": "一般你就很危险了"
+    },
+    {
+      "end_seconds": 6.9399999999999995,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 5.9,
+      "text": "我这有一个具体的例子"
+    },
+    {
+      "end_seconds": 10.38,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.82,
+      "text": "昨天在一个朋友家\n他在Meta工作"
+    },
+    {
+      "end_seconds": 11.98,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.62,
+      "text": "Meta的工作\n现在也是很卷的"
+    },
+    {
+      "end_seconds": 13.58,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.98,
+      "text": "他就抱怨，现在有了AI"
+    },
+    {
+      "end_seconds": 15.02,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.74,
+      "text": "别人扫一下你的codebase"
+    },
+    {
+      "end_seconds": 16.54,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.26,
+      "text": "你本来做一个\n很厉害的东西"
+    },
+    {
+      "end_seconds": 19.7,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 16.54,
+      "text": "别人天天就把\n它给复制出来了"
+    },
+    {
+      "end_seconds": 22.1,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.94,
+      "text": "你如果不去往上汇报\n不去抢的话"
+    },
+    {
+      "end_seconds": 23.22,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.5,
+      "text": "就会被别人抢走"
+    },
+    {
+      "end_seconds": 25.86,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 23.54,
+      "text": "这是现状，是一个现实"
+    },
+    {
+      "end_seconds": 28.34,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 26.34,
+      "text": "然后呢，他是在休产假"
+    },
+    {
+      "end_seconds": 30.26,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.74,
+      "text": "他休产假，在这种情况下"
+    },
+    {
+      "end_seconds": 31.38,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.42,
+      "text": "他就打算说"
+    },
+    {
+      "end_seconds": 32.78,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 31.66,
+      "text": "每个周回去工作两天"
+    },
+    {
+      "end_seconds": 33.82,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 32.78,
+      "text": "或者回去工作三天"
+    },
+    {
+      "end_seconds": 34.86,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 33.9,
+      "text": "休两天或者休三天"
+    },
+    {
+      "end_seconds": 37.0,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 35.4,
+      "text": "那这种情况下他就发现"
+    },
+    {
+      "end_seconds": 38.84,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 37.0,
+      "text": "老板是不给他\n休息的时间的"
+    },
+    {
+      "end_seconds": 40.76,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 39.16,
+      "text": "老板明明在他\n休假的那一天"
+    },
+    {
+      "end_seconds": 42.04,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 40.76,
+      "text": "还给他安排会，说"
+    },
+    {
+      "end_seconds": 44.66,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 42.26,
+      "text": "我们其他的组都在\n抢我们工作scope"
+    },
+    {
+      "end_seconds": 47.22,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 45.06,
+      "text": "赶紧的\n我们最厉害的人上去做吧"
+    },
+    {
+      "end_seconds": 48.18,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 47.54,
+      "text": "然后他又很不爽"
+    },
+    {
+      "end_seconds": 50.74,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 48.5,
+      "text": "我说其实你如果\n是零和一的决定"
+    },
+    {
+      "end_seconds": 51.62,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 50.74,
+      "text": "老板好做"
+    },
+    {
+      "end_seconds": 52.58,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 51.86,
+      "text": "你完全不回来"
+    },
+    {
+      "end_seconds": 54.1,
+      "id": "cue-30",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 52.58,
+      "text": "老板就忘记你\n这号人的存在"
+    },
+    {
+      "end_seconds": 55.06,
+      "id": "cue-31",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 54.42,
+      "text": "他有办法安排的"
+    },
+    {
+      "end_seconds": 56.34,
+      "id": "cue-32",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 55.46,
+      "text": "然后你完全回来呢"
+    },
+    {
+      "end_seconds": 58.18,
+      "id": "cue-33",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 56.34,
+      "text": "老板就把你往死了用"
+    },
+    {
+      "end_seconds": 59.06,
+      "id": "cue-34",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 58.18,
+      "text": "对吧，也没什么东西"
+    },
+    {
+      "end_seconds": 60.42,
+      "id": "cue-35",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 59.46,
+      "text": "现在这种情况呢"
+    },
+    {
+      "end_seconds": 61.86,
+      "id": "cue-36",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 60.42,
+      "text": "就是老板里外不是人"
+    },
+    {
+      "end_seconds": 63.78,
+      "id": "cue-37",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 62.18,
+      "text": "老板又担心他自己的工作"
+    },
+    {
+      "end_seconds": 65.3,
+      "id": "cue-38",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 63.78,
+      "text": "他又担心自己\n的scope被抢"
+    },
+    {
+      "end_seconds": 66.58,
+      "id": "cue-39",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 65.54,
+      "text": "他又担心你的工作"
+    },
+    {
+      "end_seconds": 68.26,
+      "id": "cue-40",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 66.58,
+      "text": "说实话，就是你\n的scope被抢了"
+    },
+    {
+      "end_seconds": 69.14,
+      "id": "cue-41",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 68.26,
+      "text": "然后你就没有工作了"
+    },
+    {
+      "end_seconds": 70.1,
+      "id": "cue-42",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 69.14,
+      "text": "他又没有办法安排你"
+    },
+    {
+      "end_seconds": 71.86,
+      "id": "cue-43",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 70.58,
+      "text": "然后在这种情况下"
+    },
+    {
+      "end_seconds": 73.78,
+      "id": "cue-44",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 72.5,
+      "text": "你老板给你安排工作"
+    },
+    {
+      "end_seconds": 75.54,
+      "id": "cue-45",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 73.94,
+      "text": "他要觉得你会看他不爽"
+    },
+    {
+      "end_seconds": 77.06,
+      "id": "cue-46",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 75.54,
+      "text": "就是老板落入了一个"
+    },
+    {
+      "end_seconds": 78.42,
+      "id": "cue-47",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 77.38,
+      "text": "上下为难的角度"
+    },
+    {
+      "end_seconds": 80.61,
+      "id": "cue-48",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 78.69,
+      "text": "所以说，本来你可能还是"
+    },
+    {
+      "end_seconds": 81.73,
+      "id": "cue-49",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 80.61,
+      "text": "老板觉得非常看重的人"
+    },
+    {
+      "end_seconds": 82.45,
+      "id": "cue-50",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 81.73,
+      "text": "觉得能力又强"
+    },
+    {
+      "end_seconds": 84.85,
+      "id": "cue-51",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 82.61,
+      "text": "然后可能又是\n一个愿意拼的人"
+    },
+    {
+      "end_seconds": 87.25,
+      "id": "cue-52",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 85.09,
+      "text": "在这种情况下\n他里外不是人的时候"
+    },
+    {
+      "end_seconds": 89.17,
+      "id": "cue-53",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 87.25,
+      "text": "很快这个信任"
+    },
+    {
+      "end_seconds": 91.14,
+      "id": "cue-54",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 89.17,
+      "text": "或者说这个\n感情就会消耗的"
+    },
+    {
+      "end_seconds": 92.98,
+      "id": "cue-55",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 91.54,
+      "text": "所以我给他的建议就是"
+    },
+    {
+      "end_seconds": 95.3,
+      "id": "cue-56",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 93.14,
+      "text": "不要让老板陷入\n这样一个两难的境地"
+    },
+    {
+      "end_seconds": 97.14,
+      "id": "cue-57",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 95.54,
+      "text": "要么就休，要么就不休"
+    },
+    {
+      "end_seconds": 98.74,
+      "id": "cue-58",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 97.14,
+      "text": "总之，老板现在\n需要的是什么"
+    },
+    {
+      "end_seconds": 99.54,
+      "id": "cue-59",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 98.82,
+      "text": "老板需要你去卷"
+    },
+    {
+      "end_seconds": 100.58,
+      "id": "cue-60",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 99.94,
+      "text": "你要么能给他卷"
+    },
+    {
+      "end_seconds": 101.86,
+      "id": "cue-61",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 100.58,
+      "text": "要么就说我暂时先不卷"
+    },
+    {
+      "end_seconds": 102.5,
+      "id": "cue-62",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 101.86,
+      "text": "但是我回来了以后"
+    },
+    {
+      "end_seconds": 103.22,
+      "id": "cue-63",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 102.5,
+      "text": "我会给你好好卷"
+    },
+    {
+      "end_seconds": 104.74,
+      "id": "cue-64",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 103.54,
+      "text": "这是老板需要的东西"
+    },
+    {
+      "end_seconds": 105.78,
+      "id": "cue-65",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 105.22,
+      "text": "就没办法嘛"
+    },
+    {
+      "end_seconds": 108.02,
+      "id": "cue-66",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 106.1,
+      "text": "我们不要带着太多情绪"
+    },
+    {
+      "end_seconds": 109.3,
+      "id": "cue-67",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 108.02,
+      "text": "去到工作的这个场合里"
+    }
+  ],
+  "video_id": "8dg29IHxgIc",
+  "yuzheng_stance_weight": "not-evidence"
+}

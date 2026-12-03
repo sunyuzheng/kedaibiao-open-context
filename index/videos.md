@@ -2,42 +2,85 @@
 
 # 视频目录
 
-立正 YouTube 频道「课代表立正」的 897 条视频，按发布时间从新到旧排列。其中 854 条有字幕全文或对谈原稿：
+立正 YouTube 频道「课代表立正」的 949 条视频，按发布时间从新到旧排列。其中 889 条有字幕全文或对谈原稿：
 
 | 类型 | 数量 | 字幕的许可 |
 | --- | ---: | --- |
-| 本人主讲（含 3 条早先收录的会员视频） | 204 | [CC BY 4.0](../LICENSES/CC-BY-4.0.txt) |
+| 本人主讲（含 3 条早先收录的会员视频） | 213 | [CC BY 4.0](../LICENSES/CC-BY-4.0.txt) |
 | 会员 · 本人主讲 | 45 | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md) |
 | 会员 · 对话 | 170 | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)；嘉宾的话归嘉宾本人 |
 | 公开 · 对话 | 9 | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)；嘉宾的话归嘉宾本人 |
-| 对谈原稿 | 426 | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)；逐句保留时间码，说话人待核，嘉宾的话归嘉宾本人 |
-| 只有目录 | 43 | 没有字幕全文；标题、日期和链接按[CC0 1.0](../LICENSES/CC0-1.0.txt)开放 |
+| 对谈原稿 | 452 | [立正参考使用许可](../LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md)；逐句保留时间码，说话人待核，嘉宾的话归嘉宾本人 |
+| 只有目录 | 60 | 没有字幕全文；标题、日期和链接按[CC0 1.0](../LICENSES/CC0-1.0.txt)开放 |
 
 会员视频需要频道会员才能观看，字幕文字已获授权开放。「会员 · 本人主讲」经人工核对只有立正一人讲述；「会员 · 对话」和「公开 · 对话」里嘉宾、主持人和提问者的话归他们本人。「公开 · 对话」是立正 2026-10-04 指定收录的、塑造他价值观的几场公开对话，这些对话里他本人的话另见[塑造价值观的对话](../index/values-conversations.md)。「对谈原稿」是结构化的公开对谈逐字稿，见[对谈原文目录](../index/dialogues.md)。「只有目录」是还没有收录文字的视频。
 
 机器可读：[catalog/videos.jsonl](../catalog/videos.jsonl)
 
-## 2026（204 条）
+## 2026（256 条）
 
 | 日期 | 视频 | 字幕 | 类型 |
 | --- | --- | --- | --- |
+| 2026-12-03 | [我把900万字交给AI，它开始质疑提问本身](https://www.youtube.com/watch?v=aOBw_FK5B6U) | [原稿](../corpus/dialogues/youtube-aOBw_FK5B6U.json) | 对谈原稿 |
+| 2026-12-02 | [OpenRouter 上，Google 反超了 Anthropic。换模型真有这么容易？](https://www.youtube.com/watch?v=LTNpXVz3UVo) | [原稿](../corpus/dialogues/youtube-LTNpXVz3UVo.json) | 对谈原稿 |
+| 2026-12-02 | [如何获得和保持财富自由?](https://www.youtube.com/watch?v=N2_JRTa8bsA) | [全文](../corpus/videos/20261202-N2_JRTa8bsA.md) | 本人主讲 |
+| 2026-12-02 | [月薪最危险的错觉：以为它会一直发下去](https://www.youtube.com/watch?v=Z8EnjilKFzk) | [原稿](../corpus/dialogues/youtube-Z8EnjilKFzk.json) | 对谈原稿 |
+| 2026-12-02 | [（限时公开）从不婚主义到两年半生俩娃：AI时代的终极焦虑解药](https://www.youtube.com/watch?v=5_D-Vp58UtM) | — | 只有目录 |
+| 2026-12-01 | [AI产品还没开始演示，用户就走了：问题在哪？](https://www.youtube.com/watch?v=-S66GfzcnyE) | [原稿](../corpus/dialogues/youtube--S66GfzcnyE.json) | 对谈原稿 |
+| 2026-11-30 | [老板一旦陷入两难，信任是怎么被消耗掉的？](https://www.youtube.com/watch?v=8dg29IHxgIc) | [原稿](../corpus/dialogues/youtube-8dg29IHxgIc.json) | 对谈原稿 |
+| 2026-11-29 | [9块9引流课是通用做法，为什么我偏偏不做？](https://www.youtube.com/watch?v=lgvoGnU1XbI) | [原稿](../corpus/dialogues/youtube-lgvoGnU1XbI.json) | 对谈原稿 |
+| 2026-11-29 | [满屏都是AI做的垃圾，还要不要 build in public？](https://www.youtube.com/watch?v=xVOkuX-cnTQ) | [全文](../corpus/videos/20261129-xVOkuX-cnTQ.md) | 本人主讲 |
+| 2026-11-28 | [只听课、记知识点，为什么还是学不好AI？](https://www.youtube.com/watch?v=3DanVhDsQ9E) | [原稿](../corpus/dialogues/youtube-3DanVhDsQ9E.json) | 对谈原稿 |
+| 2026-11-27 | [我持有OpenAI的股票，为什么却不希望它一家独大？](https://www.youtube.com/watch?v=GHR-O8O6C5w) | [原稿](../corpus/dialogues/youtube-GHR-O8O6C5w.json) | 对谈原稿 |
+| 2026-11-26 | [不再找一堆理由：想做的事，我开始立刻去做](https://www.youtube.com/watch?v=xjkdaQlnhfs) | [原稿](../corpus/dialogues/youtube-xjkdaQlnhfs.json) | 对谈原稿 |
+| 2026-11-25 | [没人出题，就无法行动了？自媒体是最小“自主行动”单元](https://www.youtube.com/watch?v=DLgsXR_Z58g) | — | 只有目录 · 会员视频 |
+| 2026-11-25 | [Apple Watch Ultra 按一下就录音，回到表盘继续录](https://www.youtube.com/watch?v=XhI2fvtB9GY) | [原稿](../corpus/dialogues/youtube-XhI2fvtB9GY.json) | 对谈原稿 |
+| 2026-11-25 | [买东西希望越来越便宜，做生意却不能只打价格战](https://www.youtube.com/watch?v=HfdnZQHOCJk) | [原稿](../corpus/dialogues/youtube-HfdnZQHOCJk.json) | 对谈原稿 |
+| 2026-11-24 | [“机器人”多了一个“人”，我们就更想把它做成人？](https://www.youtube.com/watch?v=IXnngF5E3XA) | [原稿](../corpus/dialogues/youtube-IXnngF5E3XA.json) | 对谈原稿 |
+| 2026-11-24 | [认清这件事，才能获得想要的结果](https://www.youtube.com/watch?v=WBe_Ny4Nxt4) | [全文](../corpus/videos/20261124-WBe_Ny4Nxt4.md) | 本人主讲 |
+| 2026-11-23 | [没那么容易刷到红果，竟成了一种竞争优势](https://www.youtube.com/watch?v=JqDxeJhci6Q) | [原稿](../corpus/dialogues/youtube-JqDxeJhci6Q.json) | 对谈原稿 |
+| 2026-11-23 | [黄仁勋复职：别听阴谋论，这是一场他赢了的权力斗争](https://www.youtube.com/watch?v=ZwlW9DpzZ50) | [原稿](../corpus/dialogues/youtube-ZwlW9DpzZ50.json) | 对谈原稿 |
+| 2026-11-22 | [产品前三版可以扔掉，但别把力气用错地方](https://www.youtube.com/watch?v=tpcT9UEj1tg) | [原稿](../corpus/dialogues/youtube-tpcT9UEj1tg.json) | 对谈原稿 |
+| 2026-11-22 | [她证明，学AI真的很容易：学到什么发什么，半年涨到10万粉](https://www.youtube.com/watch?v=V1syfxHEhKs) | [原稿](../corpus/dialogues/youtube-V1syfxHEhKs.json) | 对谈原稿 |
+| 2026-11-21 | [AI用得很熟，却还没发挥出来？给它一个“不合理”的目标](https://www.youtube.com/watch?v=g5T73kL_1b0) | [原稿](../corpus/dialogues/youtube-g5T73kL_1b0.json) | 对谈原稿 |
+| 2026-11-20 | [ChatGPT大改版变成WorkBuddy？是大胆且高风险的决定](https://www.youtube.com/watch?v=hmvUkQewwTA) | [全文](../corpus/videos/20261120-hmvUkQewwTA.md) | 本人主讲 |
+| 2026-11-20 | [升职材料，别只写「我做了什么」](https://www.youtube.com/watch?v=uIuUgHSkzSk) | [原稿](../corpus/dialogues/youtube-uIuUgHSkzSk.json) | 对谈原稿 |
+| 2026-11-19 | [401(k)不在活期里，就不算存下的钱吗？](https://www.youtube.com/watch?v=fwk4SL7aAVg) | [原稿](../corpus/dialogues/youtube-fwk4SL7aAVg.json) | 对谈原稿 |
+| 2026-11-19 | [Anthropic是下一张AI船票，还是历史最大资本泡沫？](https://www.youtube.com/watch?v=tOCXPnwkT4s) | [全文](../corpus/videos/20261119-tOCXPnwkT4s.md) | 本人主讲 |
+| 2026-11-18 | [做一件事，最正当的理由可以是：我想做](https://www.youtube.com/watch?v=pv-mzH6FVr8) | [原稿](../corpus/dialogues/youtube-pv-mzH6FVr8.json) | 对谈原稿 |
+| 2026-11-17 | [创业风险，先看失败会让你损失多少](https://www.youtube.com/watch?v=yOX8R6YJ7qs) | [原稿](../corpus/dialogues/youtube-yOX8R6YJ7qs.json) | 对谈原稿 |
+| 2026-11-17 | [如何找到值得做的工作和事业？｜理解游戏](https://www.youtube.com/watch?v=mBTfhUD9HVI) | [全文](../corpus/videos/20261117-mBTfhUD9HVI.md) | 本人主讲 |
+| 2026-11-16 | [逐字稿能提高效果，但我想先练另一种能力](https://www.youtube.com/watch?v=_eLp3cVYXJA) | [原稿](../corpus/dialogues/youtube-_eLp3cVYXJA.json) | 对谈原稿 |
+| 2026-11-15 | [内耗太重？把想法交给AI，先试五分钟](https://www.youtube.com/watch?v=OSF7Hj9jE7Q) | [原稿](../corpus/dialogues/youtube-OSF7Hj9jE7Q.json) | 对谈原稿 |
+| 2026-11-14 | [数据不是石油：你攒的数据，谁真的需要？](https://www.youtube.com/watch?v=oXKMzsITAho) | [原稿](../corpus/dialogues/youtube-oXKMzsITAho.json) | 对谈原稿 |
+| 2026-11-13 | [一个人的成功，有多少是赶上了好时候？｜《枪炮、病菌与钢铁》作者戴蒙德教授](https://www.youtube.com/watch?v=432bDTinv3A) | [原稿](../corpus/dialogues/youtube-432bDTinv3A.json) | 对谈原稿 |
+| 2026-11-13 | [做业务，别把产品、增长、运营的顺序搞反](https://www.youtube.com/watch?v=E4R14rKCB7A) | [原稿](../corpus/dialogues/youtube-E4R14rKCB7A.json) | 对谈原稿 |
 | 2026-11-12 | [你担心的未来，有多少真的发生过？](https://www.youtube.com/watch?v=NitVYSZ5-0U) | [原稿](../corpus/dialogues/youtube-NitVYSZ5-0U.json) | 对谈原稿 |
+| 2026-11-12 | [看见并承认自己那些，见不得人的想法](https://www.youtube.com/watch?v=02EtXl6loyY) | — | 只有目录 |
 | 2026-11-12 | [黄仁勋辞职：没有他就没有英伟达，命运却握在董事会手里](https://www.youtube.com/watch?v=sp8U8lYrpvM) | [原稿](../corpus/dialogues/youtube-sp8U8lYrpvM.json) | 对谈原稿 |
 | 2026-11-11 | [那段无能为力的日子，我老婆教我：Ride the wave](https://www.youtube.com/watch?v=84EM7CrDc6M) | [原稿](../corpus/dialogues/youtube-84EM7CrDc6M.json) | 对谈原稿 |
+| 2026-11-10 | [一天收到三千份简历之后，我劝数据科学家别当数据科学家｜Julie Zhuo 主持](https://www.youtube.com/watch?v=DKOQkkNdXQo) | — | 只有目录 |
 | 2026-11-10 | [如果人生只能优化一个目标，我会选睡好觉](https://www.youtube.com/watch?v=v6jswDeORWQ) | [原稿](../corpus/dialogues/youtube-v6jswDeORWQ.json) | 对谈原稿 |
 | 2026-11-09 | [原理这么简单，为什么我们偏要搞复杂？](https://www.youtube.com/watch?v=nILVVurK0Kg) | [原稿](../corpus/dialogues/youtube-nILVVurK0Kg.json) | 对谈原稿 |
 | 2026-11-08 | [AIE上海结束了：热闹像春晚，信息密度像短剧](https://www.youtube.com/watch?v=Xg0Gekl5f-g) | [原稿](../corpus/dialogues/youtube-Xg0Gekl5f-g.json) | 对谈原稿 |
 | 2026-11-08 | [想法值不值钱？先回答这两个具体问题](https://www.youtube.com/watch?v=smDwjoN9f1A) | [原稿](../corpus/dialogues/youtube-smDwjoN9f1A.json) | 对谈原稿 |
+| 2026-11-08 | [跟Manus余一的直播对话！](https://www.youtube.com/watch?v=mzucmcnIMHk) | — | 只有目录 |
 | 2026-11-07 | [一个「大词」，就能让你停止思考](https://www.youtube.com/watch?v=eiZ0hpoT3rk) | [原稿](../corpus/dialogues/youtube-eiZ0hpoT3rk.json) | 对谈原稿 |
+| 2026-11-06 | [为什么有人几个月就能打穿，有人几年还在原地打转？](https://www.youtube.com/watch?v=tzZkoye6b7E) | [全文](../corpus/videos/20261106-tzZkoye6b7E.md) | 本人主讲 |
 | 2026-11-06 | [强还不够，你适合这个环境吗？](https://www.youtube.com/watch?v=UGBO9xlPnnM) | [原稿](../corpus/dialogues/youtube-UGBO9xlPnnM.json) | 对谈原稿 |
 | 2026-11-05 | [喜欢一个人，为什么不需要理由？](https://www.youtube.com/watch?v=3YazG7jOfqc) | [原稿](../corpus/dialogues/youtube-3YazG7jOfqc.json) | 对谈原稿 |
 | 2026-11-04 | [和哈佛一哥聊完，我记下了这三件事](https://www.youtube.com/watch?v=8W5W60OL5hY) | [原稿](../corpus/dialogues/youtube-8W5W60OL5hY.json) | 对谈原稿 |
+| 2026-11-03 | [AI时代，值得深耕十年的复利生意，反而变多了？｜做客《中国好生意》](https://www.youtube.com/watch?v=m2khxka_HLY) | — | 只有目录 |
 | 2026-11-03 | [想做的事做不了，真的会感觉「堵着」？](https://www.youtube.com/watch?v=ollzwfPV5yw) | [原稿](../corpus/dialogues/youtube-ollzwfPV5yw.json) | 对谈原稿 |
 | 2026-11-02 | [人越招越多，工作为什么还是永远做不完？](https://www.youtube.com/watch?v=KpJEOy7-jts) | [原稿](../corpus/dialogues/youtube-KpJEOy7-jts.json) | 对谈原稿 |
 | 2026-11-01 | [AI已经能做你的活，为什么组织还没反应过来？](https://www.youtube.com/watch?v=CNUn_2Mq5bs) | [原稿](../corpus/dialogues/youtube-CNUn_2Mq5bs.json) | 对谈原稿 |
+| 2026-11-01 | [Agent落地必修课：数据库、开源选型与模型实战｜AIE实战派开聊02｜智慧芽、TONBO、阶跃星辰](https://www.youtube.com/watch?v=C9QFBuce3j8) | — | 只有目录 |
+| 2026-11-01 | [我把6年视频做成了AI：提示词一个字没写，一天上线｜问问立正](https://www.youtube.com/watch?v=5-z-DkvUkUE) | [全文](../corpus/videos/20261101-5-z-DkvUkUE.md) | 本人主讲 |
+| 2026-10-31 | [AI做出来之后，如何做系统管理？｜AIE实战派开聊01｜Raytone、Sonar、ClickHouse](https://www.youtube.com/watch?v=i3Sm05WXlrE) | — | 只有目录 |
 | 2026-10-31 | [带娃，我觉得最重要的就这两件事](https://www.youtube.com/watch?v=ccQcsQQEwNI) | [原稿](../corpus/dialogues/youtube-ccQcsQQEwNI.json) | 对谈原稿 |
 | 2026-10-30 | [我问短视频高手怎么做，他只给了我一招](https://www.youtube.com/watch?v=PjhPdFCU984) | [原稿](../corpus/dialogues/youtube-PjhPdFCU984.json) | 对谈原稿 |
 | 2026-10-30 | [杨天楠：看似体面的工作，实则都是在表演？](https://www.youtube.com/watch?v=ur-HjD422ig) | [原稿](../corpus/dialogues/youtube-ur-HjD422ig.json) | 对谈原稿 |
+| 2026-10-29 | [假工作从哪来，怎么脱身？对话杨天楠｜会员完整版](https://www.youtube.com/watch?v=YgtyiKWk0NY) | — | 只有目录 · 会员视频 |
 | 2026-10-29 | [发短视频，先想好这3秒怎么说](https://www.youtube.com/watch?v=4-wWMFDib-g) | [原稿](../corpus/dialogues/youtube-4-wWMFDib-g.json) | 对谈原稿 |
 | 2026-10-29 | [大厂在精简，机会在新公司｜Stripe、Manus等9家公司来社区直播](https://www.youtube.com/watch?v=MmRHOhneC78) | [原稿](../corpus/dialogues/youtube-MmRHOhneC78.json) | 对谈原稿 |
 | 2026-10-28 | [你学了成功者的动作，却没学他怎么走到那儿](https://www.youtube.com/watch?v=sgrZkD-QGsA) | [原稿](../corpus/dialogues/youtube-sgrZkD-QGsA.json) | 对谈原稿 |
@@ -48,12 +91,16 @@
 | 2026-10-26 | [过度优化的人生，注定一塌糊涂｜对谈硅谷资深投资人](https://www.youtube.com/watch?v=gQzvscl6Y2I) | [原稿](../corpus/dialogues/youtube-gQzvscl6Y2I.json) | 对谈原稿 |
 | 2026-10-25 | [同样5个问题，问问立正、ChatGPT和Claude，谁的回答更有用？](https://www.youtube.com/watch?v=Zu3iUG-WHS0) | [原稿](../corpus/dialogues/youtube-Zu3iUG-WHS0.json) | 对谈原稿 |
 | 2026-10-24 | [男女之间，只有这四种关系](https://www.youtube.com/watch?v=34cvwry8Gr0) | [原稿](../corpus/dialogues/youtube-34cvwry8Gr0.json) | 对谈原稿 |
+| 2026-10-23 | [AI Engineer第一次来中国：我们把硅谷的人，直接搬回了国内](https://www.youtube.com/watch?v=p1PeXg5h0h4) | — | 只有目录 |
 | 2026-10-23 | [Meta数据科学家如何影响公司战略？｜Ecosystem DS的工作、绩效与晋升](https://www.youtube.com/watch?v=hckVR-Aa-vs) | [原稿](../corpus/dialogues/youtube-hckVR-Aa-vs.json) | 对谈原稿 |
 | 2026-10-23 | [技能会贬值，真正该积累的是什么？](https://www.youtube.com/watch?v=9CMsCHwzRVE) | [原稿](../corpus/dialogues/youtube-9CMsCHwzRVE.json) | 对谈原稿 |
 | 2026-10-22 | [隔壁农场大十倍，小农场为什么也能过得好？](https://www.youtube.com/watch?v=N5CklQRyQ90) | [原稿](../corpus/dialogues/youtube-N5CklQRyQ90.json) | 对谈原稿 |
+| 2026-10-21 | [副业不是加分项；能说清楚的方向多半做不成｜限时公开](https://www.youtube.com/watch?v=HqNzbx3P8-o) | — | 只有目录 · 会员视频 |
 | 2026-10-21 | [400个AI任务，难道每行代码都要自己检查？](https://www.youtube.com/watch?v=99tKW9AXWZA) | [原稿](../corpus/dialogues/youtube-99tKW9AXWZA.json) | 对谈原稿 |
+| 2026-10-20 | [对话Zoom早期投资人夏淳：华人创业的文化与使命感、AI对白领工作的重构，以及人的新角色与心力劳动｜会员完整版](https://www.youtube.com/watch?v=oJrIo_J2szM) | — | 只有目录 · 会员视频 |
 | 2026-10-20 | [方案很简单，怎么分辨是高手还是不懂？](https://www.youtube.com/watch?v=tCjwUBZE68E) | [原稿](../corpus/dialogues/youtube-tCjwUBZE68E.json) | 对谈原稿 |
 | 2026-10-19 | [做选择前，先想清楚你愿意承受什么痛苦](https://www.youtube.com/watch?v=viEY-vj9EUc) | [原稿](../corpus/dialogues/youtube-viEY-vj9EUc.json) | 对谈原稿 |
+| 2026-10-19 | [看懂好运才能创造好运，以超线性学院为例](https://www.youtube.com/watch?v=vBqd2qwrRD8) | — | 只有目录 |
 | 2026-10-19 | [这些Agent怎么工作？11月上海，现场看](https://www.youtube.com/watch?v=72qufa9iXeI) | [原稿](../corpus/dialogues/youtube-72qufa9iXeI.json) | 对谈原稿 |
 | 2026-10-18 | [把账号交给Agent，它能删光你的文件吗？](https://www.youtube.com/watch?v=MEIC6so6RI8) | [原稿](../corpus/dialogues/youtube-MEIC6so6RI8.json) | 对谈原稿 |
 | 2026-10-18 | [有效学习（下）：先实践再学原理](https://www.youtube.com/watch?v=CJOTgEA0pnk) | [原稿](../corpus/dialogues/youtube-CJOTgEA0pnk.json) | 对谈原稿 |
@@ -65,14 +112,19 @@
 | 2026-10-15 | [我怎么理解轮回：在当下摆脱过去的惯性](https://www.youtube.com/watch?v=v7WvGMy6EOQ) | [原稿](../corpus/dialogues/youtube-v7WvGMy6EOQ.json) | 对谈原稿 |
 | 2026-10-14 | [400个AI会话，被说成骗局：那些评论漏看了什么？](https://www.youtube.com/watch?v=6oFa1QlH70c) | [原稿](../corpus/dialogues/youtube-6oFa1QlH70c.json) | 对谈原稿 |
 | 2026-10-14 | [想用AI做自媒体，先把自己的基本功练好](https://www.youtube.com/watch?v=d9FPA1dNJa0) | [原稿](../corpus/dialogues/youtube-d9FPA1dNJa0.json) | 对谈原稿 |
+| 2026-10-13 | [为什么真正能改命的建议，听起来总像正确的废话？](https://www.youtube.com/watch?v=CkCpxseXrP0) | [全文](../corpus/videos/20261013-CkCpxseXrP0.md) | 本人主讲 |
 | 2026-10-13 | [打工打得好，为什么出来赚钱反而难？](https://www.youtube.com/watch?v=C1ypoKpqOXw) | [原稿](../corpus/dialogues/youtube-C1ypoKpqOXw.json) | 对谈原稿 |
+| 2026-10-12 | [我们把运气可视化出来了](https://www.youtube.com/watch?v=PXoKUYr58hw) | — | 只有目录 |
 | 2026-10-12 | [聊AI，为什么我更看重一手认知？](https://www.youtube.com/watch?v=ZCaaRICH36c) | [原稿](../corpus/dialogues/youtube-ZCaaRICH36c.json) | 对谈原稿 |
 | 2026-10-11 | [从打工到创业，别每件事都等权威反馈](https://www.youtube.com/watch?v=f3n4LwDqqzc) | [原稿](../corpus/dialogues/youtube-f3n4LwDqqzc.json) | 对谈原稿 |
+| 2026-10-10 | [半小时，教会你做出比Jev更厉害的替代品，并手机部署](https://www.youtube.com/watch?v=sD2qk6osdAw) | — | 只有目录 |
 | 2026-10-10 | [有见解的大厂打工人，早点做自媒体吧](https://www.youtube.com/watch?v=s9eica-2B90) | [原稿](../corpus/dialogues/youtube-s9eica-2B90.json) | 对谈原稿 |
 | 2026-10-10 | [资不抵债的人，也能是A8：别问A几，问E几](https://www.youtube.com/watch?v=x_Uvmvf557o) | [原稿](../corpus/dialogues/youtube-x_Uvmvf557o.json) | 对谈原稿 |
 | 2026-10-09 | [亲近的人，也是独立的两个人](https://www.youtube.com/watch?v=QagrrqKFmOA) | [原稿](../corpus/dialogues/youtube-QagrrqKFmOA.json) | 对谈原稿 |
-| 2026-10-09 | [李飞飞收购郑昌熙：有生之年，我们可能看不到通用机器人出现](https://www.youtube.com/watch?v=y6kRa1vGAwA) | [原稿](../corpus/dialogues/youtube-y6kRa1vGAwA.json) | 对谈原稿 |
+| 2026-10-09 | [李飞飞收购郑昌熙：有生之年，我们可能看不到通用机器人出现](https://www.youtube.com/watch?v=y6kRa1vGAwA) | [原稿](../corpus/dialogues/youtube-y6kRa1vGAwA.json) | 对谈原稿 · 会员视频 |
 | 2026-10-08 | [为什么用了 AI，还是没多赚到钱？](https://www.youtube.com/watch?v=mpQa03G6gAo) | [原稿](../corpus/dialogues/youtube-mpQa03G6gAo.json) | 对谈原稿 |
+| 2026-10-08 | [工作中压力太大，害怕犯错，怎么办？](https://www.youtube.com/watch?v=qDFLMPtJ0iY) | — | 只有目录 |
+| 2026-10-07 | [对谈郑昌熙（李飞飞收购）：具身智能、世界模型与机器人仿真｜科研评价、大厂孵化与创业选择](https://www.youtube.com/watch?v=Vptyc_v2tAs) | — | 只有目录 · 会员视频 |
 | 2026-10-07 | [教孩子采访，为什么漏掉了「听」？](https://www.youtube.com/watch?v=-SZPobQirYY) | [原稿](../corpus/dialogues/youtube--SZPobQirYY.json) | 对谈原稿 |
 | 2026-10-06 | [AI时代，为什么必须要做“个人网站”？](https://www.youtube.com/watch?v=qvbOuVEcSWs) | [全文](../corpus/videos/20261006-qvbOuVEcSWs.md) | 本人主讲 |
 | 2026-10-06 | [不知道自己热爱什么？先别急着下定义](https://www.youtube.com/watch?v=cEoP8O6nWEc) | [原稿](../corpus/dialogues/youtube-cEoP8O6nWEc.json) | 对谈原稿 |

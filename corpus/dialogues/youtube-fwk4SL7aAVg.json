@@ -1,0 +1,171 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-fwk4SL7aAVg",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-19",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "3b34288329c2e2c884741c06dc94a8f93a788416d0b0e0a7b38818e1b0d1330b",
+    "caption_units_sha256": "731ab18e208efa6102e69de718c1d1ca521be42eb834c17e00e24f046b94d337",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "3b34288329c2e2c884741c06dc94a8f93a788416d0b0e0a7b38818e1b0d1330b",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 14
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 21,
+  "source_family": "https://www.youtube.com/watch?v=fwk4SL7aAVg",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=fwk4SL7aAVg",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "401(k)不在活期里，就不算存下的钱吗？",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.7469999999999999,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.147,
+      "text": "我刚刚刷短视频发现"
+    },
+    {
+      "end_seconds": 3.5869999999999997,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 1.7469999999999999,
+      "text": "有北美的大厂打工人抱怨"
+    },
+    {
+      "end_seconds": 5.507,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.5869999999999997,
+      "text": "自己赚得虽然多，但是存得少"
+    },
+    {
+      "end_seconds": 6.867,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 5.507,
+      "text": "因为税多，然后交401(k)"
+    },
+    {
+      "end_seconds": 9.027,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.867,
+      "text": "401(k)不算你存的钱吧？"
+    },
+    {
+      "end_seconds": 10.547,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 9.027,
+      "text": "就是你首先把这个拉满了"
+    },
+    {
+      "end_seconds": 12.147,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.787,
+      "text": "然后公司还给你 match"
+    },
+    {
+      "end_seconds": 13.907,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.467,
+      "text": "然后你还是投的美股"
+    },
+    {
+      "end_seconds": 15.547,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.027,
+      "text": "你自己去看看，你的401(k)账户"
+    },
+    {
+      "end_seconds": 16.427,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.547,
+      "text": "到底存下来多少钱？"
+    },
+    {
+      "end_seconds": 17.867,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 16.747,
+      "text": "这都是你自己退休的钱"
+    },
+    {
+      "end_seconds": 18.507,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.867,
+      "text": "都是你的钱"
+    },
+    {
+      "end_seconds": 20.347,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 18.747,
+      "text": "然后你在这里说，你没有存下钱"
+    },
+    {
+      "end_seconds": 21.147,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.427,
+      "text": "真的是，哎"
+    }
+  ],
+  "video_id": "fwk4SL7aAVg",
+  "yuzheng_stance_weight": "not-evidence"
+}

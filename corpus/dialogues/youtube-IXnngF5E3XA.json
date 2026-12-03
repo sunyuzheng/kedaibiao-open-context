@@ -1,0 +1,108 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-IXnngF5E3XA",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-24",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "9b51d635657c11da852c25cd322b0285170fa0d0a4c616abd81686053e7261c8",
+    "caption_units_sha256": "1611ab3c244c37642ca98f067353f46b75a516bfd199f71ea782fe990cb09208",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "9b51d635657c11da852c25cd322b0285170fa0d0a4c616abd81686053e7261c8",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 7
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 15,
+  "source_family": "https://www.youtube.com/watch?v=IXnngF5E3XA",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=IXnngF5E3XA",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "“机器人”多了一个“人”，我们就更想把它做成人？",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.013,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.053,
+      "text": "大家有没有发现"
+    },
+    {
+      "end_seconds": 4.213,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 1.2530000000000001,
+      "text": "机器人这三个字\n和英文的robot"
+    },
+    {
+      "end_seconds": 5.733,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.693,
+      "text": "其实是不一样的，对吧"
+    },
+    {
+      "end_seconds": 8.933,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 5.733,
+      "text": "robot它没有一个“人”\n这个词根在里边"
+    },
+    {
+      "end_seconds": 11.333,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 9.013,
+      "text": "但是机器人\n机器人，对吧"
+    },
+    {
+      "end_seconds": 13.173,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.573,
+      "text": "所以说你看我们的机器人"
+    },
+    {
+      "end_seconds": 15.013,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.173,
+      "text": "就特别一定要\n追求那个人的形态"
+    }
+  ],
+  "video_id": "IXnngF5E3XA",
+  "yuzheng_stance_weight": "not-evidence"
+}

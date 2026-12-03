@@ -1,0 +1,360 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-3DanVhDsQ9E",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-28",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "2efbd5fe4379bc16fec6b7f67d8a3e9c2b9137b62abb0f8d9acd3bb6d5dd79b8",
+    "caption_units_sha256": "b283abc385375f9a2d7371c90e1ad4d042651b95896e9e984f332ed3fda08f43",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "2efbd5fe4379bc16fec6b7f67d8a3e9c2b9137b62abb0f8d9acd3bb6d5dd79b8",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 35
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 58,
+  "source_family": "https://www.youtube.com/watch?v=3DanVhDsQ9E",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=3DanVhDsQ9E",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "只听课、记知识点，为什么还是学不好AI？",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.333,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.053,
+      "text": "如果你只学习的话"
+    },
+    {
+      "end_seconds": 3.893,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 1.333,
+      "text": "是不可能学好\nAI的，为什么"
+    },
+    {
+      "end_seconds": 5.813,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.293,
+      "text": "因为AI它是一种体感"
+    },
+    {
+      "end_seconds": 6.853,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 5.813,
+      "text": "它是一种手艺"
+    },
+    {
+      "end_seconds": 8.533,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.093,
+      "text": "你必须要通过做的过程中"
+    },
+    {
+      "end_seconds": 10.533,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 8.533,
+      "text": "去建立这种体感\n建立这种手艺"
+    },
+    {
+      "end_seconds": 11.813,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.933,
+      "text": "我经常说嘛"
+    },
+    {
+      "end_seconds": 12.853,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.973,
+      "text": "我跟鸭哥教的课程"
+    },
+    {
+      "end_seconds": 15.413,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.853,
+      "text": "是教大家的\n技术直觉和产品直觉"
+    },
+    {
+      "end_seconds": 19.003,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.893,
+      "text": "但是技术直觉和产品直觉"
+    },
+    {
+      "end_seconds": 20.923000000000002,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.003,
+      "text": "是一个语言没有办法\n表达清楚的东西"
+    },
+    {
+      "end_seconds": 22.443,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.923000000000002,
+      "text": "我们给你写下来\n然后你去听了"
+    },
+    {
+      "end_seconds": 23.643,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.443,
+      "text": "这个东西是不进脑子"
+    },
+    {
+      "end_seconds": 24.683,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 23.723,
+      "text": "然后不进你身体"
+    },
+    {
+      "end_seconds": 25.883,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.163,
+      "text": "你写下来那个东西"
+    },
+    {
+      "end_seconds": 27.323,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.963,
+      "text": "其实也是那个体感本身"
+    },
+    {
+      "end_seconds": 30.283,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.403,
+      "text": "一个非常低维的投射"
+    },
+    {
+      "end_seconds": 32.363,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.843,
+      "text": "所以说你如果\n想要得到那个体感"
+    },
+    {
+      "end_seconds": 33.963,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 32.363,
+      "text": "我们会给你设计\n各种各样的路径"
+    },
+    {
+      "end_seconds": 35.323,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 34.123,
+      "text": "然后你就跟着做，跟着学"
+    },
+    {
+      "end_seconds": 37.243,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.123,
+      "text": "这个学也不是说"
+    },
+    {
+      "end_seconds": 39.163,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 38.123,
+      "text": "我看一个什么知识点"
+    },
+    {
+      "end_seconds": 40.523,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 39.163,
+      "text": "然后记下来\n背到脑子里边"
+    },
+    {
+      "end_seconds": 40.923,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 40.523,
+      "text": "不是这样的"
+    },
+    {
+      "end_seconds": 42.603,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 40.923,
+      "text": "学习是你在做的过程中"
+    },
+    {
+      "end_seconds": 43.163,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 42.683,
+      "text": "我们跟你讲"
+    },
+    {
+      "end_seconds": 45.003,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 43.243,
+      "text": "我们为什么要\n做这样的选择"
+    },
+    {
+      "end_seconds": 46.283,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 45.003,
+      "text": "然后你刚刚是不是犯错了"
+    },
+    {
+      "end_seconds": 47.723,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.603,
+      "text": "你犯错，为什么会犯错"
+    },
+    {
+      "end_seconds": 48.763,
+      "id": "cue-30",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 47.723,
+      "text": "那正确的做法是什么"
+    },
+    {
+      "end_seconds": 50.133,
+      "id": "cue-31",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 48.773,
+      "text": "或者说\n一个更好的做法是什么"
+    },
+    {
+      "end_seconds": 52.133,
+      "id": "cue-32",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 50.453,
+      "text": "我们为什么要选择\n这样更好的做法"
+    },
+    {
+      "end_seconds": 53.333,
+      "id": "cue-33",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 52.453,
+      "text": "只有这样的过程"
+    },
+    {
+      "end_seconds": 55.893,
+      "id": "cue-34",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 53.813,
+      "text": "就是这种学徒制的方式"
+    },
+    {
+      "end_seconds": 57.893,
+      "id": "cue-35",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 56.213,
+      "text": "才有可能\n把这个体感学下来"
+    }
+  ],
+  "video_id": "3DanVhDsQ9E",
+  "yuzheng_stance_weight": "not-evidence"
+}

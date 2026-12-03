@@ -1,11 +1,11 @@
 {
   "schema_version": 3,
-  "snapshot_at": "2026-11-12",
+  "snapshot_at": "2026-12-02",
   "repository": "sunyuzheng/lizheng-open-context",
   "intended_visibility": "public",
   "source_snapshots": {
-    "community_posts": "2026-10-03",
-    "knowledge_bank": "2026-10-03",
+    "community_posts": "2026-12-02",
+    "knowledge_bank": "2026-12-02",
     "english_community": "2026-09-17",
     "community_comments": "2026-08-30",
     "video_inventory": "2026-09-30",
@@ -20,9 +20,10 @@
     "values_conversations": "2026-10-04",
     "public_dialogues": "2026-11-01",
     "guest_catalog": "2026-11-01",
-    "video_incremental": "2026-11-01",
-    "guest_appearances": "2026-10-16",
-    "public_shorts": "2026-11-12"
+    "video_incremental": "2026-12-02",
+    "guest_appearances": "2026-12-02",
+    "public_shorts": "2026-12-02",
+    "course_pages": "2026-12-02"
   },
   "filters": {
     "community_posts_full_text": "current Circle-search posts authored by YZ｜立正 plus one first-party Knowledge Bank item preserved from the earlier public snapshot; archived and hidden test spaces excluded; contact data redacted",
@@ -43,18 +44,18 @@
     "rights": "one license per file, recorded below and in REUSE.toml; the plain-language overview is LICENSE.md"
   },
   "counts": {
-    "structured_public_dialogues": 467,
-    "structured_dialogue_cues": 316614,
-    "guest_entities": 157,
-    "guest_sources": 415,
-    "guest_appearances": 435,
-    "guest_slug_routes": 162,
+    "structured_public_dialogues": 493,
+    "structured_dialogue_cues": 322538,
+    "guest_entities": 158,
+    "guest_sources": 420,
+    "guest_appearances": 440,
+    "guest_slug_routes": 163,
     "guest_articles": 23,
     "guest_redirects": 3,
-    "guest_public_raw_records": 467,
+    "guest_public_raw_records": 493,
     "guest_introductions": 169,
-    "community_posts_catalog": 253,
-    "community_posts_full_text": 253,
+    "community_posts_catalog": 286,
+    "community_posts_full_text": 269,
     "community_comments_included": 362,
     "member_course_lessons": 23,
     "book_chapters_zh": 12,
@@ -64,16 +65,16 @@
     "blog_posts_zh": 19,
     "course_pages": 3,
     "community_comments_reviewed": 2519,
-    "knowledge_bank_catalog": 169,
-    "knowledge_bank_full_text": 36,
-    "video_catalog": 897,
-    "video_transcripts": 428,
-    "video_dialogue_transcripts": 435,
-    "video_metadata_only": 43,
+    "knowledge_bank_catalog": 177,
+    "knowledge_bank_full_text": 40,
+    "video_catalog": 949,
+    "video_transcripts": 437,
+    "video_dialogue_transcripts": 461,
+    "video_metadata_only": 60,
     "member_video_transcripts": 218,
     "member_video_solo_reviewed": 45,
-    "known_guest_videos": 403,
-    "external_guest_appearances": 33,
+    "known_guest_videos": 408,
+    "external_guest_appearances": 35,
     "english_community_catalog": 50,
     "english_community_full_text_files": 49,
     "english_community_original_yuzheng": 11,
@@ -83,7 +84,7 @@
   "licenses": {
     "CC-BY-4.0": {
       "text": "LICENSES/CC-BY-4.0.txt",
-      "files": 950
+      "files": 992
     },
     "CC0-1.0": {
       "text": "LICENSES/CC0-1.0.txt",
@@ -91,7 +92,7 @@
     },
     "LicenseRef-Lizheng-Reference-Use-1.0": {
       "text": "LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md",
-      "files": 720
+      "files": 746
     },
     "LicenseRef-Original-Rights-Retained": {
       "text": "LICENSES/LicenseRef-Original-Rights-Retained.md",
@@ -117,8 +118,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 28355,
-      "sha256": "12b65e432171527214e1eae28f75a46f4b2da60c94c74d1b366df327efc5958f",
+      "bytes": 29642,
+      "sha256": "3d55b62a85eef0886f3045e4f56842b55cfb7425962c1d58a429734eb9219f1a",
       "license": "MIT"
     },
     {
@@ -135,8 +136,8 @@
     },
     {
       "path": "INDEX.md",
-      "bytes": 11185,
-      "sha256": "1407d09c6735fd66d0ed6d4bc660d7f14262fadf3b3eba241ec9f12dfec41fa2",
+      "bytes": 11200,
+      "sha256": "2d720f90f1cbeae9045147fa2f7d75e0dac9a15f5900caf7e3537dccd1b4d908",
       "license": "CC0-1.0"
     },
     {
@@ -189,8 +190,8 @@
     },
     {
       "path": "REUSE.toml",
-      "bytes": 48130,
-      "sha256": "9c972c533c519637fd8466bfd8bc642096941b690178eb97ed12a42672d4caef",
+      "bytes": 49739,
+      "sha256": "b58a3b129e4a3d70b2f7f2791a0458690ee4fd4b9bddfb8878bfcf7247476fe7",
       "license": null
     },
     {
@@ -213,8 +214,8 @@
     },
     {
       "path": "catalog/community-posts.jsonl",
-      "bytes": 326876,
-      "sha256": "3f84516a5d60a6f60593e94a60f0addd3e11e633f9bfc2b4f750e063a96548a0",
+      "bytes": 373132,
+      "sha256": "ea728c73bb031071b0a5092a88214f4afee6213b3c9fb8568971bcc140fb8c16",
       "license": "CC0-1.0"
     },
     {
@@ -232,13 +233,13 @@
     {
       "path": "catalog/course-pages.jsonl",
       "bytes": 5367,
-      "sha256": "b4685c68560082cc16bf17f6c15bea72f2b9171106e7c118d9cde3b1fa05e430",
+      "sha256": "a6a18263f4e8e8abf19a5a75e8b6a167c23551d2c0090f1821338dba969457d6",
       "license": "CC0-1.0"
     },
     {
       "path": "catalog/current-facts.json",
       "bytes": 13808,
-      "sha256": "e2a197097a7f1be8fa8f67b01054c148ae7078d7542766aa7ad8dee35d5350c4",
+      "sha256": "f8118ee88b8ee9291df25e9546cefbfbf4ab3b757395edf77dccd1d358d07e32",
       "license": "LicenseRef-Original-Rights-Retained"
     },
     {
@@ -255,8 +256,8 @@
     },
     {
       "path": "catalog/guest-appearances.jsonl",
-      "bytes": 56127,
-      "sha256": "b922436bb8829dd98458df39bf1834eccf6c6be031f36cc2e7ac949dc4bd03a4",
+      "bytes": 59363,
+      "sha256": "a2d595a19e907bbf3e1cf8c187f68697631f057b0449c052a65e1d4c114af62d",
       "license": "CC0-1.0"
     },
     {
@@ -267,20 +268,20 @@
     },
     {
       "path": "catalog/guest-names.json",
-      "bytes": 84918,
-      "sha256": "1eae0e99af80194093bd51e3e000fe8e208b8aae79b700eae5f725cb2cff7712",
+      "bytes": 85733,
+      "sha256": "9e9bf449d184900a8350dfafa95d5e897de6ce935b3427dfa17ebe15bc803195",
       "license": "CC0-1.0"
     },
     {
       "path": "catalog/guests.json",
-      "bytes": 520853,
-      "sha256": "342e622cdd10977d418c69aaa0617c6a8e7524b8b8e5d649815e0d89aeeceedd",
+      "bytes": 530544,
+      "sha256": "50f077ee7f1d6bf2a1514e9d2b6f4f5736c48d87fdba7b6b4d9fb81705484156",
       "license": "CC0-1.0"
     },
     {
       "path": "catalog/knowledge-bank.jsonl",
-      "bytes": 169551,
-      "sha256": "681eefec0f3673dee52b330b2d86147e5f2ad9188b146fa4c030ac3e9b488d43",
+      "bytes": 179367,
+      "sha256": "999ab4089044cbec48db92a182007b91b4adedd3ac04140429a5b55b26c4c539",
       "license": "CC0-1.0"
     },
     {
@@ -291,8 +292,8 @@
     },
     {
       "path": "catalog/videos.jsonl",
-      "bytes": 1345971,
-      "sha256": "2af735c96ca1052df6d927374d5363dc6620438d647a3657a9a8cd3eb4e945a3",
+      "bytes": 1414724,
+      "sha256": "a98ec0fd3978141ea077f2d2924aa51921cfefdc7099405db0b991a44e364dc0",
       "license": "CC0-1.0"
     },
     {
@@ -334,7 +335,7 @@
     {
       "path": "config/course-pages-policy.json",
       "bytes": 4222,
-      "sha256": "516bc48697a9161ea98ebd6dcbfc4988cbdbffa087a66ee5e56ad8ee6c22421a",
+      "sha256": "742f2266f609c9c49f578d3295be19de695597f51574424e1ed01be5094702cd",
       "license": "CC0-1.0"
     },
     {
@@ -375,8 +376,8 @@
     },
     {
       "path": "config/public-dialogue-policy.json",
-      "bytes": 6779647,
-      "sha256": "6ff507b60a4725fdc2a86cfca11480708b427ceab9d1d7ab4d55afc51a419d47",
+      "bytes": 6812796,
+      "sha256": "7e30c6af4134fef1aa3b526c9bab368b5a5bd755fe65e6c5435e891afabae973",
       "license": "CC0-1.0"
     },
     {
@@ -387,14 +388,14 @@
     },
     {
       "path": "config/release-snapshot.json",
-      "bytes": 846,
-      "sha256": "0a6d9b14a786ab9eb9eb1d4f125351b6530bc9a4a850887479df26055a845240",
+      "bytes": 880,
+      "sha256": "9df4881fc0e8b2260aa750d33e55a558899aa718a3077eef90fb4cf10c4b9a4d",
       "license": "CC0-1.0"
     },
     {
       "path": "config/source-section-layers.json",
-      "bytes": 5145,
-      "sha256": "a6f563dad52c309b3dcefc16a1033733b9603323dfbbca426336e4991c3980a9",
+      "bytes": 14095,
+      "sha256": "602a09eac12bfcd36a4c3bd7ea5a19024da1fc2eaae880012c4e907082d8f2a4",
       "license": "CC0-1.0"
     },
     {
@@ -417,8 +418,8 @@
     },
     {
       "path": "config/video-transcript-allowlist.txt",
-      "bytes": 3024,
-      "sha256": "97cb656332440e0ffad929b74eaf372d7849539eb26d893230935c6a78f36b26",
+      "bytes": 3227,
+      "sha256": "d200b5b472f01dced07f7d324b5d47780bcff276c4392e36e8d18fc55f9f23a9",
       "license": "CC0-1.0"
     },
     {
@@ -4508,9 +4509,207 @@
       "license": "CC-BY-4.0"
     },
     {
+      "path": "corpus/community-posts/20261005-ask-lizheng-not-just-a-wrapper-37109260.md",
+      "bytes": 3724,
+      "sha256": "1ad57e46182ad89f07c609e68b054c3e689f420601aa294b6ad3f3d34d610bcd",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261005-five-ai-answers-vote-2026-10-05-37135522.md",
+      "bytes": 3372,
+      "sha256": "746835f984fb603716e260826bebaa84c8022eb743c52c49bfca472c050e2f62",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261007-ivanka-russell-work-ai-life-20261006-37189118.md",
+      "bytes": 32393,
+      "sha256": "8c25d471e17fe00eae60131c47d1c90e6e502d97d4d098b3883bf91346d0e7fb",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261008-ask-lizheng-app-37225750.md",
+      "bytes": 5377,
+      "sha256": "ac5863e044bd116ea714d6bad7a0b3674da407da0d7bfe6204d283e9d35506c0",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261008-where-yages-engineering-ability-comes-from-37223193.md",
+      "bytes": 9855,
+      "sha256": "1221b97aa9a128982d3eec815fcd89eef305ce40831f982dd312eec363cd5cdf",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261009-aie-shanghai-2026-community-50-off-37279473.md",
+      "bytes": 3855,
+      "sha256": "59b026572292d22731bb4f19d430437d387a0a47eaa67457aabf878287fdc5c0",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261009-shuyang-good-business-20261008-37265013.md",
+      "bytes": 31997,
+      "sha256": "3ba5f925473412b5fb2441de0cb261b8033b67cc78a400272c1947da78155116",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261010-chang-chen-find-the-right-users-37298777.md",
+      "bytes": 3263,
+      "sha256": "fac6beccb795a089f6e080978a5948ce16ccc2caa6a0136756234c669bde24a3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261010-lvbai-one-sword-marketing-compounding-37291602.md",
+      "bytes": 2362,
+      "sha256": "c835afe766f77bc22fca6cedb88193e3a55ee0334214d2aba0562cf8da3bd967",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261012-community-city-37325281.md",
+      "bytes": 3770,
+      "sha256": "7fe14192c7a894c211cb8d55ad160cad6523e5de9dbc6c9c51c4a688093586ba",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261014-harvard-jeff-not-just-studying-37399401.md",
+      "bytes": 2434,
+      "sha256": "0218302f2103eeab2339695bd35acccc54ec022ccfbb83a12a7d6f88e7d36b5f",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261016-chrome-new-tab-37492745.md",
+      "bytes": 5538,
+      "sha256": "78cca7625ddf7a8997afcd422a7649a0cf0c14d5d505ae4069016b7a9429c073",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261021-feels-like-progress-37631993.md",
+      "bytes": 5312,
+      "sha256": "f0d99d090ddf8168fd3b040cb76a021c41abaa515128ddda82520b444d2d4d0a",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261023-hanhan-lizheng-work-to-business-37700632.md",
+      "bytes": 43839,
+      "sha256": "89f5155fdf062c09a5e05bb7f96561639478bcd2477247cfb97387b9483a34d9",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261027-aie-friends-live-sessions-37830866.md",
+      "bytes": 7143,
+      "sha256": "58a3584d4c19aecdd6418a7c41c83ab242b7e6b49724cbddb0c3241eb7546315",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261027-minggao-lizheng-ai-partner-37814395.md",
+      "bytes": 18784,
+      "sha256": "fdd2205ab3dfed761e93c6efcd340d9cd9953a5772f31a6a4a9447c8133c7967",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261028-content-creation-from-zero-to-one-37832180.md",
+      "bytes": 3483,
+      "sha256": "3601e835a0fec455d1bfc3c9c4e0a5be82de5bed4593bbfd55362ef800a53559",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261029-ai-answers-what-courses-give-37889138.md",
+      "bytes": 17508,
+      "sha256": "c89f3b5c79d9a7d7993de5f8b7612f8bf847a419da2e0b931c1f82b3e08d2c9c",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261031-short-video-editing-with-ai-37977675.md",
+      "bytes": 16252,
+      "sha256": "6963211352158792f6e87f5c82d78022d27dc688bebf4454e310bec470814b4e",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261106-aie-shanghai-ai-workflow-retrospective-38191495.md",
+      "bytes": 3647,
+      "sha256": "8297d5353f308fd2d4244ef7a2c05310631d27d9f0f00c77719f5040b458e72d",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261108-davin-dong-how-ai-companies-hire-38228965.md",
+      "bytes": 3896,
+      "sha256": "f9808ee70a07bac196f5c01b75ffbb5ef976f4e69bc79ae764bef7447bd8fb9c",
+      "license": "CC-BY-4.0"
+    },
+    {
       "path": "corpus/community-posts/20261109-liurun-end-of-fake-work-20261102-38234972.md",
       "bytes": 46535,
       "sha256": "8c843d10b79e5d6acb2f3f711e8638ffc6285ea306c29033698e1f7140b27c33",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261110-agent-file-system-38269355.md",
+      "bytes": 19404,
+      "sha256": "c2946e23691e71533ba82e6b107fbbca9ba33adcb725b7651ba8da2b8fdafbbf",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261111-not-hard-just-unfamiliar-38318577.md",
+      "bytes": 11015,
+      "sha256": "be9d164ecf6ecc0118598fe32318af2fb3e24e68eabea98818563c550ddf7de3",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261117-ai-builders-redesign-2026-11-38502425.md",
+      "bytes": 25350,
+      "sha256": "fbebb06c7e3e2630c29e97c020428b4eebe71f329cfc2bc6b1bdb80a7b87445b",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261117-tl-dr-b2364d-38503663.md",
+      "bytes": 3837,
+      "sha256": "4a69a31b00df8e7f90c238a8a468bcace81f59f4f926ac86233ed1a2335aac4f",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261118-anthropic-ipo-s1-38538993.md",
+      "bytes": 21287,
+      "sha256": "46dd36b91a573c7b8af1f8c350062b98d0a66a94a63c4c56ef834c5bd097e838",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261121-live-qa-lizheng-03-replay-38639774.md",
+      "bytes": 3876,
+      "sha256": "11e4719196a7e10db9d88ee32bdf95b514e7efe0e756cab38c51371f8dd1f991",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261122-to-b-token-ceiling-38665646.md",
+      "bytes": 20722,
+      "sha256": "5feace732ab450780fa48601919d13075d9e8804a137ebd401c773dfacd8aa2c",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261123-thomas-joe-lizheng-event-replay-38696435.md",
+      "bytes": 11115,
+      "sha256": "f6d9de6c544765024422a0bd91b2c839b2c5cae2cf1839b65711c3a9b0db752b",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261124-lynn-lizheng-event-replay-38735513.md",
+      "bytes": 11567,
+      "sha256": "b614a47f819e96b4b5d42a8d5509c9684c6420ab05271aab9704259eca56ff1f",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261125-zimeiti-live-replay-lizheng-jiabin-38756976.md",
+      "bytes": 21542,
+      "sha256": "012d07df910ce4e9993b6ac5bf278c139bbbcdc4034c772a17feb203d9d9c187",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261126-traffic-shape-location-vs-attention-38783499.md",
+      "bytes": 3138,
+      "sha256": "23588f2f18aaa0e886858eddaa97e5d5daf80f5d6212ee4a8f93add777f6dbe4",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/community-posts/20261130-office-next-factory-38913632.md",
+      "bytes": 18335,
+      "sha256": "d54cfbdb7a2c19b5f1b49b76f4d48156aead0ca19d27bb76af8b8ac327816702",
       "license": "CC-BY-4.0"
     },
     {
@@ -4731,14 +4930,14 @@
     },
     {
       "path": "corpus/course-pages/ai-builders-2027.md",
-      "bytes": 17814,
-      "sha256": "749f0b8df422cd54dd695511ff944d2fb415e040d6ea97d67354a7966d143c51",
+      "bytes": 18054,
+      "sha256": "23a5860a9c9a8b3c21240a4bb81592a5f0eac24293796084526640a7cc08fd41",
       "license": "CC-BY-4.0"
     },
     {
       "path": "corpus/course-pages/stay-superlinear-membership.md",
-      "bytes": 20270,
-      "sha256": "ad15a4e201428035cddacc77d708f151689c27b2da4da7b83a826eaf7d98c139",
+      "bytes": 20489,
+      "sha256": "ecc2592b8e15fc4ab8ef445faafa7b8516f82505a3003882abc88b5e048c7cf7",
       "license": "CC-BY-4.0"
     },
     {
@@ -4946,6 +5145,12 @@
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
+      "path": "corpus/dialogues/youtube--S66GfzcnyE.json",
+      "bytes": 12713,
+      "sha256": "db39a0c29d8f5300f29e44aad808215254c39d2fe901f993f8ca6423a19199af",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
       "path": "corpus/dialogues/youtube--SZPobQirYY.json",
       "bytes": 19860,
       "sha256": "86d68ce9156f141ac36bb29e4e9dc19bf9371e92111ce8ad87e45b0a1a3b536b",
@@ -5036,6 +5241,12 @@
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
+      "path": "corpus/dialogues/youtube-3DanVhDsQ9E.json",
+      "bytes": 10347,
+      "sha256": "0043cdbad0588febea46bd86261e25d18aeee208130305cc79406c549ceb6b70",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
       "path": "corpus/dialogues/youtube-3R-wxLm3G7M.json",
       "bytes": 269440,
       "sha256": "2376526a9702d9b1c9418c1c16ddd2e130863a77b88fe168ff5b7f47c7fbb740",
@@ -5075,6 +5286,12 @@
       "path": "corpus/dialogues/youtube-4-wWMFDib-g.json",
       "bytes": 3254,
       "sha256": "bd36d99861bc434aad61d40d7d8b926c5d072a8ee152b596f15a66e3da7cf9e6",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
+      "path": "corpus/dialogues/youtube-432bDTinv3A.json",
+      "bytes": 334596,
+      "sha256": "a1d69d2f4f98b4f46ceb3a1c7b114288c58a25c918c4a43a3f06a1566608b6cf",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -5255,6 +5472,12 @@
       "path": "corpus/dialogues/youtube-8ZAmt3Bn5fs.json",
       "bytes": 854105,
       "sha256": "d9df497c65f6c33d3db0e5072947f0955fd8894d63586d952d91fe8481a0b778",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
+      "path": "corpus/dialogues/youtube-8dg29IHxgIc.json",
+      "bytes": 17751,
+      "sha256": "0216585a00fe63f23e93221012c14fd50ab4bfbbda06dd5612d6e466e8db80b8",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -5540,6 +5763,12 @@
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
+      "path": "corpus/dialogues/youtube-E4R14rKCB7A.json",
+      "bytes": 3701,
+      "sha256": "00fbcaa2d948c897cee6aaaa5137635682e97033334fd4c4d69372caf01c5c1a",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
       "path": "corpus/dialogues/youtube-E7h6-xAirT4.json",
       "bytes": 6967,
       "sha256": "32e7ad20cb73bee07208c0decb771f05c069b967c34cdcbcfb68726542e7ec35",
@@ -5618,6 +5847,12 @@
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
+      "path": "corpus/dialogues/youtube-GHR-O8O6C5w.json",
+      "bytes": 21996,
+      "sha256": "714c69305e381bc4510195579da63f2715f907c0d67336487b11c80b8c94fe80",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
       "path": "corpus/dialogues/youtube-GI_OGXKUE3g.json",
       "bytes": 208782,
       "sha256": "6feb704f737adf5bec97fa4bf5a50d86f55f8227a938cf2da9ee8da4ca5150c4",
@@ -5684,6 +5919,12 @@
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
+      "path": "corpus/dialogues/youtube-HfdnZQHOCJk.json",
+      "bytes": 6781,
+      "sha256": "88f6b7ae6530381f2c57aab5eb746808b5801446a154f1ce8aa1d6e81b754889",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
       "path": "corpus/dialogues/youtube-IVL7lqPg64I.json",
       "bytes": 393326,
       "sha256": "5f8f1cb431c75faf3e5d5c3741f832f1902ac14af4415128d6305152a9acb044",
@@ -5693,6 +5934,12 @@
       "path": "corpus/dialogues/youtube-IWLo9iLnnfM.json",
       "bytes": 88094,
       "sha256": "c4bdffe844a69d0010bcdb3bcb588173e746e8f2aebde28038223cbc65e6d6c5",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
+      "path": "corpus/dialogues/youtube-IXnngF5E3XA.json",
+      "bytes": 3730,
+      "sha256": "cf1b8dfc393e5a430ec6f3197240755971ec95ab567f06b337e4cc19cdace733",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -5729,6 +5976,12 @@
       "path": "corpus/dialogues/youtube-JclipRXMDzA.json",
       "bytes": 331961,
       "sha256": "d149b9ab7753b286546655db7f2801e43afbe61cd2ed46ca76847cd831e406b6",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
+      "path": "corpus/dialogues/youtube-JqDxeJhci6Q.json",
+      "bytes": 5314,
+      "sha256": "3cbe5e6e43879c84c4db4f7d74f3807fa7ad30a6a95d3ff10ee034b735b2189f",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -5837,6 +6090,12 @@
       "path": "corpus/dialogues/youtube-LI66ZjrTH2o.json",
       "bytes": 107861,
       "sha256": "4f6dd6dcd2b7402d0cdcb8c52b750c57afd63366d1516e32c6e0981e3e4442bd",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
+      "path": "corpus/dialogues/youtube-LTNpXVz3UVo.json",
+      "bytes": 9112,
+      "sha256": "02d00624a92322e0af4250e8a2caff0eddf2ac7f4c609bae274af6e85c700767",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -5963,6 +6222,12 @@
       "path": "corpus/dialogues/youtube-ORW2GE7i6bU.json",
       "bytes": 258172,
       "sha256": "14b281f73474cea3bd2c2a34c36656a4071f1d0bc38d6ef541bb843a55ebaf3b",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
+      "path": "corpus/dialogues/youtube-OSF7Hj9jE7Q.json",
+      "bytes": 15519,
+      "sha256": "096e3d8b29d30e1f49f275e12f13a7aeb20227a287b0136a55133668d5b8d4fe",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -6254,6 +6519,12 @@
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
+      "path": "corpus/dialogues/youtube-V1syfxHEhKs.json",
+      "bytes": 902626,
+      "sha256": "2bf373b7eec43a25089e4c0c992862752bae28e9011e6c640fdbe234ea09f4e3",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
       "path": "corpus/dialogues/youtube-VLnNmARqa3Y.json",
       "bytes": 281277,
       "sha256": "39a5409c095e81220a5d665020ceb58f7eb22a5eb32e431f3e28e7262626e578",
@@ -6344,6 +6615,12 @@
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
+      "path": "corpus/dialogues/youtube-XhI2fvtB9GY.json",
+      "bytes": 3399,
+      "sha256": "4bf08a8daaabe9c0aabec4702f237392c38d2146fe9e1bd4bb736ca6827331cb",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
       "path": "corpus/dialogues/youtube-XoyE0eQZYh0.json",
       "bytes": 73133,
       "sha256": "b25b656b884739bc3e54124ad378eb1a1b20a4317e58e44a48cb46ec78ee184a",
@@ -6383,6 +6660,12 @@
       "path": "corpus/dialogues/youtube-Z0BB6SAfpUA.json",
       "bytes": 180716,
       "sha256": "7c3716de0a7f58cf10dbfd36c95c75acb4158478aea3b04ff5547f113e4d8b1a",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
+      "path": "corpus/dialogues/youtube-Z8EnjilKFzk.json",
+      "bytes": 8840,
+      "sha256": "11d5299863ac5d490e363dd8d7974e60df8be2fd828cd7691df63de6bc216145",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -6428,6 +6711,12 @@
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
+      "path": "corpus/dialogues/youtube-ZwlW9DpzZ50.json",
+      "bytes": 20303,
+      "sha256": "040972074b8103cce9edc1ae4b0d924631d0961f32afb54401abafc7d9c83868",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
       "path": "corpus/dialogues/youtube-_8FiYUjdsd4.json",
       "bytes": 288686,
       "sha256": "3fa1ed82ef12310b4c5b9589e862b32012718ff24cd6e227e7aedab011a746da",
@@ -6452,6 +6741,12 @@
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
+      "path": "corpus/dialogues/youtube-_eLp3cVYXJA.json",
+      "bytes": 19792,
+      "sha256": "786076b5ac9407753a3eaa1acfb38e4f07eb0ee0c62e02808d05d2f2fdfd1964",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
       "path": "corpus/dialogues/youtube-_hl0PnvUha0.json",
       "bytes": 6437,
       "sha256": "1b4dbcada87dff002b71c26e704c2605b72fed4b39af53c0ecd3622db5d3c01a",
@@ -6461,6 +6756,12 @@
       "path": "corpus/dialogues/youtube-aKsaHFA7WOw.json",
       "bytes": 379190,
       "sha256": "5b1daeb02478e5231163cea312e62c4771e857573e52a593ab3838ccb1a34bbe",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
+      "path": "corpus/dialogues/youtube-aOBw_FK5B6U.json",
+      "bytes": 5117,
+      "sha256": "b74a79b85d0b060934380a12e1e06e67a08cc59c267827a31455003209861f8d",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -6692,9 +6993,21 @@
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
+      "path": "corpus/dialogues/youtube-fwk4SL7aAVg.json",
+      "bytes": 5353,
+      "sha256": "c3d0cfb3f35cd67e5f5330a0f9ed3232a08c05bb26443379ce5737b412a8dabd",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
       "path": "corpus/dialogues/youtube-fy8bpHXqw6Q.json",
       "bytes": 163608,
       "sha256": "a4525665eb37c5a352308c0b9f9d8ed8b965f9566f9fd52541ffc957a961572f",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
+      "path": "corpus/dialogues/youtube-g5T73kL_1b0.json",
+      "bytes": 14175,
+      "sha256": "6b78afc60e5078c873d8913654cd543af7e842f2f998e29c8dc91e0a605c070a",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -6926,6 +7239,12 @@
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
+      "path": "corpus/dialogues/youtube-lgvoGnU1XbI.json",
+      "bytes": 8445,
+      "sha256": "e3c6db0cd3d996e42490ec820ed3ca4f36c1767e75f8c470c5c7e1fedec3c484",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
       "path": "corpus/dialogues/youtube-lhcQkrkTUhc.json",
       "bytes": 217919,
       "sha256": "c3bb7ee56eb9162b54945c9f46340912861ed62f76190baac51998bea3f25706",
@@ -7070,6 +7389,12 @@
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
+      "path": "corpus/dialogues/youtube-oXKMzsITAho.json",
+      "bytes": 10455,
+      "sha256": "9d85f787932ec83e2a4845e5bdc9b1e6399f8df77326f53714a7fbae6af7cc43",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
       "path": "corpus/dialogues/youtube-ollzwfPV5yw.json",
       "bytes": 6263,
       "sha256": "e5aa07e89289083d3f9246617e0f17341be6784f7b794a6f259ef88eaf5f08d2",
@@ -7133,6 +7458,12 @@
       "path": "corpus/dialogues/youtube-pnrovCRn3R8.json",
       "bytes": 47296,
       "sha256": "114e4db730ae2ef8dd30e4a75db560ee39518eab6fe9e5efac9bc9659b46198e",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
+      "path": "corpus/dialogues/youtube-pv-mzH6FVr8.json",
+      "bytes": 5890,
+      "sha256": "3d93f809efeabf38a301633e9ce4cc89287dbf2b396a435556175fe944539808",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -7244,6 +7575,12 @@
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
+      "path": "corpus/dialogues/youtube-tpcT9UEj1tg.json",
+      "bytes": 13300,
+      "sha256": "9580445821f5ba14ac8c9ac5d5d249ba1e56e266aa477cad81b3d9b111d84d2c",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
       "path": "corpus/dialogues/youtube-tx2sB8vrUEQ.json",
       "bytes": 168522,
       "sha256": "0dce6970deff2b5536777b23d31606ed8dd9da554084808fedd02ba72cb5dfe4",
@@ -7265,6 +7602,12 @@
       "path": "corpus/dialogues/youtube-uAIeLutRuYc.json",
       "bytes": 207754,
       "sha256": "5f8f71477e831c24eeee8b154b6292ae14f9ee80e84393e2f0aa73b10cd66fe9",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
+      "path": "corpus/dialogues/youtube-uIuUgHSkzSk.json",
+      "bytes": 11889,
+      "sha256": "8ba636ab8f8a13f292304accea56b298143d43bcaa0e80b70d55b63f2ecfdc1f",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -7448,6 +7791,12 @@
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
+      "path": "corpus/dialogues/youtube-xjkdaQlnhfs.json",
+      "bytes": 8366,
+      "sha256": "aed21a7ee3e4a191bc899513d1c3e2d6e4887bfb750fb941ab31066540fcc07c",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
       "path": "corpus/dialogues/youtube-xrBlVBhl7WI.json",
       "bytes": 135098,
       "sha256": "e2bd6f207f6711d172900ff193acc41087f328f48270606f44b919954ba373d2",
@@ -7475,6 +7824,12 @@
       "path": "corpus/dialogues/youtube-yEjvPBCxPeE.json",
       "bytes": 157388,
       "sha256": "c1a155540876ea638ad048d97e45a2aa65f4fceb5355b2acc57649608550230f",
+      "license": "LicenseRef-Lizheng-Reference-Use-1.0"
+    },
+    {
+      "path": "corpus/dialogues/youtube-yOX8R6YJ7qs.json",
+      "bytes": 12862,
+      "sha256": "4fd9c3ebe2d6bb25383a03f154c358a71567b4c773b13d4b423c04413ba90b67",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -10868,6 +11223,60 @@
       "license": "CC-BY-4.0"
     },
     {
+      "path": "corpus/videos/20261013-CkCpxseXrP0.md",
+      "bytes": 52536,
+      "sha256": "643b2e7477b6e38acabd753276e0c961f18a32ed0d551da908fd4c1a94fd4c60",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/videos/20261101-5-z-DkvUkUE.md",
+      "bytes": 20662,
+      "sha256": "c93d71ecaa000b18a171107beab11d2d6420f13dd2c2dd7a01daaf7e47140336",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/videos/20261106-tzZkoye6b7E.md",
+      "bytes": 33952,
+      "sha256": "68b01ae4e93a74f8ffe8d3ae7b42f8194d062b5334f4011d5270a765f317d9c2",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/videos/20261117-mBTfhUD9HVI.md",
+      "bytes": 23402,
+      "sha256": "c804bad7a44ec4597db3ff311b4afd646a6f8b1fa9763ea21f7ef8f9c8f71a5e",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/videos/20261119-tOCXPnwkT4s.md",
+      "bytes": 113444,
+      "sha256": "fb6f57b219da19e1a14a00200637cc873b944261dc9d93f240b5d9b584f2dc5f",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/videos/20261120-hmvUkQewwTA.md",
+      "bytes": 24151,
+      "sha256": "d2a647502dd66ed9260e5837e6d3eb409a943d5bb618556182911093c0684bb7",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/videos/20261124-WBe_Ny4Nxt4.md",
+      "bytes": 14743,
+      "sha256": "8dffad7cd6856c92c400b4fabbba431ce63410ce241091d9a15f33f08c208464",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/videos/20261129-xVOkuX-cnTQ.md",
+      "bytes": 35698,
+      "sha256": "9262df3820407cada1004933908be61d62ba10a17631d569f02c20754ad69e0c",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "path": "corpus/videos/20261202-N2_JRTa8bsA.md",
+      "bytes": 50857,
+      "sha256": "1c842a3be71dfb88c1e15ab04998dfedad321e8e7f9f9e091cb5185ec9cdb4d8",
+      "license": "CC-BY-4.0"
+    },
+    {
       "path": "docs/answering-contract.md",
       "bytes": 5300,
       "sha256": "4fab8b044cf359da15d7886a6844490b5c6afef9e5296b4641486b3b6fc1622c",
@@ -10941,14 +11350,14 @@
     },
     {
       "path": "index/community-posts.md",
-      "bytes": 152439,
-      "sha256": "cbece3e81760d74b0561af6eb59df6af703024e8f7bb4da675964a0009849ebf",
+      "bytes": 161626,
+      "sha256": "0b1d3f964dc15306777d3c57dcca1c7c301d5e357fcf9c1e7c52d4374d1e035b",
       "license": "CC0-1.0"
     },
     {
       "path": "index/course-pages.md",
       "bytes": 2054,
-      "sha256": "e63380597238cf08753f5e12ec022ac028543d3ff9cc5c319296e395ae7fc49a",
+      "sha256": "ecb292acdf801e7661e5537b6a4c17cde71e917e5c65fdb42971b7193a89e20b",
       "license": "CC0-1.0"
     },
     {
@@ -10959,8 +11368,8 @@
     },
     {
       "path": "index/dialogues.md",
-      "bytes": 138859,
-      "sha256": "d854d66ca756dbb954b38165b2b33cdfcc0b1495fa09d759f0885ee56c51f197",
+      "bytes": 146545,
+      "sha256": "0c0af2deda1225117e2da20932d486b0658a4492cb5db8948e2523898a00c98c",
       "license": "CC0-1.0"
     },
     {
@@ -10977,20 +11386,20 @@
     },
     {
       "path": "index/knowledge-bank.md",
-      "bytes": 33860,
-      "sha256": "41e0c0ad10a84aa62e73a6f888eb6cd4ff391dff30c5c799789c7ecd32c625f5",
+      "bytes": 35704,
+      "sha256": "48bbf9084d9ac176d66794586bbd16323a62151f6d8b87e16b12a5000448d81b",
       "license": "CC0-1.0"
     },
     {
       "path": "index/short-videos.md",
-      "bytes": 26374,
-      "sha256": "a2404977271ab8e0e542aa7b6c06055bc5290a0efb750a200d1b27cd4d25935d",
+      "bytes": 31833,
+      "sha256": "93762f588d16d0a3cbf212ed6c846c89f48753ee0fac46adca021b761214682e",
       "license": "CC0-1.0"
     },
     {
       "path": "index/solo-videos.md",
-      "bytes": 49357,
-      "sha256": "527bb677e76062ea7142c4c64ebe37555bd2c8048764eef9bf72fa3b7ad4ee3e",
+      "bytes": 51131,
+      "sha256": "9513a2fc7488ab40cf82967b79aedace46effe66bf73c22c9f6e0928a3fee8e1",
       "license": "CC0-1.0"
     },
     {
@@ -11007,8 +11416,8 @@
     },
     {
       "path": "index/videos.md",
-      "bytes": 179629,
-      "sha256": "f14d1486176f14244bb0252f6129c5480bf06856536f7ad3c7d773539e9510cf",
+      "bytes": 189483,
+      "sha256": "3772cb8458098d12764ddafecc685dcc5b609c1da4242dc84cc76052158dd032",
       "license": "CC0-1.0"
     },
     {
@@ -11025,8 +11434,8 @@
     },
     {
       "path": "scripts/build_index.py",
-      "bytes": 42136,
-      "sha256": "4243f51cf3c2a11d612dffbdcd4a0716259a4b60035c4e7723da2d7c1ce62185",
+      "bytes": 42749,
+      "sha256": "c4a4e3751500921e3e18d857aee2fe09a8ab3e59ea5e53308fc0d76df8edf326",
       "license": "MIT"
     },
     {
@@ -11109,8 +11518,8 @@
     },
     {
       "path": "scripts/ingest_published_captions.py",
-      "bytes": 7607,
-      "sha256": "a6ed09ae93aa552826a95edfe7b5c9592535e7a8693bb2aa6aee74525bfb8a46",
+      "bytes": 7854,
+      "sha256": "776b02a4e64beb0d4c19af18882d0b78f692793c219bbf8baec6df02dadc80b7",
       "license": "MIT"
     },
     {
@@ -11151,8 +11560,8 @@
     },
     {
       "path": "scripts/search.py",
-      "bytes": 47134,
-      "sha256": "85720810246a0a3879a5765236d581b89cbc43236beffa2de47dfaa6c2c70439",
+      "bytes": 48640,
+      "sha256": "8db69670e611d9a46e0f2e7ae2aa3789d53dcdbd36437b9983a898463c97bfb4",
       "license": "MIT"
     },
     {
@@ -11169,8 +11578,8 @@
     },
     {
       "path": "scripts/validate_release.py",
-      "bytes": 71671,
-      "sha256": "81f9405d78c5dfc683b2d792cd824aeaeb6da5063cd3498a850653b09e7c2e85",
+      "bytes": 72266,
+      "sha256": "1becb7574dc836d2e8dcae008653b4fa4d64b7f10f0277daef853dbb00c54425",
       "license": "MIT"
     },
     {
@@ -11259,8 +11668,8 @@
     },
     {
       "path": "tests/test_index.py",
-      "bytes": 3988,
-      "sha256": "cfe50d1f39cbcea91e198c964105351e915de88bbbd19c348c0c0a5202851d85",
+      "bytes": 4045,
+      "sha256": "6ace11d6f215b7b2f6bd09251f3263ffb8cdc4c7934bcb3ff85d8ae2c1b002ca",
       "license": "MIT"
     },
     {
@@ -11283,8 +11692,8 @@
     },
     {
       "path": "tests/test_provenance.py",
-      "bytes": 13858,
-      "sha256": "f6eba1feefe19d125c1d55ec7d5cf75d9f0e81ca843ae3da61fd958485a04116",
+      "bytes": 15087,
+      "sha256": "557adc5b1c496647d84441cbbaeca96769dbb632a881d06d14d2557d2b461a1a",
       "license": "MIT"
     },
     {
@@ -11301,8 +11710,8 @@
     },
     {
       "path": "tests/test_published_captions.py",
-      "bytes": 3705,
-      "sha256": "58cfd28e2f016389f2ae59fff21e946795e67aa345177a96bfe671016a892ff0",
+      "bytes": 4321,
+      "sha256": "fdc08e6de5c2e7437aa75ed46c488572b662f1bb90a61e6c86cc9335334f1962",
       "license": "MIT"
     },
     {
@@ -11319,8 +11728,8 @@
     },
     {
       "path": "tests/test_search.py",
-      "bytes": 4293,
-      "sha256": "d16ee3bd39a600f549db00f112483ca6bbadcfcef73256d2ef0769edcff6bbdb",
+      "bytes": 5313,
+      "sha256": "2db62589ef2b9de35569a53c0031490999d55be92e72a35e81011e67cfd71010",
       "license": "MIT"
     },
     {

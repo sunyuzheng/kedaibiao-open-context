@@ -54,7 +54,8 @@ class IndexTests(unittest.TestCase):
         page = build_index.solo_video_page(ROOT)
         rows = catalog("videos")
         own = [r for r in rows if r.get("transcript_included") and r.get("speaker_classification") == "solo-yuzheng"]
-        self.assertEqual(len(own), 249)
+        self.assertTrue(own)
+        self.assertIn(f"{len(own)} 份单人主讲文字稿", page)
         for row in rows:
             video_link = f"({row['url']})"
             self.assertEqual(page.count(video_link), 1 if row in own else 0, row["id"])

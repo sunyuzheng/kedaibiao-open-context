@@ -1,0 +1,99 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-XhI2fvtB9GY",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-25",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "5bdc36e481cc0f2e320f1799b0efb7c98f6e2a10d248ca64be9f25120cf13d21",
+    "caption_units_sha256": "1a43f7fd87bb4b2423b505468f91723f70d99d98c3cfcf22ce941790297accbe",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "5bdc36e481cc0f2e320f1799b0efb7c98f6e2a10d248ca64be9f25120cf13d21",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 6
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 15,
+  "source_family": "https://www.youtube.com/watch?v=XhI2fvtB9GY",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=XhI2fvtB9GY",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "Apple Watch Ultra 按一下就录音，回到表盘继续录",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.95,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.0,
+      "text": "Intake Skill 在手表上怎么用？"
+    },
+    {
+      "end_seconds": 5.65,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 2.42,
+      "text": "我按一下这个按钮"
+    },
+    {
+      "end_seconds": 7.58,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.08,
+      "text": "然后就开始录音了"
+    },
+    {
+      "end_seconds": 10.4,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.7,
+      "text": "然后就直接在后台录，对吧？"
+    },
+    {
+      "end_seconds": 12.73,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.82,
+      "text": "是非常方便的"
+    },
+    {
+      "end_seconds": 14.6,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.74,
+      "text": "我现在就一直在录音"
+    }
+  ],
+  "video_id": "XhI2fvtB9GY",
+  "yuzheng_stance_weight": "not-evidence"
+}

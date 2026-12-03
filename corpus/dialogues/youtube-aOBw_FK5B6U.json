@@ -1,0 +1,162 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-aOBw_FK5B6U",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T01:08:23.471385+00:00",
+  "published_at": "2026-12-03",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "21dcdb1394e81eed7e25d8e0bb2ce2d62133467942b04742c40eabd92d3016a9",
+    "caption_units_sha256": "1ef27221696f63268f3d4f20bf46aadef09bbc0e921927b37e8aaa58e4898e7d",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "21dcdb1394e81eed7e25d8e0bb2ce2d62133467942b04742c40eabd92d3016a9",
+    "shorts_receipt_sha256": "c1590ad90accddcfe64bbc1573115e5d9e46ce03e0dd793aa308d2a412bc1cae",
+    "unresolved_count": 13
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 29,
+  "source_family": "https://www.youtube.com/watch?v=aOBw_FK5B6U",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=aOBw_FK5B6U",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "我把900万字交给AI，它开始质疑提问本身",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.79,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.12,
+      "text": "我把自己蒸馏了之后"
+    },
+    {
+      "end_seconds": 3.31,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 1.8,
+      "text": "就是我那个问问 AI"
+    },
+    {
+      "end_seconds": 5.85,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.32,
+      "text": "它里边有我900万字的内容"
+    },
+    {
+      "end_seconds": 8.51,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.04,
+      "text": "我积累下来这么多年的内容放在那里"
+    },
+    {
+      "end_seconds": 10.01,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 8.52,
+      "text": "给大家做一个答疑AI"
+    },
+    {
+      "end_seconds": 13.13,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.36,
+      "text": "然后出来的一个涌现出的能力"
+    },
+    {
+      "end_seconds": 18.566,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.32,
+      "text": "就是它会去分析\n别人问的问题到底值不值得问"
+    },
+    {
+      "end_seconds": 20.746,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 18.916,
+      "text": "就比如说，当一个人问"
+    },
+    {
+      "end_seconds": 22.426,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.756,
+      "text": "我这个 app 做好了"
+    },
+    {
+      "end_seconds": 23.766,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.436,
+      "text": "现在怎么做增长的时候"
+    },
+    {
+      "end_seconds": 27.146,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 23.956,
+      "text": "大概率他这个 App\n是不值得被增长的"
+    },
+    {
+      "end_seconds": 28.346,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.156,
+      "text": "这个能力是我没有教给他"
+    },
+    {
+      "end_seconds": 29.286,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.356,
+      "text": "他自己涌现出来的"
+    }
+  ],
+  "video_id": "aOBw_FK5B6U",
+  "yuzheng_stance_weight": "not-evidence"
+}

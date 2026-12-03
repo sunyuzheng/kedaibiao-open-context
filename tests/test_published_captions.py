@@ -50,6 +50,17 @@ class PublishedCaptionTests(unittest.TestCase):
         self.assertEqual(json.loads((self.root / "catalog/guests.json").read_text())["sources"][0]["description"], source["description"])
         self.assertFalse(ingest.retain_description(self.info, "2026-11-11T00:00:00+00:00", self.root))
 
+    def test_whitespace_display_cues_have_no_words_but_keep_their_timebase(self):
+        clear = "00:00:04.000 --> 00:00:05.000\n \n"
+        first = self.raw.decode()
+        last = "00:00:06.000 --> 00:00:07.000\nMore speech."
+        rows = ingest.captions("\n".join([first, clear, last]), 10)
+        self.assertEqual([r["text"] for r in rows], ["Synthetic speech.", "More speech."])
+        with self.assertRaisesRegex(ValueError, "empty_captions"):
+            ingest.captions(clear, 10)
+        with self.assertRaisesRegex(ValueError, "timebase"):
+            ingest.captions("\n".join([clear, first]), 10)
+
     def test_rolling_asr_drops_repeated_history_but_keeps_new_words(self):
         text = ('WEBVTT\n\n00:00:01.000 --> 00:00:02.000\nOld words\nNew<00:00:01.500><c> words</c>\n\n'
                 '00:00:02.000 --> 00:00:02.010\nNew words\n')

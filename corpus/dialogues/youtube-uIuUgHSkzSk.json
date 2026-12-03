@@ -1,0 +1,414 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-uIuUgHSkzSk",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-20",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "cdf2b562b69e09022d9dfe85cee3df91af0acd85f23dcf47ddbf3b50739015ac",
+    "caption_units_sha256": "c9d311c1df5e026060dcf15de8de3a952fe90186c702d2d6f1bae4ed23985d3c",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "cdf2b562b69e09022d9dfe85cee3df91af0acd85f23dcf47ddbf3b50739015ac",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 41
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 78,
+  "source_family": "https://www.youtube.com/watch?v=uIuUgHSkzSk",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=uIuUgHSkzSk",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "升职材料，别只写「我做了什么」",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 2.533,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.133,
+      "text": "如果你在大厂打工，要升职加薪"
+    },
+    {
+      "end_seconds": 3.973,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 2.773,
+      "text": "有一个错误不要犯"
+    },
+    {
+      "end_seconds": 7.733,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.053,
+      "text": "就是在自己准备升职加薪材料上"
+    },
+    {
+      "end_seconds": 9.013,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.733,
+      "text": "花的时间不够多"
+    },
+    {
+      "end_seconds": 10.973,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 9.453,
+      "text": "我当时在大厂的时候就发现"
+    },
+    {
+      "end_seconds": 13.373,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.973,
+      "text": "绝大多数人在做这个准备的时候"
+    },
+    {
+      "end_seconds": 15.373,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.693,
+      "text": "花的时间是他们该花的时间"
+    },
+    {
+      "end_seconds": 18.173,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.373,
+      "text": "可能五分之一，就是严重地少花了"
+    },
+    {
+      "end_seconds": 21.293,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 18.813,
+      "text": "你应该做这件事情"
+    },
+    {
+      "end_seconds": 23.373,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 21.293,
+      "text": "起码提前一年就开始"
+    },
+    {
+      "end_seconds": 25.373,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 23.373,
+      "text": "跟你的老板去沟通"
+    },
+    {
+      "end_seconds": 26.493,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.453,
+      "text": "这个东西应该怎么写？"
+    },
+    {
+      "end_seconds": 28.653,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 26.813,
+      "text": "你的要求到底是在哪儿？"
+    },
+    {
+      "end_seconds": 30.253,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.813,
+      "text": "哪些地方没有满足这个要求？"
+    },
+    {
+      "end_seconds": 31.923000000000002,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.643,
+      "text": "当你所有的东西都满足到"
+    },
+    {
+      "end_seconds": 33.443,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 31.923000000000002,
+      "text": "你老板觉得你可以升职加薪了"
+    },
+    {
+      "end_seconds": 36.003,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 33.763,
+      "text": "你还应该花大量的时间去写这个东西"
+    },
+    {
+      "end_seconds": 37.603,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.323,
+      "text": "因为经常，尤其现在"
+    },
+    {
+      "end_seconds": 38.803,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 37.603,
+      "text": "你的大厂里边升职加薪"
+    },
+    {
+      "end_seconds": 41.683,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 39.043,
+      "text": "是要到你的老板+2\n的那个级别去决定的"
+    },
+    {
+      "end_seconds": 43.843,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 42.163,
+      "text": "你怎么样子把你这些故事"
+    },
+    {
+      "end_seconds": 46.243,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 44.163,
+      "text": "变成他感兴趣的话题？"
+    },
+    {
+      "end_seconds": 47.603,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.563,
+      "text": "就是你不能说：我做了这个"
+    },
+    {
+      "end_seconds": 48.483,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 47.603,
+      "text": "做了那个，做了那个"
+    },
+    {
+      "end_seconds": 49.973,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 48.483,
+      "text": "然后你更多的反而是要——"
+    },
+    {
+      "end_seconds": 51.733,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 49.973,
+      "text": "就是砍、砍、砍"
+    },
+    {
+      "end_seconds": 53.013,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 52.293,
+      "text": "那些乱七八糟的"
+    },
+    {
+      "end_seconds": 54.853,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 53.013,
+      "text": "你可以使劲往下罗列，对吧？"
+    },
+    {
+      "end_seconds": 57.013,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 55.093,
+      "text": "你可以有那个留痕，然后放链接"
+    },
+    {
+      "end_seconds": 59.413,
+      "id": "cue-30",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 57.333,
+      "text": "但是最重要的，上面的这个话"
+    },
+    {
+      "end_seconds": 61.733,
+      "id": "cue-31",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 59.893,
+      "text": "不是你一上来就能想清楚的"
+    },
+    {
+      "end_seconds": 64.133,
+      "id": "cue-32",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 62.133,
+      "text": "你一定要去讲一个关于自己的故事"
+    },
+    {
+      "end_seconds": 66.293,
+      "id": "cue-33",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 64.453,
+      "text": "然后讲一个他感兴趣的故事"
+    },
+    {
+      "end_seconds": 68.133,
+      "id": "cue-34",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 66.693,
+      "text": "这件事儿是你需要——"
+    },
+    {
+      "end_seconds": 69.493,
+      "id": "cue-35",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 68.213,
+      "text": "就是反复迭代、反复迭代、"
+    },
+    {
+      "end_seconds": 71.093,
+      "id": "cue-36",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 69.493,
+      "text": "反复迭代，才能迭代出来的"
+    },
+    {
+      "end_seconds": 72.708,
+      "id": "cue-37",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 71.428,
+      "text": "所以说，如果你在准备"
+    },
+    {
+      "end_seconds": 73.907,
+      "id": "cue-38",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 72.708,
+      "text": "这个升职加薪的材料的话"
+    },
+    {
+      "end_seconds": 75.268,
+      "id": "cue-39",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 74.148,
+      "text": "一定要在上面多花时间"
+    },
+    {
+      "end_seconds": 76.102,
+      "id": "cue-40",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 75.462,
+      "text": "再厉害的高手"
+    },
+    {
+      "end_seconds": 77.701,
+      "id": "cue-41",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 76.102,
+      "text": "都不会一上来就把这个东西写好的"
+    }
+  ],
+  "video_id": "uIuUgHSkzSk",
+  "yuzheng_stance_weight": "not-evidence"
+}

@@ -1,0 +1,558 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-OSF7Hj9jE7Q",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-15",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "01c2e7ffc86113b288fb41c6e9704a59d947fb6f31af1ebd1ac5df6b4c2a5e4e",
+    "caption_units_sha256": "b796043a97937bab27da58e5971ee49c0933c7daa6911c7d93a7a17029717bf9",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "01c2e7ffc86113b288fb41c6e9704a59d947fb6f31af1ebd1ac5df6b4c2a5e4e",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 57
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 92,
+  "source_family": "https://www.youtube.com/watch?v=OSF7Hj9jE7Q",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=OSF7Hj9jE7Q",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "内耗太重？把想法交给AI，先试五分钟",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.2,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.16,
+      "text": "很多人赚不到钱"
+    },
+    {
+      "end_seconds": 3.68,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 1.2,
+      "text": "不是因为他智商、认知或者能力有问题"
+    },
+    {
+      "end_seconds": 5.2,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.92,
+      "text": "而是因为他内耗太重"
+    },
+    {
+      "end_seconds": 6.72,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 5.28,
+      "text": "就是很多东西，他想了想了想"
+    },
+    {
+      "end_seconds": 8.08,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.12,
+      "text": "就抓不到这个机会"
+    },
+    {
+      "end_seconds": 9.84,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 8.16,
+      "text": "然后也根本没有办法行动"
+    },
+    {
+      "end_seconds": 12.15,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.55,
+      "text": "那怎么样子去提高自己的行动力"
+    },
+    {
+      "end_seconds": 13.27,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.15,
+      "text": "怎么样子减少内耗呢？"
+    },
+    {
+      "end_seconds": 14.31,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.27,
+      "text": "我给大家一个方法"
+    },
+    {
+      "end_seconds": 17.43,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.79,
+      "text": "这个方法就是一个「试一试」的心态"
+    },
+    {
+      "end_seconds": 20.95,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.75,
+      "text": "首先，一件事儿如果说小于五分钟的话"
+    },
+    {
+      "end_seconds": 21.99,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 21.03,
+      "text": "我们就应该去把它做掉"
+    },
+    {
+      "end_seconds": 22.95,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.15,
+      "text": "因为它在脑子里边"
+    },
+    {
+      "end_seconds": 24.47,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.95,
+      "text": "就会占据你大量的带宽"
+    },
+    {
+      "end_seconds": 26.39,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 24.79,
+      "text": "它的消耗肯定是大于五分钟的"
+    },
+    {
+      "end_seconds": 27.11,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 26.47,
+      "text": "这个大家同意吧？"
+    },
+    {
+      "end_seconds": 29.11,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.35,
+      "text": "就是如果这个事儿小于五分钟"
+    },
+    {
+      "end_seconds": 30.15,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 29.43,
+      "text": "你就应该去做掉"
+    },
+    {
+      "end_seconds": 32.71,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.47,
+      "text": "第二呢，就是你应该对很多事情"
+    },
+    {
+      "end_seconds": 33.83,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 32.71,
+      "text": "都有一个试一试的心态"
+    },
+    {
+      "end_seconds": 35.59,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 33.83,
+      "text": "因为你其实不知道，\n这个事儿到底能不能行"
+    },
+    {
+      "end_seconds": 37.43,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.15,
+      "text": "第三，这也就是最重要的了"
+    },
+    {
+      "end_seconds": 39.07,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 37.79,
+      "text": "就是现在AI这么厉害"
+    },
+    {
+      "end_seconds": 41.15,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 39.39,
+      "text": "我们如果打开 Codex，\n打开 Claude Code"
+    },
+    {
+      "end_seconds": 44.11,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 41.39,
+      "text": "你就把你这个想法，对着AI说两分钟"
+    },
+    {
+      "end_seconds": 45.98,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 44.35,
+      "text": "然后就去让它试一试"
+    },
+    {
+      "end_seconds": 46.78,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 45.98,
+      "text": "然后你就不用管了"
+    },
+    {
+      "end_seconds": 47.82,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.78,
+      "text": "你这件事儿就可以扔掉了"
+    },
+    {
+      "end_seconds": 49.58,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 48.3,
+      "text": "再过半小时回来看一看"
+    },
+    {
+      "end_seconds": 50.46,
+      "id": "cue-30",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 49.58,
+      "text": "它试得怎么样了"
+    },
+    {
+      "end_seconds": 51.9,
+      "id": "cue-31",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 50.78,
+      "text": "如果说试得好的话"
+    },
+    {
+      "end_seconds": 54.406,
+      "id": "cue-32",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 52.14,
+      "text": "你就再继续往下推动这件事儿"
+    },
+    {
+      "end_seconds": 55.206,
+      "id": "cue-33",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 54.406,
+      "text": "你很有可能就是"
+    },
+    {
+      "end_seconds": 56.646,
+      "id": "cue-34",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 55.206,
+      "text": "要么它可以从你脑子里面出去"
+    },
+    {
+      "end_seconds": 57.606,
+      "id": "cue-35",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 56.886,
+      "text": "你不用再去想它了"
+    },
+    {
+      "end_seconds": 59.126,
+      "id": "cue-36",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 57.926,
+      "text": "要么你就找到了一个机会"
+    },
+    {
+      "end_seconds": 60.166,
+      "id": "cue-37",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 59.126,
+      "text": "你就可以把它去推进"
+    },
+    {
+      "end_seconds": 61.686,
+      "id": "cue-38",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 60.406,
+      "text": "其实我现在的很多产品"
+    },
+    {
+      "end_seconds": 63.046,
+      "id": "cue-39",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 61.686,
+      "text": "我的很多视频、我的很多做法"
+    },
+    {
+      "end_seconds": 64.246,
+      "id": "cue-40",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 63.366,
+      "text": "都是这样出来的"
+    },
+    {
+      "end_seconds": 65.286,
+      "id": "cue-41",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 64.246,
+      "text": "我的那个问问立正"
+    },
+    {
+      "end_seconds": 67.126,
+      "id": "cue-42",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 65.526,
+      "text": "是我脑子里面想了很多"
+    },
+    {
+      "end_seconds": 68.646,
+      "id": "cue-43",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 67.366,
+      "text": "这个东西不重要"
+    },
+    {
+      "end_seconds": 71.446,
+      "id": "cue-44",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 68.886,
+      "text": "这个东西其实和那个 OpenAI"
+    },
+    {
+      "end_seconds": 73.286,
+      "id": "cue-45",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 71.766,
+      "text": "或者说和豆包没什么区别"
+    },
+    {
+      "end_seconds": 74.566,
+      "id": "cue-46",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 73.606,
+      "text": "但是我就去试了一下"
+    },
+    {
+      "end_seconds": 76.326,
+      "id": "cue-47",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 74.646,
+      "text": "试了以后发现：还真的可以"
+    },
+    {
+      "end_seconds": 77.686,
+      "id": "cue-48",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 76.646,
+      "text": "然后我其他的很多东西"
+    },
+    {
+      "end_seconds": 78.646,
+      "id": "cue-49",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 77.686,
+      "text": "都是这样试出来的"
+    },
+    {
+      "end_seconds": 79.959,
+      "id": "cue-50",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 78.919,
+      "text": "所以说，非常推荐大家"
+    },
+    {
+      "end_seconds": 81.719,
+      "id": "cue-51",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 80.279,
+      "text": "抱着这个试一试的心态"
+    },
+    {
+      "end_seconds": 83.079,
+      "id": "cue-52",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 81.959,
+      "text": "去花五分钟的时间"
+    },
+    {
+      "end_seconds": 85.239,
+      "id": "cue-53",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 83.399,
+      "text": "把你脑子里的东西交给AI"
+    },
+    {
+      "end_seconds": 86.359,
+      "id": "cue-54",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 85.399,
+      "text": "让AI去做一做"
+    },
+    {
+      "end_seconds": 88.279,
+      "id": "cue-55",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 86.519,
+      "text": "说不定可以给你带来很多惊喜"
+    },
+    {
+      "end_seconds": 89.799,
+      "id": "cue-56",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 88.279,
+      "text": "也说不定可以帮助你"
+    },
+    {
+      "end_seconds": 91.719,
+      "id": "cue-57",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 89.799,
+      "text": "抓到很多赚钱的需求"
+    }
+  ],
+  "video_id": "OSF7Hj9jE7Q",
+  "yuzheng_stance_weight": "not-evidence"
+}

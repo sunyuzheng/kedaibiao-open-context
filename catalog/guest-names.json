@@ -791,6 +791,16 @@
       ]
     },
     {
+      "name": "Jared Diamond",
+      "key": "jareddiamond",
+      "entity_ids": [
+        "guest:jared-diamond"
+      ],
+      "kinds": [
+        "alias"
+      ]
+    },
+    {
       "name": "Jason",
       "key": "jason",
       "entity_ids": [
@@ -1240,6 +1250,16 @@
       ],
       "kinds": [
         "alias"
+      ]
+    },
+    {
+      "name": "Lynn",
+      "key": "lynn",
+      "entity_ids": [
+        "host:lynn-liqian"
+      ],
+      "kinds": [
+        "appearance-participant"
       ]
     },
     {
@@ -2848,6 +2868,16 @@
       ]
     },
     {
+      "name": "戴蒙德教授",
+      "key": "戴蒙德教授",
+      "entity_ids": [
+        "guest:jared-diamond"
+      ],
+      "kinds": [
+        "alias"
+      ]
+    },
+    {
       "name": "戴雨森",
       "key": "戴雨森",
       "entity_ids": [
@@ -3495,6 +3525,16 @@
       ]
     },
     {
+      "name": "贾雷德·戴蒙德",
+      "key": "贾雷德戴蒙德",
+      "entity_ids": [
+        "guest:jared-diamond"
+      ],
+      "kinds": [
+        "display"
+      ]
+    },
+    {
       "name": "赵冠然",
       "key": "赵冠然",
       "entity_ids": [
@@ -4069,6 +4109,12 @@
       {
         "name": "科技早知道圆桌",
         "key": "科技早知道圆桌"
+      }
+    ],
+    "guest:jared-diamond": [
+      {
+        "name": "UCLA",
+        "key": "ucla"
       }
     ],
     "guest:jason-hu-martian": [

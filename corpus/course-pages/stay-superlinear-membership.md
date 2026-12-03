@@ -4,8 +4,8 @@ title: "超线性学院年费会员页：会员这一年有什么、两位联合
 author: "Yuzheng Sun"
 publisher: "Yuzheng Sun"
 original_author: "Yuzheng Sun"
-snapshot_at: "2026-11-19"
-published_at: "2026-11-19"
+snapshot_at: "2026-12-02"
+published_at: "2026-12-02"
 content_status: "current"
 rights_scope: "first-party"
 license: "CC-BY-4.0"
@@ -33,7 +33,7 @@ attribution_note: "超线性学院官方页面上的文字，由立正和鸭哥�
 
 # 超线性学院年费会员页：会员这一年有什么、两位联合创始人、价格、适合谁
 
-> 原页面：[https://stay.superlinear.academy/](https://stay.superlinear.academy/) · 本份文字取自 2026-11-19 的页面。
+> 原页面：[https://stay.superlinear.academy/](https://stay.superlinear.academy/) · 本份文字取自 2026-12-02 的页面。
 
 超线性学院 · 立正和鸭哥的年费会员
 
@@ -57,9 +57,9 @@ attribution_note: "超线性学院官方页面上的文字，由立正和鸭哥�
 
 不办活动的日子，会员区里也有东西看：Deep News每天更新，回放和会员课程随时能看。
 
-每天
+每天Deep News
 
-Deep News
+一个人，新东西刷不完，也看不透。
 
 ## AI热点，每天拆到底。
 
@@ -87,9 +87,9 @@ Deep News
 
 标题原样摘自会员区，全文会员可读。
 
-每月
+每月直播答疑 · 平时提问
 
-直播答疑 · 平时提问
+一个人，卡住了看不出自己错在哪。
 
 ## 把卡住你的问题，问到真正的根因。
 
@@ -101,9 +101,9 @@ Deep News
 
 会员Q&A里，两位和同学一起答
 
-每年12+场
+每年12+场闭门大师课
 
-闭门大师课
+一个人，一线的人怎么判断，没处问。
 
 ## 一线的人讲取舍，你直接追问。
 
@@ -198,7 +198,7 @@ Priscilla Karant教授｜在纽约大学（NYU）教了四十多年英文，负�
 
 年费给你的AI
 
-给你的AI · 年费专属
+一个人，好做法只能自己一点点试。
 
 ## 给你的AI，装上现成的本事。
 
@@ -256,9 +256,9 @@ API聚合和一键部署都已经接好。少花时间配环境，用现成模�
 
 新AI产品会员先用，部分只对会员开放。
 
-会员期内
+会员期内会员课程
 
-会员课程
+一个人，教程一大堆，不知道学哪个。
 
 ## 把需要的能力补上。
 

@@ -1,0 +1,171 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-JqDxeJhci6Q",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-23",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "f8beacb5517d63054f6ed7ef518dd0eaa04bc6c1eda43075776707fd932247e4",
+    "caption_units_sha256": "ea0d41640c23ddaefb5a91bdca3f4482b24d0a6bb296a006244a46d7a245397f",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "f8beacb5517d63054f6ed7ef518dd0eaa04bc6c1eda43075776707fd932247e4",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 14
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 26,
+  "source_family": "https://www.youtube.com/watch?v=JqDxeJhci6Q",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=JqDxeJhci6Q",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "没那么容易刷到红果，竟成了一种竞争优势",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.34,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.06,
+      "text": "我觉得在美国的中国人"
+    },
+    {
+      "end_seconds": 3.02,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 1.34,
+      "text": "比在中国的中国人\n有一个优势"
+    },
+    {
+      "end_seconds": 5.58,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.02,
+      "text": "就是红果没有\n那么容易获得"
+    },
+    {
+      "end_seconds": 7.42,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.06,
+      "text": "我其实下到了红果"
+    },
+    {
+      "end_seconds": 9.26,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.5,
+      "text": "就是翻墙回去\n还是挺麻烦的"
+    },
+    {
+      "end_seconds": 10.94,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 9.74,
+      "text": "但是下来以后呢，就觉得"
+    },
+    {
+      "end_seconds": 12.7,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.02,
+      "text": "哇，这个实在是太可怕了"
+    },
+    {
+      "end_seconds": 13.18,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.7,
+      "text": "太厉害了"
+    },
+    {
+      "end_seconds": 15.5,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.22,
+      "text": "它可能就像一个"
+    },
+    {
+      "end_seconds": 16.94,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.5,
+      "text": "精神世界的糖尿病一样"
+    },
+    {
+      "end_seconds": 19.18,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.18,
+      "text": "就是你会很快地\n进入一个营养过剩"
+    },
+    {
+      "end_seconds": 21.9,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.5,
+      "text": "然后就会导致\n其他的各种问题"
+    },
+    {
+      "end_seconds": 23.98,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.22,
+      "text": "所以说没那么\n容易下载到红果"
+    },
+    {
+      "end_seconds": 25.42,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 24.06,
+      "text": "可能是一大竞争优势"
+    }
+  ],
+  "video_id": "JqDxeJhci6Q",
+  "yuzheng_stance_weight": "not-evidence"
+}

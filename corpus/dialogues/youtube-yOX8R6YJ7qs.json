@@ -1,0 +1,450 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-yOX8R6YJ7qs",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-17",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "70f5a1d09b66fce55c0dee04387b69f279f7760dad2bbc769d3898e3bee279a7",
+    "caption_units_sha256": "7bd278cc7180c30b8713237b6aee0be8a381a649cd13cfd9ad1e58c8c58e241b",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "70f5a1d09b66fce55c0dee04387b69f279f7760dad2bbc769d3898e3bee279a7",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 45
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 87,
+  "source_family": "https://www.youtube.com/watch?v=yOX8R6YJ7qs",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=yOX8R6YJ7qs",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "创业风险，先看失败会让你损失多少",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 3.027,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.147,
+      "text": "如何低成本，或者没有成本地创业？"
+    },
+    {
+      "end_seconds": 4.467,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.267,
+      "text": "我之前以为这个是不可能的"
+    },
+    {
+      "end_seconds": 5.987,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 4.627,
+      "text": "我现在发现，这完全是可能的"
+    },
+    {
+      "end_seconds": 7.907,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 6.3870000000000005,
+      "text": "是因为我之前对风险这个东西"
+    },
+    {
+      "end_seconds": 8.787,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.907,
+      "text": "有一个错误的理解"
+    },
+    {
+      "end_seconds": 11.427,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 9.827,
+      "text": "其实我觉得，更正确的理解"
+    },
+    {
+      "end_seconds": 13.267,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.427,
+      "text": "就是塔勒布的《反脆弱》里边所说的"
+    },
+    {
+      "end_seconds": 14.857,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.577,
+      "text": "你看的所谓的风险呢"
+    },
+    {
+      "end_seconds": 16.697,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.937,
+      "text": "你要看这个东西，是一个脆弱的结构"
+    },
+    {
+      "end_seconds": 18.857,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 16.697,
+      "text": "还是一个反脆弱的结构"
+    },
+    {
+      "end_seconds": 20.537,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.177,
+      "text": "脆弱的结构的特征是什么？"
+    },
+    {
+      "end_seconds": 21.817,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.617,
+      "text": "就是当你失败的时候"
+    },
+    {
+      "end_seconds": 23.817,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.057,
+      "text": "你能赔的钱是无限多的"
+    },
+    {
+      "end_seconds": 25.257,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 23.897,
+      "text": "但是当你上升的时候"
+    },
+    {
+      "end_seconds": 27.017,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.257,
+      "text": "你的钱可能是有限的"
+    },
+    {
+      "end_seconds": 28.457,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 27.417,
+      "text": "那反脆弱的结构呢"
+    },
+    {
+      "end_seconds": 29.897,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.457,
+      "text": "就是当你成功的话"
+    },
+    {
+      "end_seconds": 31.817,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 29.897,
+      "text": "你可能收获的东西很多"
+    },
+    {
+      "end_seconds": 33.417,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 31.817,
+      "text": "但是你如果说失败的话"
+    },
+    {
+      "end_seconds": 35.257,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 33.657,
+      "text": "其实没有什么可以失败的"
+    },
+    {
+      "end_seconds": 38.777,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 35.657,
+      "text": "比如说，我如果要去\n投资一个餐馆去创业"
+    },
+    {
+      "end_seconds": 40.537,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 39.097,
+      "text": "那这个东西风险还是挺大的"
+    },
+    {
+      "end_seconds": 41.577,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 40.537,
+      "text": "因为我投了多少钱"
+    },
+    {
+      "end_seconds": 43.257,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 41.897,
+      "text": "如果这个餐馆失败了"
+    },
+    {
+      "end_seconds": 44.697,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 43.497,
+      "text": "我的钱全都会损失了"
+    },
+    {
+      "end_seconds": 46.297,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 44.777,
+      "text": "对我来说，并不是一笔小的钱"
+    },
+    {
+      "end_seconds": 48.537,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.617,
+      "text": "可是我如果去做一个软件创业"
+    },
+    {
+      "end_seconds": 50.307,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 48.867,
+      "text": "你失败了以后，又怎么样呢？"
+    },
+    {
+      "end_seconds": 53.267,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 50.307,
+      "text": "你不就丢了十几美元、\n几十美元的账单吗？"
+    },
+    {
+      "end_seconds": 54.627,
+      "id": "cue-30",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 53.267,
+      "text": "就是你拿着一个电脑"
+    },
+    {
+      "end_seconds": 57.107,
+      "id": "cue-31",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 54.627,
+      "text": "你就可以直接去做很多这方面的创业了"
+    },
+    {
+      "end_seconds": 58.867,
+      "id": "cue-32",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 57.347,
+      "text": "这种情况下，风险就是很小的"
+    },
+    {
+      "end_seconds": 61.267,
+      "id": "cue-33",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 59.267,
+      "text": "所以在这个AI"
+    },
+    {
+      "end_seconds": 63.64,
+      "id": "cue-34",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 61.4,
+      "text": "降低了这么多建造软件"
+    },
+    {
+      "end_seconds": 65.64,
+      "id": "cue-35",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 63.64,
+      "text": "或者说建造服务的成本之后"
+    },
+    {
+      "end_seconds": 68.28,
+      "id": "cue-36",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 66.6,
+      "text": "人家可以帮我们做这么多事儿了之后"
+    },
+    {
+      "end_seconds": 70.2,
+      "id": "cue-37",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 68.52,
+      "text": "我们就能找到很多这样的"
+    },
+    {
+      "end_seconds": 74.671,
+      "id": "cue-38",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 71.711,
+      "text": "反脆弱的，或者说是长尾的这样的需求"
+    },
+    {
+      "end_seconds": 75.231,
+      "id": "cue-39",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 74.671,
+      "text": "去满足它"
+    },
+    {
+      "end_seconds": 76.911,
+      "id": "cue-40",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 75.551,
+      "text": "那你在这种时候创业"
+    },
+    {
+      "end_seconds": 78.271,
+      "id": "cue-41",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 76.911,
+      "text": "确实成本就是不高"
+    },
+    {
+      "end_seconds": 79.551,
+      "id": "cue-42",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 78.591,
+      "text": "我们缺的能力"
+    },
+    {
+      "end_seconds": 82.671,
+      "id": "cue-43",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 79.711,
+      "text": "其实是缺乏发现需求、\n解决需求的那个能力"
+    },
+    {
+      "end_seconds": 84.831,
+      "id": "cue-44",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 82.911,
+      "text": "而不是缺任何技术上的能力"
+    },
+    {
+      "end_seconds": 86.991,
+      "id": "cue-45",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 85.071,
+      "text": "也不是因为这件事本身风险很大"
+    }
+  ],
+  "video_id": "yOX8R6YJ7qs",
+  "yuzheng_stance_weight": "not-evidence"
+}

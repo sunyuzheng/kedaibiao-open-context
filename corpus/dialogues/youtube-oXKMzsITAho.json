@@ -1,0 +1,360 @@
+{
+  "author": "说话人待核",
+  "content_origin": "mixed-or-unresolved-speech",
+  "data_layer": "raw",
+  "evidence_role": "speaker-attributed-speech",
+  "generation_method": "publisher-captions",
+  "id": "youtube-oXKMzsITAho",
+  "inclusion_authorization": "maintainer-request-2026-11-12-public-shorts",
+  "language": "zh",
+  "license": "LicenseRef-Lizheng-Reference-Use-1.0",
+  "original_author": "说话人待核",
+  "public_verified_at": "2026-12-03T00:54:05.667412+00:00",
+  "published_at": "2026-11-14",
+  "publisher": "Yuzheng Sun",
+  "quality": {
+    "caption_origin": "platform",
+    "caption_sha256": "ab877fad38b95baf9a6a12643beac4d636d12c4d88e23fb9e03e24b7c8437eed",
+    "caption_units_sha256": "69cda3eb18b71d1f2ec0a0e36e74afef6cf67c98c5eca55c55ab95fe663b8778",
+    "complete_speech_coverage_verified": false,
+    "full_precision_certified": false,
+    "human_audio_review": false,
+    "method": "publisher-captions",
+    "original_source_sha256": "ab877fad38b95baf9a6a12643beac4d636d12c4d88e23fb9e03e24b7c8437eed",
+    "shorts_receipt_sha256": "9a1989cc7f9d0bdf571d507bcc0984b518801aaa58c60540426b3e4e6f293a2d",
+    "unresolved_count": 35
+  },
+  "rights_scope": "publisher-authorized-transcript",
+  "schema_version": 1,
+  "source_context": "Exact public Shorts caption snapshot; unverified wording and unresolved speakers. Repeated caption rows and overlaps remain in source order.",
+  "source_duration_seconds": 63,
+  "source_family": "https://www.youtube.com/watch?v=oXKMzsITAho",
+  "source_type": "video-transcript",
+  "source_url": "https://www.youtube.com/watch?v=oXKMzsITAho",
+  "source_visibility": "public",
+  "speaker_classification": "mixed-or-unresolved",
+  "text_access": "public",
+  "timestamp_mode": "youtube",
+  "title": "数据不是石油：你攒的数据，谁真的需要？",
+  "transcript_quality": "publisher-captions-unverified",
+  "transcript_source_kind": "publisher-timed-captions",
+  "units": [
+    {
+      "end_seconds": 1.28,
+      "id": "cue-1",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 0.16,
+      "text": "我们今天跟大家讲清楚"
+    },
+    {
+      "end_seconds": 3.84,
+      "id": "cue-2",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 1.28,
+      "text": "为什么数据不是石油，数据不是金矿"
+    },
+    {
+      "end_seconds": 5.44,
+      "id": "cue-3",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 3.84,
+      "text": "很多数据是根本就不值钱的"
+    },
+    {
+      "end_seconds": 7.68,
+      "id": "cue-4",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 5.84,
+      "text": "这个话题其实已经是十几年了"
+    },
+    {
+      "end_seconds": 10.72,
+      "id": "cue-5",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 7.68,
+      "text": "就是我刚入行，\n刚刚开始做数据科学家的时候"
+    },
+    {
+      "end_seconds": 11.36,
+      "id": "cue-6",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 10.72,
+      "text": "就有很多人说"
+    },
+    {
+      "end_seconds": 12.16,
+      "id": "cue-7",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 11.36,
+      "text": "然后我那时候还信了"
+    },
+    {
+      "end_seconds": 13.36,
+      "id": "cue-8",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 12.16,
+      "text": "然后后来发现，完全不是这回事儿"
+    },
+    {
+      "end_seconds": 14.72,
+      "id": "cue-9",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 13.68,
+      "text": "然后大模型的时候又说"
+    },
+    {
+      "end_seconds": 15.6,
+      "id": "cue-10",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 14.72,
+      "text": "然后现在又在说"
+    },
+    {
+      "end_seconds": 17.52,
+      "id": "cue-11",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 15.92,
+      "text": "我觉得大家一定要注意这个点"
+    },
+    {
+      "end_seconds": 18.56,
+      "id": "cue-12",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 17.68,
+      "text": "它的逻辑谬误是什么？"
+    },
+    {
+      "end_seconds": 20.3,
+      "id": "cue-13",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 19.02,
+      "text": "就是为什么石油值钱？"
+    },
+    {
+      "end_seconds": 22.38,
+      "id": "cue-14",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 20.46,
+      "text": "是因为我们世界上所有的车"
+    },
+    {
+      "end_seconds": 24.06,
+      "id": "cue-15",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 22.46,
+      "text": "就是我路过了这么多车"
+    },
+    {
+      "end_seconds": 25.74,
+      "id": "cue-16",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 24.38,
+      "text": "它们全都是在烧石油，对吧？"
+    },
+    {
+      "end_seconds": 27.66,
+      "id": "cue-17",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 25.74,
+      "text": "它们是需要这个石油的，所以说它值钱"
+    },
+    {
+      "end_seconds": 29.34,
+      "id": "cue-18",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 28.06,
+      "text": "那数据是什么样子呢？"
+    },
+    {
+      "end_seconds": 30.65,
+      "id": "cue-19",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 29.53,
+      "text": "就是每一个模型"
+    },
+    {
+      "end_seconds": 32.89,
+      "id": "cue-20",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 30.65,
+      "text": "它所需要的这个数据是不一样的"
+    },
+    {
+      "end_seconds": 34.81,
+      "id": "cue-21",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 33.13,
+      "text": "现在确实生成式AI"
+    },
+    {
+      "end_seconds": 36.057,
+      "id": "cue-22",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 34.857,
+      "text": "它需要的数据量特别大"
+    },
+    {
+      "end_seconds": 38.137,
+      "id": "cue-23",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 36.377,
+      "text": "但是其实，如果说你数据不好的话"
+    },
+    {
+      "end_seconds": 39.417,
+      "id": "cue-24",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 38.137,
+      "text": "它的效果也是非常差的"
+    },
+    {
+      "end_seconds": 41.337,
+      "id": "cue-25",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 39.497,
+      "text": "就是为什么我们训模型的人"
+    },
+    {
+      "end_seconds": 43.387,
+      "id": "cue-26",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 41.707,
+      "text": "其实对这个数据质量的要求"
+    },
+    {
+      "end_seconds": 44.107,
+      "id": "cue-27",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 43.387,
+      "text": "是特别特别高"
+    },
+    {
+      "end_seconds": 46.107,
+      "id": "cue-28",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 44.107,
+      "text": "你的脏数据进去，垃圾数据进去"
+    },
+    {
+      "end_seconds": 49.307,
+      "id": "cue-29",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 46.347,
+      "text": "其实是会降低模型的效果的"
+    },
+    {
+      "end_seconds": 52.907,
+      "id": "cue-30",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 49.947,
+      "text": "所以说就是，你一方面是数据的质量"
+    },
+    {
+      "end_seconds": 54.347,
+      "id": "cue-31",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 52.907,
+      "text": "另外一方面呢，就是你要有一个"
+    },
+    {
+      "end_seconds": 56.187,
+      "id": "cue-32",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 54.347,
+      "text": "现成的使用场景，去使用这个数据"
+    },
+    {
+      "end_seconds": 57.467,
+      "id": "cue-33",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 56.507,
+      "text": "它才会变得值钱"
+    },
+    {
+      "end_seconds": 59.727,
+      "id": "cue-34",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 57.807,
+      "text": "不是说我无脑地产生一大堆东西"
+    },
+    {
+      "end_seconds": 62.287,
+      "id": "cue-35",
+      "speaker_id": "unknown",
+      "speaker_name": "",
+      "speaker_status": "unresolved",
+      "start_seconds": 59.727,
+      "text": "这个世界上，\n绝大多数的数据就是不值钱的"
+    }
+  ],
+  "video_id": "oXKMzsITAho",
+  "yuzheng_stance_weight": "not-evidence"
+}

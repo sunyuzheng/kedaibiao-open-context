@@ -155,6 +155,23 @@ class ProvenanceValidationTests(unittest.TestCase):
         VALIDATOR.validate_provenance(source_meta(content_origin="metadata-only", rights_scope="metadata-only", evidence_role="primary-speech"), "metadata", errors, full_text=False)
         self.assertTrue(any("metadata-only source cannot" in error for error in errors))
 
+    def test_publisher_excerpt_keeps_its_body_and_coverage(self):
+        with tempfile.TemporaryDirectory() as directory, patch.object(VALIDATOR, "ROOT", Path(directory)):
+            relative = "corpus/community-posts/example.md"
+            meta = source_meta(author="Yuzheng Sun", original_author="Yuzheng Sun", rights_scope="first-party",
+                               content_origin="yuzheng-published-text", text_coverage="excerpt")
+            write_source(Path(directory), relative, meta)
+            row = dict(catalog_row(meta, relative), full_text_included=False)
+            errors = []
+            VALIDATOR.validate_catalog_bindings([("community-posts", [row])], errors)
+            self.assertEqual(errors, [])
+            VALIDATOR.validate_catalog_bindings([("community-posts", [dict(row, full_text_included=True)])], errors)
+            self.assertTrue(any("invalid first-party article excerpt" in error for error in errors))
+            errors = []
+            broken = {key: value for key, value in row.items() if key != "text_coverage"}
+            VALIDATOR.validate_catalog_bindings([("community-posts", [broken])], errors)
+            self.assertTrue(any("text_coverage" in error for error in errors))
+
     def test_catalog_detects_attribution_loss_mismatch_missing_and_orphan_files(self):
         with tempfile.TemporaryDirectory() as directory, patch.object(VALIDATOR, "ROOT", Path(directory)):
             root = Path(directory)
