@@ -47,8 +47,8 @@
     "structured_public_dialogues": 493,
     "structured_dialogue_cues": 322538,
     "guest_entities": 158,
-    "guest_sources": 420,
-    "guest_appearances": 440,
+    "guest_sources": 422,
+    "guest_appearances": 442,
     "guest_slug_routes": 163,
     "guest_articles": 23,
     "guest_redirects": 3,
@@ -73,7 +73,7 @@
     "video_metadata_only": 60,
     "member_video_transcripts": 218,
     "member_video_solo_reviewed": 45,
-    "known_guest_videos": 408,
+    "known_guest_videos": 410,
     "external_guest_appearances": 35,
     "english_community_catalog": 50,
     "english_community_full_text_files": 49,
@@ -274,8 +274,8 @@
     },
     {
       "path": "catalog/guests.json",
-      "bytes": 1060035,
-      "sha256": "3af0f0ae7fbdbc141ab372330f94a53095acc9820abee8ef068cf6f02bb6439f",
+      "bytes": 1065009,
+      "sha256": "d20736c1422b92fd367f0e83c94b5d1e375209873494afe5b5f1c780919a9e4d",
       "license": "CC0-1.0"
     },
     {
@@ -292,8 +292,8 @@
     },
     {
       "path": "catalog/videos.jsonl",
-      "bytes": 1414724,
-      "sha256": "a98ec0fd3978141ea077f2d2924aa51921cfefdc7099405db0b991a44e364dc0",
+      "bytes": 1414725,
+      "sha256": "20e5b5d9879f476438d1ea2cc1b42abb041a62c73b94398f80df563183b47f3a",
       "license": "CC0-1.0"
     },
     {
@@ -11368,8 +11368,8 @@
     },
     {
       "path": "index/dialogues.md",
-      "bytes": 146545,
-      "sha256": "0c0af2deda1225117e2da20932d486b0658a4492cb5db8948e2523898a00c98c",
+      "bytes": 146533,
+      "sha256": "6e68a242dac9238f1507d44dddd34d76feb0aed94e7d2095aabc49fce9063e8f",
       "license": "CC0-1.0"
     },
     {
@@ -11416,8 +11416,8 @@
     },
     {
       "path": "index/videos.md",
-      "bytes": 189483,
-      "sha256": "3772cb8458098d12764ddafecc685dcc5b609c1da4242dc84cc76052158dd032",
+      "bytes": 189452,
+      "sha256": "136b78511f18f2f88fc7ff6ba610d7049dd821932bda74f8d8f22381ad17d70c",
       "license": "CC0-1.0"
     },
     {

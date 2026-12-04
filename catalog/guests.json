@@ -2397,7 +2397,7 @@
       "introductions": [
         {
           "source_id": "youtube-wFHoVeycV2k",
-          "text": "做YouTube频道「Rachel小苏」，讲怎么财务自由；此前在国内创业，做过不小的产品，也有过成功的投资",
+          "text": "做YouTube频道「Rachel晓苏」，讲怎么财务自由；此前在国内创业，做过不小的产品，也有过成功的投资",
           "quote": "我们今天频道请来了Rachel同学 Rachel现在YouTube频道叫Rachel小苏 这个频道是专门讲怎么财务自由的频道 对关于钱的关于理财 其实更重要的是关于自由 关于自由 但是Rachel是一个财务自由的同学 对其实我们身边真正的财务自由同学还是挺少的 所以说主要看欲望 欲望比较低 就自由的比较容易 也看钱 钱要多 所以说Rachel其实之前在国内是一个蛮成功的创业者 她是从07年08年的时候开始创业 对然后做过还蛮大的产品 后来也有过很成功的投资",
           "locator": [
             "youtube-wFHoVeycV2k#cue-28",
@@ -3716,14 +3716,18 @@
       "introductions": [
         {
           "source_id": "youtube-OZObmzuE9Ho",
-          "text": "课代表立正的老婆",
-          "quote": "要不要做一下自我介绍 我是课代表立正的老婆 大家好我是Lisa",
+          "text": "立正的朋友，在国内办过一场反套路婚礼",
+          "quote": "我请了一位 在国内成功的办了一个这样 反套路婚礼的 朋友 来给大家介绍一下国内的经验 这期视频 我就采访了我的老婆和这个朋友",
           "locator": [
-            "youtube-OZObmzuE9Ho#cue-100",
-            "youtube-OZObmzuE9Ho#cue-101",
-            "youtube-OZObmzuE9Ho#cue-102"
+            "youtube-OZObmzuE9Ho#cue-42",
+            "youtube-OZObmzuE9Ho#cue-43",
+            "youtube-OZObmzuE9Ho#cue-44",
+            "youtube-OZObmzuE9Ho#cue-45",
+            "youtube-OZObmzuE9Ho#cue-46",
+            "youtube-OZObmzuE9Ho#cue-47",
+            "youtube-OZObmzuE9Ho#cue-48"
           ],
-          "start_seconds": 152
+          "start_seconds": 67
         }
       ]
     },
@@ -6107,7 +6111,7 @@
       "video_id": "F5-isewu-ww",
       "source_type": "youtube",
       "url": "https://www.youtube.com/watch?v=F5-isewu-ww",
-      "title": "硅谷高管：裁员潮下，普通人的自救指南｜硅谷徐老师_3/3",
+      "title": "硅谷高管：裁员潮下，普通人的自救指南｜硅谷徐老师（下）",
       "thumbnail_url": "https://img.youtube.com/vi/F5-isewu-ww/mqdefault.jpg",
       "published_at": "2025-12-06T17:00:21Z",
       "view_count": 37365,
@@ -6130,7 +6134,7 @@
       "video_id": "knTP07tE89Y",
       "source_type": "youtube",
       "url": "https://www.youtube.com/watch?v=knTP07tE89Y",
-      "title": "硅谷高管：AI大泡沫一定会破，但这是一件好事？| 硅谷徐老师_2/3",
+      "title": "硅谷高管：AI大泡沫一定会破，但这是一件好事？｜硅谷徐老师（中）",
       "thumbnail_url": "https://img.youtube.com/vi/knTP07tE89Y/mqdefault.jpg",
       "published_at": "2025-12-02T18:20:40Z",
       "view_count": 32992,
@@ -6209,7 +6213,7 @@
       "video_id": "BRr5G2zNJGY",
       "source_type": "youtube",
       "url": "https://www.youtube.com/watch?v=BRr5G2zNJGY",
-      "title": "2026年，AI终于可以“无脑”使用了？｜硅谷徐老师_1/3",
+      "title": "2026年，AI终于可以“无脑”使用了？｜硅谷徐老师（上）",
       "thumbnail_url": "https://img.youtube.com/vi/BRr5G2zNJGY/mqdefault.jpg",
       "published_at": "2025-12-04T16:54:29Z",
       "view_count": 16893,
@@ -9967,7 +9971,7 @@
       "video_id": "gsK1UTt0Qiw",
       "source_type": "youtube",
       "url": "https://www.youtube.com/watch?v=gsK1UTt0Qiw",
-      "title": "他的FDE团队从30人扩到100人，但为什么很多大厂工程师甚至不知道这个岗位？",
+      "title": "AI 客服上线前，FDE 工程师要替客户解决什么？｜Cresta 的 Jove",
       "thumbnail_url": "https://img.youtube.com/vi/gsK1UTt0Qiw/mqdefault.jpg",
       "published_at": "2026-07-17T16:51:08Z",
       "view_count": 23561,
@@ -10073,7 +10077,7 @@
       "video_id": "LZlbXApG60E",
       "source_type": "youtube",
       "url": "https://www.youtube.com/watch?v=LZlbXApG60E",
-      "title": "一个人管400个AI任务，已经是标配了？｜对话GitHub七万星的Orca创始人津晶",
+      "title": "Orca CEO，分享硅谷AI高手们，如何管理数百AI为自己工作？",
       "thumbnail_url": "https://img.youtube.com/vi/LZlbXApG60E/mqdefault.jpg",
       "published_at": "2026-09-18",
       "description": "开5个AI窗口就忙不过来，一个人怎么管400多个任务？\n\n这次和Orca联合创始人津晶聊的，就是她和重度用户已经在用的一套工作方式：让Claude Code指挥Codex，把需求、设计、开发、测试串成流程；把发布、用户反馈等重复工作交给定时运行的Agent；人负责设定目标、关键决定和最终验收。\n\n她管理的400多个任务分处不同阶段，其中约一半已经在按固定流程自动运行。更值得追问的是：怎样让更多工作同时往前走，又不把自己变成每个AI的监工？\n\n这套方式也体现在Orca自己的团队里。录制时只有4个人，他们每天发布一个稳定版本，每版包含上百个PR。后半场，我们继续拆解：为什么他们不怕被OpenAI和Anthropic“顺手做掉”？为什么每做一个新产品，都要深入访谈约100位用户？把95%的时间花在产品上，增长又从哪里来？最后，津晶也分享了她看好的几类AI创业机会。\n\nOrca：https://github.com/stablyai/orca\n\n上传的时候，Orca已经7万星了。我也在采访之后投资了Orca。\n社区里的伴读文章：https://www.superlinear.academy/c/recording/orca\n如果想跟创始人互动的话，也可以文章下留言，我会喊她有空来看。\n\n嘉宾：梁津晶 Jinjing Liang，Orca创始人，产品是Agent IDE，一种人机协作工作平台\n\n章节：\n00:00 开场：一个人，几百个AI任务\n01:03 Orca解决了Claude Code的什么问题？\n03:00 ADE和Harness，究竟差在哪？\n08:00 AI越来越多，人的注意力怎么分配？\n11:27 为什么不怕被OpenAI和Anthropic做掉？\n16:59 一个好用的AI工具，难在什么细节？\n21:17 400多个任务，怎样做到不用逐个盯？\n27:18 这么多Agent，一个月要花多少钱？\n32:50 从Google到YC，她如何连续把产品做起来？\n37:29 95%的时间做产品，增长从哪来？\n42:59 访谈100个用户，怎样问出真正的需求？\n47:40 用户意见那么多，最后该听谁的？\n52:22 大厂跑得这么快，她为什么还不焦虑？\n57:50 接下来的AI创业机会，她看好哪三类？",
@@ -10344,6 +10348,28 @@
       "thumbnail_url": "https://img.youtube.com/vi/Vptyc_v2tAs/hqdefault.jpg",
       "published_at": "2026-10-07",
       "metadata_verified_at": "2026-12-03T00:54:12.089709+00:00"
+    },
+    {
+      "source_id": "youtube-pnrovCRn3R8",
+      "video_id": "pnrovCRn3R8",
+      "source_type": "youtube",
+      "url": "https://www.youtube.com/watch?v=pnrovCRn3R8",
+      "title": "创业必看：董事会权力竟然这么大？",
+      "thumbnail_url": "https://img.youtube.com/vi/pnrovCRn3R8/mqdefault.jpg",
+      "published_at": "2023-12-28T14:28:11Z",
+      "view_count": 11089,
+      "description": "创业公司到了 B 轮以后，随着更多投资人进入股东名单，董事会席位和投票权也可能向投资人一侧倾斜。创始人能保留多少控制权，跟过往的创业成绩、手里的资金和融资时的谈判空间有关。如果创始人和投资人意见相左，独立董事的一票有时会决定结果。我们也聊了独立董事怎么选、现金和股权怎么给，以及谁来推荐人选为什么值得留意。\n\n从 OpenAI 董事会解雇 Sam Altman 谈起，我和周楠聊了董事会平时怎样给管理层提建议、监督公司，又为什么会在分歧无法调和时换掉创始人。我也提到，自己所在的创业公司开董事会时，董事会给过很多建议。\n\n周楠谈到两个技术型创始人被换掉的案例，具体故事出于当事人隐私已删去。这些经历改变了她后来评估创始人的方式。除了技术能力，她还看重创始人能否讲清楚公司在做什么、能否和董事会保持沟通，以及能否带好团队。\n\n嘉宾：周楠，高通创投合伙人\n\n具体的故事为了保护当事人的隐私，都删掉了\n\n章节：\n00:00 独立董事的报酬与创始人的功课\n00:33 周楠介绍与 OpenAI 董事会风波\n02:37 创业者为什么需要投资人和董事会\n06:51 创始人控制权如何随融资变化\n08:59 独立董事的选票、报酬与人选\n14:55 投资人如何进入董事会\n15:37 从意见分歧到解雇创始人\n17:52 两个创始人被换掉后的教训\n21:19 怎么从别人的案例和自己的实践中学习"
+    },
+    {
+      "source_id": "youtube-wUBsA5x3o44",
+      "video_id": "wUBsA5x3o44",
+      "source_type": "youtube",
+      "url": "https://www.youtube.com/watch?v=wUBsA5x3o44",
+      "title": "不被信任的数据工作，如何打开局面？",
+      "thumbnail_url": "https://img.youtube.com/vi/wUBsA5x3o44/mqdefault.jpg",
+      "published_at": "2023-09-16T15:32:32Z",
+      "view_count": 4083,
+      "description": "老板说要优化数据库，却不信任现有数据。Riley 在 Fortnite 实习时遇到过这个问题，做过一些数据交叉核对，但几组来源都没弄清的数字，即使对得上，也很难让人放心。她做过数据工程和软件工程，录这期时刚研究生毕业，即将去一家美国游戏公司做商业化产品经理。\n\n我们先聊为什么有数据支撑的结论也会被拒绝。有些决策者过去靠产品、设计或营销做成了业务，数据在他们的成功经验里分量有限。我也谈到在 Facebook 工作时，为什么能用数据验证产品的核心假设，以及在别的公司重建这套能力，需要怎样的基础设施、数据科学家和懂数据的管理者。\n\n回到 Riley 的任务，我建议先问清楚老板想改善哪个决策，再弄清楚他需要的数据能不能看到、能不能信、该怎么看。比如 YouTube 会把过去十个视频放在发布后同样长的时间里比较，让我看到新视频在相同阶段排第几。如果眼下的问题是数据不可信，可以先挑收入这样的关键指标，从报表的 SQL 沿着数据转换过程追到原始日志和生成它的代码。我们也聊到怎么拿一两个已经查到的案例，说明问题有多大，争取老板和相关同事的支持，并在排查过程中交付阶段性结果。\n\n嘉宾：Riley，即将入职美国一家游戏公司担任商业化产品经理\n\nedited by haoming\n\n章节：\n00:00 为什么有数据支撑的结论也会被拒绝\n00:40 Riley 从工程转向游戏商业化产品\n03:03 数据在产品决策里该占多大分量\n06:02 决策者为什么不信数据，团队又如何用数据达成共识\n07:40 统计和商科课之外，怎么练产品与商业判断\n10:41 老板让你优化数据库，先问清哪个决策\n15:21 分析系统该提供什么，拿 YouTube 后台举例\n18:41 老板不信数据，从关键指标追到源代码\n25:20 怎么拿具体案例争取排查时间和同事支持"
     }
   ],
   "appearances": [
@@ -11814,25 +11840,25 @@
     {
       "entity_id": "guest:zhou-nan",
       "source_id": "youtube-my_lMhlKLVk",
-      "index": 3,
+      "index": 4,
       "is_primary": true
     },
     {
       "entity_id": "guest:zhou-nan",
       "source_id": "youtube-VOyAMRk5WE0",
-      "index": 1,
-      "is_primary": false
-    },
-    {
-      "entity_id": "guest:zhou-nan",
-      "source_id": "youtube-ycof5TV2Z00",
       "index": 2,
       "is_primary": false
     },
     {
       "entity_id": "guest:zhou-nan",
+      "source_id": "youtube-ycof5TV2Z00",
+      "index": 3,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:zhou-nan",
       "source_id": "youtube-0R4hOezhHZo",
-      "index": 0,
+      "index": 1,
       "is_primary": false
     },
     {
@@ -11970,7 +11996,7 @@
     {
       "entity_id": "guest:riley-shu",
       "source_id": "youtube-1DsF0MItcp0",
-      "index": 6,
+      "index": 7,
       "is_primary": true
     },
     {
@@ -11982,13 +12008,13 @@
     {
       "entity_id": "guest:riley-shu",
       "source_id": "youtube-tJBv3kHZtzg",
-      "index": 7,
+      "index": 8,
       "is_primary": false
     },
     {
       "entity_id": "guest:riley-shu",
       "source_id": "youtube-o-RlaLqTdLQ",
-      "index": 2,
+      "index": 3,
       "is_primary": false
     },
     {
@@ -12000,19 +12026,19 @@
     {
       "entity_id": "guest:riley-shu",
       "source_id": "youtube-VS8sPFZFvbs",
-      "index": 5,
+      "index": 6,
       "is_primary": false
     },
     {
       "entity_id": "guest:riley-shu",
       "source_id": "youtube-4iKB7_YH1wc",
-      "index": 4,
+      "index": 5,
       "is_primary": false
     },
     {
       "entity_id": "guest:riley-shu",
       "source_id": "youtube-fy8bpHXqw6Q",
-      "index": 3,
+      "index": 4,
       "is_primary": false
     },
     {
@@ -12985,6 +13011,18 @@
       "entity_id": "guest:changxi-zheng",
       "source_id": "youtube-Vptyc_v2tAs",
       "index": 0,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:zhou-nan",
+      "source_id": "youtube-pnrovCRn3R8",
+      "index": 0,
+      "is_primary": false
+    },
+    {
+      "entity_id": "guest:riley-shu",
+      "source_id": "youtube-wUBsA5x3o44",
+      "index": 2,
       "is_primary": false
     }
   ],

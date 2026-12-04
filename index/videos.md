@@ -154,7 +154,7 @@
 | 2026-09-21 | [赚钱的机会，为什么总被自己分析没了？](https://www.youtube.com/watch?v=ub6OSZJSOMw) | [全文](../corpus/videos/20260921-ub6OSZJSOMw.md) | 会员 · 本人主讲 |
 | 2026-09-20 | [Jev 爆火之后，为什么连懂技术的人也会误判？](https://www.youtube.com/watch?v=j6KqLbMcFJs) | [原稿](../corpus/dialogues/youtube-j6KqLbMcFJs.json) | 对谈原稿 |
 | 2026-09-19 | [我终于不被短视频里的建议搞焦虑了](https://www.youtube.com/watch?v=xY-3n1jslOE) | [原稿](../corpus/dialogues/youtube-xY-3n1jslOE.json) | 对谈原稿 |
-| 2026-09-18 | [一个人管400个AI任务，已经是标配了？｜对话GitHub七万星的Orca创始人津晶](https://www.youtube.com/watch?v=LZlbXApG60E) | [原稿](../corpus/dialogues/youtube-LZlbXApG60E.json) | 对谈原稿 |
+| 2026-09-18 | [Orca CEO，分享硅谷AI高手们，如何管理数百AI为自己工作？](https://www.youtube.com/watch?v=LZlbXApG60E) | [原稿](../corpus/dialogues/youtube-LZlbXApG60E.json) | 对谈原稿 |
 | 2026-09-18 | [让AI替我办退款，我开了这几个设置](https://www.youtube.com/watch?v=irrHX0eLLdI) | [原稿](../corpus/dialogues/youtube-irrHX0eLLdI.json) | 对谈原稿 |
 | 2026-09-17 | [AI没能劝动我，却帮我把事做成了](https://www.youtube.com/watch?v=AawIGJaBwZ8) | — | 只有目录 |
 | 2026-09-15 | [职场不再奖励表演式工作，晋升要对结果负责](https://www.youtube.com/watch?v=FaeRWZOy4r8) | [全文](../corpus/videos/20260915-FaeRWZOy4r8.md) | 本人主讲 |
@@ -201,7 +201,7 @@
 | 2026-07-22 | [为了躲开AI，我差点去美国开餐馆，最后为什么卖起了课？](https://www.youtube.com/watch?v=RknuTsX1Afw) | [全文](../corpus/videos/20260722-RknuTsX1Afw.md) | 本人主讲 |
 | 2026-07-21 | [Codex“背着我”发了个帖，但我不怪她…](https://www.youtube.com/watch?v=NDBCOPAucvM) | [全文](../corpus/videos/20260721-NDBCOPAucvM.md) | 本人主讲 |
 | 2026-07-18 | [超线性增长难在“保持”，如何从一次做对到次次做对？](https://www.youtube.com/watch?v=OVDAZUGr8RI) | [全文](../corpus/videos/20260718-OVDAZUGr8RI.md) | 本人主讲 |
-| 2026-07-17 | [他的FDE团队从30人扩到100人，但为什么很多大厂工程师甚至不知道这个岗位？](https://www.youtube.com/watch?v=gsK1UTt0Qiw) | [原稿](../corpus/dialogues/youtube-gsK1UTt0Qiw.json) | 对谈原稿 |
+| 2026-07-17 | [AI 客服上线前，FDE 工程师要替客户解决什么？｜Cresta 的 Jove](https://www.youtube.com/watch?v=gsK1UTt0Qiw) | [原稿](../corpus/dialogues/youtube-gsK1UTt0Qiw.json) | 对谈原稿 |
 | 2026-07-17 | [FDE(Forward Deployed Engineer)是眼下最火的岗位，请一位真正的内行人来全面讲解一下](https://www.youtube.com/watch?v=MF30YbZCRbM) | [全文](../corpus/videos/20260717-MF30YbZCRbM.md) | 会员 · 对话 |
 | 2026-07-13 | [做什么才不会被AI取代？ #ai #事业](https://www.youtube.com/watch?v=TW6LjFc6dDw) | — | 只有目录 |
 | 2026-07-11 | [简历都被 AI 改得越来越像，招聘为什么反而更失灵？｜Jobright联合创始人Ethan](https://www.youtube.com/watch?v=zrypqOaq3nM) | [全文](../corpus/videos/20260711-zrypqOaq3nM.md) | 会员 · 对话 |
@@ -293,12 +293,12 @@
 | 2025-12-10 | [跟课代表连线](https://www.youtube.com/watch?v=5pma1N7WVdg) | [全文](../corpus/videos/20251210-5pma1N7WVdg.md) | 会员 · 对话 |
 | 2025-12-09 | [Gemini正在杀死Vibe Coding？未来什么样的AI人才最稀缺？](https://www.youtube.com/watch?v=oGDlQ1n1ZcE) | [全文](../corpus/videos/20251209-oGDlQ1n1ZcE.md) | 本人主讲 |
 | 2025-12-08 | [互联网的泡沫，五年后就都用上了](https://www.youtube.com/watch?v=RVeIVWaZ0sI) | [原稿](../corpus/dialogues/youtube-RVeIVWaZ0sI.json) | 对谈原稿 |
-| 2025-12-06 | [硅谷高管：裁员潮下，普通人的自救指南｜硅谷徐老师\_3/3](https://www.youtube.com/watch?v=F5-isewu-ww) | [原稿](../corpus/dialogues/youtube-F5-isewu-ww.json) | 对谈原稿 |
-| 2025-12-04 | [2026年，AI终于可以“无脑”使用了？｜硅谷徐老师\_1/3](https://www.youtube.com/watch?v=BRr5G2zNJGY) | [原稿](../corpus/dialogues/youtube-BRr5G2zNJGY.json) | 对谈原稿 |
+| 2025-12-06 | [硅谷高管：裁员潮下，普通人的自救指南｜硅谷徐老师（下）](https://www.youtube.com/watch?v=F5-isewu-ww) | [原稿](../corpus/dialogues/youtube-F5-isewu-ww.json) | 对谈原稿 |
+| 2025-12-04 | [2026年，AI终于可以“无脑”使用了？｜硅谷徐老师（上）](https://www.youtube.com/watch?v=BRr5G2zNJGY) | [原稿](../corpus/dialogues/youtube-BRr5G2zNJGY.json) | 对谈原稿 |
 | 2025-12-03 | [AI浏览器，才能让AI真正走入大众？｜把AI写进pitch deck，是十年前就在发生的事情｜只有2%的人真的有第一性原理？｜硅谷徐老师\_上](https://www.youtube.com/watch?v=HJ9dAkgPXIM) | [全文](../corpus/videos/20251203-HJ9dAkgPXIM.md) | 会员 · 对话 |
 | 2025-12-03 | [理解AI泡沫的规律，如何选公司，如何在工作中未雨绸缪｜硅谷徐老师访谈\_下](https://www.youtube.com/watch?v=c93Z3WrmQf0) | [全文](../corpus/videos/20251203-c93Z3WrmQf0.md) | 会员 · 对话 |
 | 2025-12-03 | [2015年AWS爆发，华尔街为何选择无视？](https://www.youtube.com/watch?v=TfKILDZTa2M) | [原稿](../corpus/dialogues/youtube-TfKILDZTa2M.json) | 对谈原稿 |
-| 2025-12-02 | [硅谷高管：AI大泡沫一定会破，但这是一件好事？\| 硅谷徐老师\_2/3](https://www.youtube.com/watch?v=knTP07tE89Y) | [原稿](../corpus/dialogues/youtube-knTP07tE89Y.json) | 对谈原稿 |
+| 2025-12-02 | [硅谷高管：AI大泡沫一定会破，但这是一件好事？｜硅谷徐老师（中）](https://www.youtube.com/watch?v=knTP07tE89Y) | [原稿](../corpus/dialogues/youtube-knTP07tE89Y.json) | 对谈原稿 |
 | 2025-11-26 | [2026，打工人如何布局，才能有效反脆弱？](https://www.youtube.com/watch?v=9vlSuEgPPec) | [全文](../corpus/videos/20251126-9vlSuEgPPec.md) | 本人主讲 |
 | 2025-11-25 | [（会员限免）我亲历的Meta电商失败史｜Marketplace 4](https://www.youtube.com/watch?v=S6-7haSvVho) | [全文](../corpus/videos/20251125-S6-7haSvVho.md) | 会员 · 本人主讲 |
 | 2025-11-19 | [微软Meta腾讯字节加起来，不如两年创业成长多？｜石扬\_下](https://www.youtube.com/watch?v=UTDLS_T2Ra4) | [原稿](../corpus/dialogues/youtube-UTDLS_T2Ra4.json) | 对谈原稿 |
