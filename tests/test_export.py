@@ -159,6 +159,33 @@ class ExportTests(unittest.TestCase):
                  if path.suffix in {".md", ".json", ".jsonl"} and MODULE.WECHAT_ID.search(path.read_text(encoding="utf-8"))]
         self.assertEqual(found, [])
 
+    def test_sections_another_person_wrote_about_themselves_are_left_out(self):
+        # A post can carry sections other people wrote about themselves: the five designers of the logo post each
+        # introduced themselves to the members (name, school, city, job search, LinkedIn). The post is published
+        # without those sections (decided 2026-12-04); the designs and their credits stay.
+        record = {"source_id": "circle-0", "heading_contains": "的自我介绍", "sections": 2, "marker": "[已省略；请查看原帖]"}
+        body = ("开头一段。\n\n## 甲的稿件\n\n[稿件.pdf](https://example.com/a)\n\n### **甲的自我介绍**\n\n我是甲，在找工作。\n\n"
+                "#### 联系方式\n\n领英：https://example.com/in/a\n\n## 乙的稿件\n\n### 乙** 的自我介绍**\n\n我是乙。\n\n网站：example.com")
+        result = MODULE.omit_third_party_sections(body, record)
+        self.assertEqual(result, "开头一段。\n\n## 甲的稿件\n\n[稿件.pdf](https://example.com/a)\n\n[已省略；请查看原帖]\n\n"
+                                 "## 乙的稿件\n\n[已省略；请查看原帖]")
+        with self.assertRaisesRegex(ValueError, "expected 3 sections"):
+            MODULE.omit_third_party_sections(body, {**record, "sections": 3})
+
+    def test_published_posts_follow_the_third_party_sections_policy(self):
+        root = Path(__file__).resolve().parents[1]
+        records = MODULE.load_third_party_sections()
+        self.assertIn("circle-14240000", records)
+        for record in records.values():
+            text = (root / record["path"]).read_text(encoding="utf-8")
+            self.assertIn(f'id: "{record["source_id"]}"', text)
+            headings = [line for line in text.split("\n") if line.startswith("#") and record["heading_contains"] in line]
+            self.assertEqual(headings, [], record["path"])
+            self.assertEqual(text.count(record["marker"]), record["sections"], record["path"])
+        logo = (root / records["circle-14240000"]["path"]).read_text(encoding="utf-8")
+        for left in ("linkedin.com/in/", "framer.website", "carl2043", "open to work", "正在寻找"):
+            self.assertNotIn(left, logo)
+
     def test_first_party_sanitizer_removes_local_paths(self):
         source = "本地文件在 /Users/example/private/project/notes.md 和 C:\\Users\\example\\secret.txt"
         result = MODULE.sanitize_first_party_text(source)

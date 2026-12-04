@@ -303,6 +303,40 @@ def sanitize_first_party_text(value: str, *, comment: bool = False) -> str:
     return value.strip()
 
 
+THIRD_PARTY_SECTIONS_PATH = ROOT / "config" / "third-party-sections-policy.json"
+
+
+def load_third_party_sections(path: Path = THIRD_PARTY_SECTIONS_PATH) -> dict[str, dict[str, Any]]:
+    return {record["source_id"]: record for record in json.loads(path.read_text(encoding="utf-8"))["records"]}
+
+
+def omit_third_party_sections(body: str, record: dict[str, Any]) -> str:
+    """Leave out the sections of a post that another person wrote about themselves.
+
+    A section runs from a heading that carries the record's heading_contains to the next heading of the
+    same or a higher level, and is replaced by the record's marker. The number found must be the number
+    the policy expects, so a post that was edited is noticed instead of being published differently.
+    """
+    kept: list[str] = []
+    level = found = 0
+    for line in body.split("\n"):
+        heading = re.match(r"(#{1,6})[ \t]+\S", line)
+        if level and heading and len(heading.group(1)) <= level:
+            level = 0
+        if not level and heading and record["heading_contains"] in line:
+            level = len(heading.group(1))
+            found += 1
+            kept.extend([record["marker"], ""])
+        elif not level:
+            kept.append(line)
+    if found != record["sections"]:
+        raise ValueError(
+            f"{record['source_id']}: expected {record['sections']} sections with "
+            f"{record['heading_contains']!r} in a heading, found {found}"
+        )
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(kept)).strip()
+
+
 def comment_effective_text(value: str) -> str:
     value = EMAIL.sub("", value)
     value = MAINLAND_PHONE.sub("", value)
@@ -492,6 +526,7 @@ def export_community_posts(
         if record.get("is_yuzheng") and record.get("author") == YUZHENG_NAME
     }
     space_by_slug = {space.get("slug"): space for space in spaces.values()}
+    third_party_sections = load_third_party_sections()
     merged: dict[int, dict[str, Any]] = {}
     for raw in author_records:
         if raw.get("author") != YUZHENG_NAME:
@@ -576,6 +611,8 @@ def export_community_posts(
         visibility_counts[visibility] = visibility_counts.get(visibility, 0) + 1
         body = record.get("body_markdown") or record.get("body") or ""
         body = sanitize_first_party_text(str(body))
+        if f"circle-{record['id']}" in third_party_sections:
+            body = omit_third_party_sections(body, third_party_sections[f"circle-{record['id']}"])
         if not body:
             raise ValueError(f"circle-{record['id']}: first-party post has no body")
         filename = article_filename(record)

@@ -88,7 +88,7 @@
     },
     "CC0-1.0": {
       "text": "LICENSES/CC0-1.0.txt",
-      "files": 52
+      "files": 53
     },
     "LicenseRef-Lizheng-Reference-Use-1.0": {
       "text": "LICENSES/LicenseRef-Lizheng-Reference-Use-1.0.md",
@@ -112,8 +112,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 6634,
-      "sha256": "2f5a382da3b1498814236669811c06e66c54ba22176aed140f46bb4e9cef9132",
+      "bytes": 6755,
+      "sha256": "1cb402a33829cd5ce1fd6b85d252126a087f1f5a0c2af5acee1c9d6f972e2523",
       "license": "MIT"
     },
     {
@@ -190,8 +190,8 @@
     },
     {
       "path": "REUSE.toml",
-      "bytes": 49739,
-      "sha256": "b58a3b129e4a3d70b2f7f2791a0458690ee4fd4b9bddfb8878bfcf7247476fe7",
+      "bytes": 49784,
+      "sha256": "4da8fcabbeff1a39adcc907a9efec6b89dccabe6641f969c7f2bf44b9884e131",
       "license": null
     },
     {
@@ -402,6 +402,12 @@
       "path": "config/speaker-names.json",
       "bytes": 415,
       "sha256": "a7fb54f8cc37d34b6d1d5e6fa2358076ca189fc3cf7a7f8c9081acd3e3e42b60",
+      "license": "CC0-1.0"
+    },
+    {
+      "path": "config/third-party-sections-policy.json",
+      "bytes": 1134,
+      "sha256": "7ff5d0d46551852c8f0942038223f0c54e2fd15d5e46f15ed1da39e83e694691",
       "license": "CC0-1.0"
     },
     {
@@ -3088,8 +3094,8 @@
     },
     {
       "path": "corpus/community-posts/20240825-logo-14240000.md",
-      "bytes": 8314,
-      "sha256": "2beb299f60a8d30a9bcfe6bb19cfd8f0d66154ec67be345001d0836558474c32",
+      "bytes": 4790,
+      "sha256": "da0dcad426699466b630a0a8b341bd753b5cd83b8401ee1a65eda01df52baa1e",
       "license": "CC-BY-4.0"
     },
     {
@@ -11326,8 +11332,8 @@
     },
     {
       "path": "docs/privacy-and-rights.md",
-      "bytes": 10000,
-      "sha256": "c7d8fae30beffd87fc32286e4eafe2cb842c4c04f750b30d1549c55c9458b65f",
+      "bytes": 10321,
+      "sha256": "9b4bed7aba011eb05d70b122e7b405c434786b66002e652cc838add24f013150",
       "license": "MIT"
     },
     {
@@ -11464,8 +11470,8 @@
     },
     {
       "path": "scripts/export_public_corpus.py",
-      "bytes": 57188,
-      "sha256": "8066770669b483e51f63fae23b53a8be768639d0b975302228797a99b27a5cec",
+      "bytes": 58929,
+      "sha256": "2330d207df8403902edaca0b5d2ef2a218f2dd27c26978e02724143e2cc918b3",
       "license": "MIT"
     },
     {
@@ -11632,8 +11638,8 @@
     },
     {
       "path": "tests/test_export.py",
-      "bytes": 16228,
-      "sha256": "281d159286e8eec5f0580d62bed2604bf005fb9702e1c95cd3ee6913b347a694",
+      "bytes": 18446,
+      "sha256": "5b938a314bf05e8a6cfa236a3f8c9074a8bd61b6257bb11d7bd931adfc152535",
       "license": "MIT"
     },
     {

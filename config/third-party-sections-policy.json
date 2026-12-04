@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "purpose": "leave-out-sections-of-a-first-party-post-that-another-person-wrote-about-themselves",
+  "rule": "A first-party post is published whole except for the sections listed here. A section runs from a heading that carries heading_contains to the next heading of the same or a higher level; the export writes the marker in its place. The original post is not changed.",
+  "records": [
+    {
+      "source_id": "circle-14240000",
+      "path": "corpus/community-posts/20240825-logo-14240000.md",
+      "heading_contains": "的自我介绍",
+      "sections": 5,
+      "marker": "[这位设计师的自我介绍和联系方式已省略；请查看原帖]",
+      "decided": "2026-12-04",
+      "basis": "会员区帖子。五位参加比稿的设计师各写了一段自我介绍（姓名或昵称、学校、所在城市、任职和求职状态、领英和个人网站），是他们写给社区成员看的。docs/privacy-and-rights.md 第三道门：不连带复制成员身份和联系方式。立正 2026-12-04 确认从公开副本里拿掉，原帖不动。设计稿和署名保留。"
+    }
+  ]
+}

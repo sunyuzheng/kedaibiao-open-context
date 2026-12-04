@@ -55,6 +55,7 @@ path = [
   "config/release-snapshot.json",
   "config/source-section-layers.json",
   "config/speaker-names.json",
+  "config/third-party-sections-policy.json",
   "config/values-conversations-policy.json",
   "config/video-rights-overrides.json",
   "config/video-transcript-allowlist.txt",
