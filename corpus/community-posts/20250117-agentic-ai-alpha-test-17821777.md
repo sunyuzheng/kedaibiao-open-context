@@ -6,7 +6,7 @@ source_type: "knowledge-bank"
 source_url: "https://www.superlinear.academy/c/ai-resources/agentic-ai-alpha-test"
 published_at: "2025-01-17T04:43:28.564Z"
 updated_at: "2026-09-30T16:43:13.511Z"
-snapshot_at: "2026-09-30"
+snapshot_at: "2026-12-04"
 community_space: "Knowledge Bank"
 community_space_slug: "ai-resources"
 source_visibility: "public"
@@ -35,7 +35,7 @@ source_context: "Dated published post or reply; preserve the distinction between
 
 **注（2026年9月）：**这是2025年1月的课程公告，文中的价格、优惠、权益与截止日期均已失效，请以课程页当前信息为准。
 
-我和鸭哥全新制作的[#选修 · Agentic AI · 原理实践](https://www.superlinear.academy/c/agentic-ai) 上线了！
+我和鸭哥全新制作的[#老版 · Agentic AI · 已停更](https://www.superlinear.academy/c/agentic-ai) 上线了！
 
 课程有3章、16节课，7集视频课程，视频时长接近2个小时。这期课程MSRP是$149，但会有$50的coupon，所以你应该可以用$99的价格买到。
 

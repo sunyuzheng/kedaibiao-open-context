@@ -5,8 +5,8 @@ author: "Yuzheng Sun"
 source_type: "knowledge-bank"
 source_url: "https://www.superlinear.academy/c/ai-resources/ai-builders-learning-path"
 published_at: "2026-09-20T22:26:48.635Z"
-updated_at: "2026-10-02T04:35:42.143Z"
-snapshot_at: "2026-10-03"
+updated_at: "2026-10-25T00:56:57.310Z"
+snapshot_at: "2026-12-04"
 community_space: "Knowledge Bank"
 community_space_slug: "ai-resources"
 source_visibility: "public"
@@ -250,7 +250,7 @@ Jev不是一个孤立的例子。我们过去讨论MCP、RAG、Agent框架时，
 
 资料更多、不能一次读完时，我们更推荐先试markdown + search + 智能routing：保留文档结构，让AI按问题选择文件、搜索和补读。这里的best alternative，往往比先搭一套固定的切片检索流程更简单，也更能保留理解所需的上下文。
 
-如果问题还需要多轮查找、交叉验证或统计，就让Agent自行安排这些步骤；这就是Agentic RAG。我们在AI Architect里有专门章节：[#AI 架构师视角：为你的数据设计一个“灵魂” / The AI Architect's Lens: Designing a Soul for Your Data](https://www.superlinear.academy/c/aa/sections/812396/lessons/3089136)
+如果问题还需要多轮查找、交叉验证或统计，就让Agent自行安排这些步骤；这就是Agentic RAG。我们在AI Architect里有专门章节：[#先定用途：查事实，还是找规律 / Decide the Purpose First: Look Up Facts or Find Patterns](https://www.superlinear.academy/c/aa/sections/812396/lessons/3089136)
 
 ### 5.3 Agent框架（比如LangChain）：省下几行代码，也可能锁定一整套假设
 

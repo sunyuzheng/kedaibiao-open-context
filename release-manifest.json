@@ -118,8 +118,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 29642,
-      "sha256": "3d55b62a85eef0886f3045e4f56842b55cfb7425962c1d58a429734eb9219f1a",
+      "bytes": 32219,
+      "sha256": "54ec346095072d3191061e13556ea9f8b204b33d3163810aa8a8d5bbbbb38554",
       "license": "MIT"
     },
     {
@@ -215,7 +215,7 @@
     {
       "path": "catalog/community-posts.jsonl",
       "bytes": 373132,
-      "sha256": "ea728c73bb031071b0a5092a88214f4afee6213b3c9fb8568971bcc140fb8c16",
+      "sha256": "9b2afc306f7a8d378cae4b5e33be56ab00cdeded570c3f1cb678769b472f0b87",
       "license": "CC0-1.0"
     },
     {
@@ -281,7 +281,7 @@
     {
       "path": "catalog/knowledge-bank.jsonl",
       "bytes": 179367,
-      "sha256": "999ab4089044cbec48db92a182007b91b4adedd3ac04140429a5b55b26c4c539",
+      "sha256": "63bf2d010882843ab7c947e3741c3db024d3278089d46ea721b9537ec0d81abc",
       "license": "CC0-1.0"
     },
     {
@@ -3004,8 +3004,8 @@
     },
     {
       "path": "corpus/community-posts/20240806-2024-8-6-13759719.md",
-      "bytes": 3530,
-      "sha256": "dbdc05f55dea086c506b3e29c73e93d03a4f4602bd943f1d662567e2bb47290a",
+      "bytes": 3506,
+      "sha256": "23492f76204f06118fe943e13d66014f60f2c2e6db5d8a8ee4265b168c909e59",
       "license": "CC-BY-4.0"
     },
     {
@@ -3022,8 +3022,8 @@
     },
     {
       "path": "corpus/community-posts/20240806-superlinear-13760223.md",
-      "bytes": 3073,
-      "sha256": "17a68406033d9621448521af7e5e662a821349620bb98076232a37412247fe00",
+      "bytes": 2629,
+      "sha256": "e7d31f616687000a897cd4466d894c7a0f166868cfee3989259614adcfade3ea",
       "license": "CC-BY-4.0"
     },
     {
@@ -3202,8 +3202,8 @@
     },
     {
       "path": "corpus/community-posts/20241022-ai-9f974f-15783200.md",
-      "bytes": 6194,
-      "sha256": "ca63748177b76afe00a418deeffdea92588e334a9b91f45da939789292f5f014",
+      "bytes": 5430,
+      "sha256": "7595d01582dc8662705a08e0f3137c01c4941ea875e99fd9a0792559a466818b",
       "license": "CC-BY-4.0"
     },
     {
@@ -3274,8 +3274,8 @@
     },
     {
       "path": "corpus/community-posts/20241219-launching-a-new-module-agentic-ai-17177994.md",
-      "bytes": 3681,
-      "sha256": "658ff823d46ab1877ac1e4fdb040ff1bfc1a6d1fba630bc9b4a6b77450d91e44",
+      "bytes": 3879,
+      "sha256": "a6b5602579ac72d3658122203dbbcce8c650920d7a327bf75018a020c093bc91",
       "license": "CC-BY-4.0"
     },
     {
@@ -3304,8 +3304,8 @@
     },
     {
       "path": "corpus/community-posts/20241228-ai-builders-17324739.md",
-      "bytes": 3137,
-      "sha256": "15e28ee1ad1ce5da18b690cdceeda623ee608f2df4382e3160c9711b932a991d",
+      "bytes": 2879,
+      "sha256": "7689452c3a1da8c51a9a22bdefd5f6ef3c7bb9e6821d4db7748fb8b782d3fb26",
       "license": "CC-BY-4.0"
     },
     {
@@ -3322,8 +3322,8 @@
     },
     {
       "path": "corpus/community-posts/20250117-agentic-ai-alpha-test-17821777.md",
-      "bytes": 5888,
-      "sha256": "5f64be03bd7e3d6f33eba38d78f9149611d88a4e7fff81e090417df949cc6d05",
+      "bytes": 5885,
+      "sha256": "28966bd6850403069633525dd630b0523ecea4ea4df915b519876c9a50b9285c",
       "license": "CC-BY-4.0"
     },
     {
@@ -3334,8 +3334,8 @@
     },
     {
       "path": "corpus/community-posts/20250124-ai-agents-18037367.md",
-      "bytes": 16513,
-      "sha256": "bfaed7239e4dcf5e50c9951b4fde1ee4b4d5ab4664b05bd1df0e05b8a8e3061d",
+      "bytes": 16510,
+      "sha256": "457ef4a9cc108a07f9a1682035d540f0a52a584457aa0e7bacd926aa973e81e1",
       "license": "CC-BY-4.0"
     },
     {
@@ -3352,8 +3352,8 @@
     },
     {
       "path": "corpus/community-posts/20250202-o3-vs-cursor-18293155.md",
-      "bytes": 10475,
-      "sha256": "244da1ab6454dd53ca4c33bcca5302ac6ab7054075cae94c75b5732416339c45",
+      "bytes": 10472,
+      "sha256": "bfd7b7f6fc427dd08d6854435ab1e2e9316be4b9a118b888717b258e98f1b4e9",
       "license": "CC-BY-4.0"
     },
     {
@@ -3526,8 +3526,8 @@
     },
     {
       "path": "corpus/community-posts/20251025-2025-10-24-ai-26305018.md",
-      "bytes": 14524,
-      "sha256": "00217f022330a283cb8e7f8d4eb36e7371e9a0c67caa7fd73dc62634c5528706",
+      "bytes": 14355,
+      "sha256": "77df6be47fe4a616efc69610a55f129c38b8b2ba962270fb621f31d4c92e8518",
       "license": "CC-BY-4.0"
     },
     {
@@ -3538,8 +3538,8 @@
     },
     {
       "path": "corpus/community-posts/20251103-book-26549642.md",
-      "bytes": 3780,
-      "sha256": "fcb3d56e2d1dab5b9aa467179da3b993768e50e10dd29575b7beca69c80f0bd6",
+      "bytes": 2969,
+      "sha256": "b4345496ec82316612c753020a07007f866779fc270b89191a5c2451ffabec50",
       "license": "CC-BY-4.0"
     },
     {
@@ -3556,8 +3556,8 @@
     },
     {
       "path": "corpus/community-posts/20251117-growth-book-27004351.md",
-      "bytes": 40136,
-      "sha256": "d13e27e67fdd7d55c77ed8963a0b4b87d6cbc9579229dcaf8f1d1ff7f30af49c",
+      "bytes": 40034,
+      "sha256": "7c0d8755330d7dce01e31582f28bdaf2d81e4f7b679e4d0c98e0e095ed214fec",
       "license": "CC-BY-4.0"
     },
     {
@@ -3646,8 +3646,8 @@
     },
     {
       "path": "corpus/community-posts/20260125-superlinear-ai-28982640.md",
-      "bytes": 10740,
-      "sha256": "b4fc9a7058d0e7f7b0a4a4907f558bc858bbb2fc0334afb631ee5ebdbc7d68d3",
+      "bytes": 10437,
+      "sha256": "8aee2ce6a04a8d6d1c4d496abeb07d15a34a935e34f59255fd559cd91413fb28",
       "license": "CC-BY-4.0"
     },
     {
@@ -3736,8 +3736,8 @@
     },
     {
       "path": "corpus/community-posts/20260317-interview-30745863.md",
-      "bytes": 9191,
-      "sha256": "36bb54be67e94b5bcf7a767de30c3ffb3c56db8111d68cf96226535e8a61cdbd",
+      "bytes": 9175,
+      "sha256": "d14658d6446f8e040b60847a185a5d808c4fb5ea2e679994c07279183e9590f0",
       "license": "CC-BY-4.0"
     },
     {
@@ -3832,8 +3832,8 @@
     },
     {
       "path": "corpus/community-posts/20260409-ai-build-with-ai-4-31509163.md",
-      "bytes": 3329,
-      "sha256": "d2c8329ded64be2cb715ea872b1a59653728391477c15e65f4cad947518c4b0b",
+      "bytes": 3493,
+      "sha256": "de05b931264e209495565a05cb4fd2f296125a54abb8b33173f8a778f35fa5c7",
       "license": "CC-BY-4.0"
     },
     {
@@ -3898,8 +3898,8 @@
     },
     {
       "path": "corpus/community-posts/20260425-101-32005619.md",
-      "bytes": 10784,
-      "sha256": "6a40581ff0ca75a9f1581cf9c0a08b82ec700b7d3c7fd31315b708fb914ca69f",
+      "bytes": 11840,
+      "sha256": "3dffef5cc97d952b92baeaad7c93195703c16bd89e28ddeda3b08c95246d92b1",
       "license": "CC-BY-4.0"
     },
     {
@@ -4102,14 +4102,14 @@
     },
     {
       "path": "corpus/community-posts/20260703-lancedb-34200065.md",
-      "bytes": 23017,
-      "sha256": "fd286a33080264107320f2d34dc8c5521e39c13df742901b89a01b95c20fdf30",
+      "bytes": 23167,
+      "sha256": "7f6e4e14f0680c4f8b30a7c676b9e9bb12d5c11c608a414e6ab09443440eaaae",
       "license": "CC-BY-4.0"
     },
     {
       "path": "corpus/community-posts/20260713-stay-superlinear-34456888.md",
-      "bytes": 11746,
-      "sha256": "766189cd2d1117799073752ec984d8a655c433788eb02958a21e506f3f8d4b89",
+      "bytes": 11946,
+      "sha256": "f6baff9eff4c306132b546d45e150f35c239a7a5bc9f7ba88e9f07791cda91eb",
       "license": "CC-BY-4.0"
     },
     {
@@ -4138,8 +4138,8 @@
     },
     {
       "path": "corpus/community-posts/20260715-demo-day-topic-34544845.md",
-      "bytes": 2861,
-      "sha256": "ce3b0e4fdf811188c2297537d66afbd39c1900b48b64ee5d5679f57afbf36330",
+      "bytes": 2174,
+      "sha256": "a3d0e78a6de6dc389b5b1c3d0055853b974a2204c9d5c579c8a83ad209cb9342",
       "license": "CC-BY-4.0"
     },
     {
@@ -4150,14 +4150,14 @@
     },
     {
       "path": "corpus/community-posts/20260715-share-your-projects-34543569.md",
-      "bytes": 4803,
-      "sha256": "a5a0beda593d2f3bdbbe9bd368b00c6c6484641e91afe54c3cd0721118e01809",
+      "bytes": 3922,
+      "sha256": "95dd0fa3516651125b3abd2fa034afcc858bda9359d6fa4558612efd696d3fbf",
       "license": "CC-BY-4.0"
     },
     {
       "path": "corpus/community-posts/20260715-tools-34544617.md",
-      "bytes": 1958,
-      "sha256": "a87ccd94ab744b447e3398a13a86f2648a38c1ff36c10d0f5ceea51823532538",
+      "bytes": 3236,
+      "sha256": "e84e0fa1cb819cfd777f514e57fca252b52565a554c66c27bf9c36f2643c3d50",
       "license": "CC-BY-4.0"
     },
     {
@@ -4174,8 +4174,8 @@
     },
     {
       "path": "corpus/community-posts/20260725-stay-soft-open-34824757.md",
-      "bytes": 9082,
-      "sha256": "e6aa75b3da3582d1c8335e7ed14a5c3cebda127cc7d5f21b4758113a895a7d7d",
+      "bytes": 9252,
+      "sha256": "eaf9d7d9318256d8119e21d4e722e43e6dd736e3e9c87fe3c1baede413149987",
       "license": "CC-BY-4.0"
     },
     {
@@ -4474,8 +4474,8 @@
     },
     {
       "path": "corpus/community-posts/20260920-ai-builders-learning-path-36380668.md",
-      "bytes": 35924,
-      "sha256": "76e70e05668488df6fb1b1c0bea71845f6382a0e6eb80c96b9e1a5467b3bf3a4",
+      "bytes": 35907,
+      "sha256": "439cc1722746741c45121f4962397cbc2d47d278fcfb9616528a7b7761cd9620",
       "license": "CC-BY-4.0"
     },
     {
@@ -4504,8 +4504,8 @@
     },
     {
       "path": "corpus/community-posts/20261002-ask-lizheng-37030030.md",
-      "bytes": 6069,
-      "sha256": "04a3430c3ca53694007ac2d01066e6890bb5d59ba6e209fcb7ddba777f59e5d3",
+      "bytes": 6268,
+      "sha256": "ffde035c2fe032521e361db5ce661da4be3803b9fcf2f2cec5e09eb1b20ddadb",
       "license": "CC-BY-4.0"
     },
     {

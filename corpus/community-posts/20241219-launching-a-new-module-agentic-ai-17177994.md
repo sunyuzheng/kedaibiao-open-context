@@ -5,8 +5,8 @@ author: "Yuzheng Sun"
 source_type: "knowledge-bank"
 source_url: "https://www.superlinear.academy/c/ai-resources/launching-a-new-module-agentic-ai"
 published_at: "2024-12-19T09:46:19.563Z"
-updated_at: "2025-01-04T19:01:08.099Z"
-snapshot_at: "2026-08-30"
+updated_at: "2026-12-04T20:40:56.565Z"
+snapshot_at: "2026-12-04"
 community_space: "Knowledge Bank"
 community_space_slug: "ai-resources"
 source_visibility: "public"
@@ -32,6 +32,8 @@ source_context: "Dated published post or reply; preserve the distinction between
 <!-- provenance:end -->
 
 > 原文：[Launching a new module -- Agentic AI](https://www.superlinear.academy/c/ai-resources/launching-a-new-module-agentic-ai) · 发布于 2024-12-19 · 原始空间公开可见。本文保留发表时语境；其中第三方引文、发言、链接与商标不随正文重新授权。
+
+**Note (December 2026): **This is a course announcement from December 2024. The prices, discounts, benefits and deadlines in it no longer apply. Please see the course page for current information.
 
 Recently, with the release of Cursor Agent, Windsurf, and Devin, Agentic AI is gaining a lot of momentum. After testing these tools as they launched, we found that while they're not yet perfect, their potential is enormous. We believe that in 2025, exploring Agentic AI will be a must for everyone.
 

@@ -1,5 +1,17 @@
 # 更新记录
 
+## 2026-12-04 把23篇社区帖子换成原帖现在的正文
+
+把这里存的286篇帖子和原帖现在的页面比了一遍。184篇有公开页面，其中23篇的正文落后于原帖，这次换成现在的版本；标题、链接和所在空间都没变。
+
+- [《Superlinear Academy 101｜产品、权益与社区地图》](corpus/community-posts/20260425-101-32005619.md)：原来存的是8月30日的版本，写着四门课、“两年半，13期”。现在是三门课、“三年、14期”，社区地图按左侧栏的分组重排。
+- 6篇里讲当时情况的句子已经从原帖删掉，这里跟着删：限时开放注册、“社区虽然有门槛”、已经截止的促销价、旧折扣码、已经结束的报名链接和候补名单说明。见[《从焦虑AI到驾驭AI，需要环境与行动的滋养》](corpus/community-posts/20260125-superlinear-ai-28982640.md)、[《社群规则（2024.8.6版本）》](corpus/community-posts/20240806-2024-8-6-13759719.md)、[《真本事》新书上市](corpus/community-posts/20251103-book-26549642.md)、[Growth Data Analytics Playbook两章预览](corpus/community-posts/20251117-growth-book-27004351.md)、[访谈田渊栋博士的总结](corpus/community-posts/20251025-2025-10-24-ai-26305018.md)、[《AI课程介绍｜如何学习？》](corpus/community-posts/20241022-ai-9f974f-15783200.md)。
+- 4篇旧公告的最上面多了一句“注（2026年12月）”，说明文中的价格、权益和日期后来有调整，以课程页和会员页为准：[Build with AI第十二期报名截止](corpus/community-posts/20260409-ai-build-with-ai-4-31509163.md)、[Launching a new module -- Agentic AI](corpus/community-posts/20241219-launching-a-new-module-agentic-ai-17177994.md)、[《我们要做一个年费会员社区，叫 Stay Superlinear》](corpus/community-posts/20260713-stay-superlinear-34456888.md)、[7月25日的社区更新](corpus/community-posts/20260725-stay-soft-open-34824757.md)。
+- 5个板块的置顶说明在11月改短过，换成现在的写法：自我介绍、Knowledge Bank、Share Your Projects、活动回放、工具箱。
+- 另外7篇是作者后来改的几处字句，或者原帖里引用的课程、课目改了名字，比如“选修 · Agentic AI · 原理实践”现在叫“老版 · Agentic AI · 已停更”。
+
+没有比的：101篇会员空间的帖子没有公开页面，这次只换了上面列出的1篇。另有9篇只差链接写法和标点，没有动。目录里这23篇的更新日期改成原帖的修改日期，别的字段没有变。
+
 ## 2026-12-02 同步社区文章、节目与课程页面
 
 社区新增33篇立正账号发表的文字（31篇公开空间、2篇会员空间）。[帖子目录](index/community-posts.md)标出17篇节选，保留作者原文和对应的原帖入口。回放页的伴读按整理稿检索。[做客目录](catalog/guest-appearances.jsonl)补入《小火车商业进化论》和《离钱近一点》的本次回放。中文 Knowledge Bank 另补了3篇其他作者文章的署名和原帖链接。
