@@ -4,8 +4,8 @@ title: "超线性学院年费会员页：会员这一年有什么、两位联合
 author: "Yuzheng Sun"
 publisher: "Yuzheng Sun"
 original_author: "Yuzheng Sun"
-snapshot_at: "2026-12-02"
-published_at: "2026-12-02"
+snapshot_at: "2026-12-04"
+published_at: "2026-12-04"
 content_status: "current"
 rights_scope: "first-party"
 license: "CC-BY-4.0"
@@ -33,7 +33,7 @@ attribution_note: "超线性学院官方页面上的文字，由立正和鸭哥�
 
 # 超线性学院年费会员页：会员这一年有什么、两位联合创始人、价格、适合谁
 
-> 原页面：[https://stay.superlinear.academy/](https://stay.superlinear.academy/) · 本份文字取自 2026-12-02 的页面。
+> 原页面：[https://stay.superlinear.academy/](https://stay.superlinear.academy/) · 本份文字取自 2026-12-04 的页面。
 
 超线性学院 · 立正和鸭哥的年费会员
 
@@ -43,11 +43,11 @@ attribution_note: "超线性学院官方页面上的文字，由立正和鸭哥�
 
 给你
 
-每天Deep News拆AI热点、 · 每月直播答疑、 · 每年12+场闭门大师课、 · 会员课程
+每天Deep News拆AI热点、每月直播答疑、每年12+场闭门大师课、会员课程
 
 给你的AI年费
 
-鸭哥挑过、自己在用的 · 90多份Skills， · API聚合和一键部署
+鸭哥挑过、自己在用的90多份Skills，API聚合和一键部署
 
 查看会员方案 先看包含什么
 
@@ -301,7 +301,7 @@ AI Coding课程目录
 前腾讯总监
 早期成员，团队后被OpenAI收购
 
-全网40万+人关注，对谈过150多位嘉宾（樊登、 · 贾扬清、 · 田渊栋……）；腾讯、 · 小红书、 · 美团 · 请他讲过AI。课程已服务3,000+付费学员。
+全网40万+人关注，对谈过150多位嘉宾（樊登、贾扬清、田渊栋……）；腾讯、小红书、美团请他讲过AI。课程已服务3,000+付费学员。
 
 联合创始人
 
@@ -310,7 +310,7 @@ AI Coding课程目录
 王言 · 哥伦比亚大学电气工程博士
 论文近40篇，覆盖AI全顶会
 
-把模型和系统一层层拆开：为什么能用， · 哪里会坏。 · 把研究和工程经验带进教学。
+把模型和系统一层层拆开：为什么能用，哪里会坏。把研究和工程经验带进教学。
 
 ## 更多背景与经历
 
@@ -373,7 +373,7 @@ $299
 
 - 想先看看？ · 免费社区：3万多人在这里认真用AI做事，免费进。先逛免费社区
 
-- 想系统学会？ · AI Builders 2027：三门课一次买、终身有，含12个月会员。 · 了解课程
+- 想系统学会？ · AI Builders 2027：三门课一次买、终身有，含12个月会员。了解课程
 
 - 想持续练、有人交流？ · Stay Superlinear会员：每天Deep News，每月直播答疑和闭门大师课，会员期内能学AI Coding和《真本事》；年费另有给AI用的Skills和Builder Space。不含AI Builders核心课和AI Architect项目课。首次买会员后14天内想换成课程，本次会员费退给你。
 

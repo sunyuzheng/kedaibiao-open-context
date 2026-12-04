@@ -4,8 +4,8 @@ title: "AI Builders 2027课程页：三门课学什么、怎么学、价格、�
 author: "Yuzheng Sun"
 publisher: "Yuzheng Sun"
 original_author: "Yuzheng Sun"
-snapshot_at: "2026-12-02"
-published_at: "2026-12-02"
+snapshot_at: "2026-12-04"
+published_at: "2026-12-04"
 content_status: "current"
 rights_scope: "first-party"
 license: "CC-BY-4.0"
@@ -33,7 +33,7 @@ attribution_note: "超线性学院官方页面上的文字，由立正和鸭哥�
 
 # AI Builders 2027课程页：三门课学什么、怎么学、价格、两位老师和常见问题
 
-> 原页面：[https://ai-builders.com/](https://ai-builders.com/) · 本份文字取自 2026-12-02 的页面。
+> 原页面：[https://ai-builders.com/](https://ai-builders.com/) · 本份文字取自 2026-12-04 的页面。
 
 ### 同样的AI， 为什么有人用得更好？
 
@@ -53,21 +53,11 @@ attribution_note: "超线性学院官方页面上的文字，由立正和鸭哥�
 
 知道什么值得做
 
-再往下 · 直觉的来处
-
-世界模型
-
-知道一动手会怎样
-
-手艺
-
-好不好，一眼看得出
-
 学完，任何AI工具，到你手里都好用。
 
 AI Builders 2027：三门自学课，零基础一个晚上也能上手，约40小时学完主课。一次购买，终身迭代。
 
-看课程与价格 · 先看学什么
+看课程与价格
 
 $1,048或¥6,999。14天无理由退款。
 
@@ -260,6 +250,16 @@ AI Builders教材今年11月刚整本重写，现在买到的就是新版；另�
 #### 产品直觉跟立正练
 
 知道什么值得做。这份判断是在创业和商业里练出来的：在腾讯带过30人团队，是OpenAI收购团队的早期成员，又创办超线性学院，做到3,000多位付费学员。
+
+再往下 · 直觉的来处
+
+世界模型
+
+知道一动手会怎样
+
+手艺
+
+好不好，一眼看得出
 
 老师自己也在做 · 问问立正：能直接向立正提问的AI应用。 · 它的六个关键决定，各对应AI Architect里的一课。去问一个问题 · 这些方法也讲给企业 · 腾讯、美团、小红书、Pinterest、DoorDash · 看两位老师的完整履历、公开文章和培训现场
 

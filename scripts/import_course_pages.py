@@ -43,8 +43,9 @@ VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "met
 SKIP_TAGS = {"script", "style", "svg", "noscript", "template", "video", "audio", "picture", "img", "button", "iframe", "dialog"}
 # Wrappers that keep a phrase together on narrow screens: their pieces are one run of text. "stop-line" is one line
 # of a sentence the course site sets on a line of its own on a desktop (release 61, 2026-11-19); the lines are still
-# one sentence, so they join without a separator.
-PHRASE_CLASSES = {"phrases", "phrase-lock", "halt", "arw-tie", "arw-tie-after", "arw-tie-before", "stop-line"}
+# one sentence, so they join without a separator. "nowrap" is the membership site's name for the same kind of wrapper
+# (2026-12-04: its pricing heading wraps each half of 「你长见识，AI长本事。」 in one).
+PHRASE_CLASSES = {"phrases", "phrase-lock", "halt", "arw-tie", "arw-tie-after", "arw-tie-before", "stop-line", "nowrap"}
 # Placed between two separate labels the page sets side by side ("01" "AI Coding" "跨过动手的门槛").
 SEPARATOR = "\x00"
 CJK = "\u3000-\u303f\u4e00-\u9fff\uff00-\uffef"

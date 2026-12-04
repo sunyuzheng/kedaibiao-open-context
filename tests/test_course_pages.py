@@ -56,6 +56,13 @@ class CoursePageExtractionTests(unittest.TestCase):
         self.assertIn("一步一步，构建系统：有聪明的内核。", text)
         self.assertIn("天天写代码 · 决定水平的是架构。你当管理者。", text)
 
+    def test_the_membership_sites_phrase_wrapper_is_one_run_of_text(self):
+        html = """<html><body><section class="price"><h2>年费会员：<br><span class="nowrap">你长见识，</span><span class="nowrap">AI长本事。</span></h2>
+<p><b>包含</b><span>三门课</span></p></section></body></html>"""
+        text = pages.extract(html, {"key": "nowrap", "sections": ["section.price"]})
+        self.assertIn("你长见识，AI长本事。", text)
+        self.assertIn("包含 · 三门课", text)
+
     def test_a_changed_page_fails_instead_of_guessing(self):
         with self.assertRaisesRegex(ValueError, "matches 0 parts"):
             pages.extract(HTML, {**PAGE, "sections": ["#pricing"]})
