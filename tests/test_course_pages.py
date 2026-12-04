@@ -56,6 +56,19 @@ class CoursePageExtractionTests(unittest.TestCase):
         self.assertIn("一步一步，构建系统：有聪明的内核。", text)
         self.assertIn("天天写代码 · 决定水平的是架构。你当管理者。", text)
 
+    def test_a_listed_link_keeps_where_it_goes(self):
+        # The membership page tells a reader where the free community is only by a link (「先逛免费社区」). While
+        # links were kept as their words alone, no snapshot said where to join (2026-12-04).
+        html = """<html><body><section id="fit"><ul><li><strong>想先看看？</strong><span>免费进。<a class="text-link" href="https://example.org/community" target="_top">先逛免费社区</a></span></li></ul>
+<p>想系统学？<a href="https://example.org/course">了解课程</a></p></section></body></html>"""
+        page = {"key": "links", "sections": ["#fit"], "link_targets": ["https://example.org/community"]}
+        text = pages.extract(html, page)
+        self.assertIn("免费进。先逛免费社区（https://example.org/community）", text)
+        self.assertIn("想系统学？了解课程\n", text)
+        self.assertNotIn("example.org/course", text)
+        with self.assertRaisesRegex(ValueError, "no link to https://example.org/gone"):
+            pages.extract(html, {**page, "link_targets": ["https://example.org/gone"]})
+
     def test_the_membership_sites_phrase_wrapper_is_one_run_of_text(self):
         html = """<html><body><section class="price"><h2>年费会员：<br><span class="nowrap">你长见识，</span><span class="nowrap">AI长本事。</span></h2>
 <p><b>包含</b><span>三门课</span></p></section></body></html>"""

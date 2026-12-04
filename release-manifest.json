@@ -232,8 +232,8 @@
     },
     {
       "path": "catalog/course-pages.jsonl",
-      "bytes": 5367,
-      "sha256": "703453a8e331233f26297e53d5dc8bfd1c6b38e6ba64201811a90a380c53438f",
+      "bytes": 6039,
+      "sha256": "f29c4305b9d72075d8295229ed3ec563d6c8ea6677c6b656819c0485458dc3bb",
       "license": "CC0-1.0"
     },
     {
@@ -334,8 +334,8 @@
     },
     {
       "path": "config/course-pages-policy.json",
-      "bytes": 4222,
-      "sha256": "0bca0bc2e86fef25566d1d6ad3b0de9143af266e41366faa2118c14f699933be",
+      "bytes": 4531,
+      "sha256": "81e8b44532b6c517684b870d945325b75d17354dc8d2bb95383907c22efa8a3b",
       "license": "CC0-1.0"
     },
     {
@@ -4930,20 +4930,20 @@
     },
     {
       "path": "corpus/course-pages/ai-builders-2027-curriculum.md",
-      "bytes": 15876,
-      "sha256": "f8f9ebf0c4e49274d939ee5569bdfd445e9d70471863609186159b1a28a3fbec",
+      "bytes": 16202,
+      "sha256": "95f06be175ded470cff8888a1c554dd9a1572046efce1b905dc50354f28bce89",
       "license": "CC-BY-4.0"
     },
     {
       "path": "corpus/course-pages/ai-builders-2027.md",
-      "bytes": 18035,
-      "sha256": "e58529efe21ca7326a54861541edad5862ceb6a09e93dcebf23654b76e5ce78d",
+      "bytes": 18361,
+      "sha256": "98dcb3b60cc3bd271a9b670752d089c4da2d516847866530540a9039e78dcbe9",
       "license": "CC-BY-4.0"
     },
     {
       "path": "corpus/course-pages/stay-superlinear-membership.md",
-      "bytes": 20437,
-      "sha256": "a82208e552e497e38f996566215f47c8ddf5e74cbfed09c0122f27c98d89b6e2",
+      "bytes": 20857,
+      "sha256": "82ec112d72c5ccb0735fd3fde6364c6eb57354061ed0155fe4d48e9312f50c6e",
       "license": "CC-BY-4.0"
     },
     {
@@ -11488,8 +11488,8 @@
     },
     {
       "path": "scripts/import_course_pages.py",
-      "bytes": 16523,
-      "sha256": "ffae0767858189269cdd1db8f5b1079bc7d93c57ff32c180ed16ffb70a073adf",
+      "bytes": 17426,
+      "sha256": "5b2e38692a1147db8411a6c16c2597a0ef57099e643052c75b9792759b661d73",
       "license": "MIT"
     },
     {
@@ -11602,8 +11602,8 @@
     },
     {
       "path": "tests/test_course_pages.py",
-      "bytes": 6261,
-      "sha256": "afbdc2b609c4f6f34646ed40e36cb38ea527217df0754b7b4babd93673c2670c",
+      "bytes": 7385,
+      "sha256": "1df25704eee673e052ae75693115632a42302871fc95eb5a3c71737742f29e9a",
       "license": "MIT"
     },
     {

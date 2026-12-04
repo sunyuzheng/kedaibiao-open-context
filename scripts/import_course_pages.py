@@ -7,7 +7,9 @@ from: the AI-written context/superlinear-courses-map.md only guides reading, and
 line-ups. These pages are the canonical owner of those facts.
 
 config/course-pages-policy.json names each page, the sections taken and the parts left out (learner reviews and
-stories, textbook excerpts by other authors, video players), and pins the extracted text by hash. A page is a living
+stories, textbook excerpts by other authors, video players), and pins the extracted text by hash. A link is taken as
+its words; where the page says where to go only through a link ("先逛免费社区"), the policy lists that address under
+link_targets and the address is written in brackets after the link's words. A page is a living
 document: re-import it after each release of the site, review the diff, then pin it again:
 
     python3 scripts/import_course_pages.py --fetch                  # check: fails if a live page no longer matches
@@ -116,8 +118,11 @@ def select(node: Node, selector: str) -> list[Node]:
     return found
 
 
-def render(node: Node, drop: list[str], sections: tuple[str, ...] = ("h2",)) -> str:
+def render(node: Node, drop: list[str], sections: tuple[str, ...] = ("h2",), link_targets: tuple[str, ...] = ()) -> str:
     """Readable Markdown of a page part: headings, paragraphs, list items and table rows, in page order.
+
+    A link to one of link_targets is followed by that address in brackets: the page tells its reader where to go
+    by the link, and the words alone ("先逛免费社区") do not say where. Other links are written as their words.
 
     The headings named in sections (tags, or "summary" for a question in a list of questions) are written as ##:
     the parser starts a retrievable chunk at each ##, so a question and its answer stay one unit titled by the
@@ -141,7 +146,10 @@ def render(node: Node, drop: list[str], sections: tuple[str, ...] = ("h2",)) -> 
                     parts.append(SEPARATOR)
                 parts.append(text)
                 previous = child
-        return "".join(parts)
+        text = "".join(parts)
+        if n.tag == "a" and n.attrs.get("href") in link_targets and text.strip():
+            return f"{text.rstrip()}（{n.attrs['href']}）"
+        return text
 
     def skipped(n: Node) -> bool:
         return (n.tag in SKIP_TAGS or n.attrs.get("aria-hidden") == "true" or "hidden" in n.attrs
@@ -243,9 +251,12 @@ def extract(html: str, page: dict) -> str:
         nodes = select(tree.root, selector)
         if len(nodes) != 1:
             raise ValueError(f"{page['key']}: {selector} matches {len(nodes)} parts; the page changed, review the policy")
-        parts.append(render(nodes[0], page.get("drop", []), tuple(page.get("chunk_at", ["h2"]))))
+        parts.append(render(nodes[0], page.get("drop", []), tuple(page.get("chunk_at", ["h2"])), tuple(page.get("link_targets", []))))
     text = "\n".join(parts)
     text = EMAIL.sub(EMAIL_NOTE, text)
+    for target in page.get("link_targets", []):
+        if f"（{target}）" not in text:
+            raise ValueError(f"{page['key']}: no link to {target} in the sections taken; the page changed, review the policy")
     for phrase in page.get("must_contain", []):
         if phrase not in text:
             raise ValueError(f"{page['key']}: extracted text lacks {phrase!r}; review the policy")

@@ -23,12 +23,12 @@ inclusion_authorization: "maintainer-request-2026-11-18-course-pages"
 source_type: "course-page"
 source_url: "https://ai-builders.com/curriculum"
 source_family: "https://ai-builders.com/curriculum"
-source_context: "Official course or membership page as published on the snapshot date. Yuzheng counts its wording as his published text (2026-11-18); it is co-published with 鸭哥. Learners' words and other authors' excerpts are left out. A living page: the date is when this version was captured; prices and terms follow the live page."
-attribution_note: "超线性学院官方页面上的文字，由立正和鸭哥发布；立正确认这些文字算他发表的原文。文中的“我们”指两位老师。学员评价、学员故事、别人写的教材节选不收。课程、价格和权益会变：这是快照当天的页面，以原页面为准。"
+source_context: "Official course or membership page as published on the snapshot date. Yuzheng counts its wording as his published text (2026-11-18); it is co-published with 鸭哥. Learners' words and other authors' excerpts are left out. A link is kept as its words; where an address follows a link's words in brackets, it is where that link on the page goes. A living page: the date is when this version was captured; prices and terms follow the live page."
+attribution_note: "超线性学院官方页面上的文字，由立正和鸭哥发布；立正确认这些文字算他发表的原文。文中的“我们”指两位老师。学员评价、学员故事、别人写的教材节选不收。链接只收文字；个别链接后面括号里的网址，是页面上这个链接指向的地址。课程、价格和权益会变：这是快照当天的页面，以原页面为准。"
 ---
 
 <!-- provenance:start -->
-> Attribution / 归属：超线性学院官方页面上的文字，由立正和鸭哥发布；立正确认这些文字算他发表的原文。文中的“我们”指两位老师。学员评价、学员故事、别人写的教材节选不收。课程、价格和权益会变：这是快照当天的页面，以原页面为准。
+> Attribution / 归属：超线性学院官方页面上的文字，由立正和鸭哥发布；立正确认这些文字算他发表的原文。文中的“我们”指两位老师。学员评价、学员故事、别人写的教材节选不收。链接只收文字；个别链接后面括号里的网址，是页面上这个链接指向的地址。课程、价格和权益会变：这是快照当天的页面，以原页面为准。
 <!-- provenance:end -->
 
 # AI Builders 2027三门课的细节：每门课练什么、学完能做到什么、全部课目

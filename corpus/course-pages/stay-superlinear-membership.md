@@ -23,12 +23,12 @@ inclusion_authorization: "maintainer-request-2026-11-18-course-pages"
 source_type: "course-page"
 source_url: "https://stay.superlinear.academy/"
 source_family: "https://stay.superlinear.academy/"
-source_context: "Official course or membership page as published on the snapshot date. Yuzheng counts its wording as his published text (2026-11-18); it is co-published with 鸭哥. Learners' words and other authors' excerpts are left out. A living page: the date is when this version was captured; prices and terms follow the live page."
-attribution_note: "超线性学院官方页面上的文字，由立正和鸭哥发布；立正确认这些文字算他发表的原文。文中的“我们”指两位老师。学员评价、学员故事、别人写的教材节选不收。课程、价格和权益会变：这是快照当天的页面，以原页面为准。"
+source_context: "Official course or membership page as published on the snapshot date. Yuzheng counts its wording as his published text (2026-11-18); it is co-published with 鸭哥. Learners' words and other authors' excerpts are left out. A link is kept as its words; where an address follows a link's words in brackets, it is where that link on the page goes. A living page: the date is when this version was captured; prices and terms follow the live page."
+attribution_note: "超线性学院官方页面上的文字，由立正和鸭哥发布；立正确认这些文字算他发表的原文。文中的“我们”指两位老师。学员评价、学员故事、别人写的教材节选不收。链接只收文字；个别链接后面括号里的网址，是页面上这个链接指向的地址。课程、价格和权益会变：这是快照当天的页面，以原页面为准。"
 ---
 
 <!-- provenance:start -->
-> Attribution / 归属：超线性学院官方页面上的文字，由立正和鸭哥发布；立正确认这些文字算他发表的原文。文中的“我们”指两位老师。学员评价、学员故事、别人写的教材节选不收。课程、价格和权益会变：这是快照当天的页面，以原页面为准。
+> Attribution / 归属：超线性学院官方页面上的文字，由立正和鸭哥发布；立正确认这些文字算他发表的原文。文中的“我们”指两位老师。学员评价、学员故事、别人写的教材节选不收。链接只收文字；个别链接后面括号里的网址，是页面上这个链接指向的地址。课程、价格和权益会变：这是快照当天的页面，以原页面为准。
 <!-- provenance:end -->
 
 # 超线性学院年费会员页：会员这一年有什么、两位联合创始人、价格、适合谁
@@ -371,7 +371,7 @@ $299
 
 免费社区、课程和会员，怎么选？
 
-- 想先看看？ · 免费社区：3万多人在这里认真用AI做事，免费进。先逛免费社区
+- 想先看看？ · 免费社区：3万多人在这里认真用AI做事，免费进。先逛免费社区（https://www.superlinear.academy/community）
 
 - 想系统学会？ · AI Builders 2027：三门课一次买、终身有，含12个月会员。了解课程
 
@@ -393,7 +393,7 @@ $299
 
 - 项目点评在社区公开进行，不包含私人陪跑或一对一咨询。
 
-想先认识这里的人和内容？先逛免费社区
+想先认识这里的人和内容？先逛免费社区（https://www.superlinear.academy/community）
 
 ## 你可能还想知道
 
