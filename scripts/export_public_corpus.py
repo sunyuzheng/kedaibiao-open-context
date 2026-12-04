@@ -27,6 +27,15 @@ ROOT = Path(__file__).resolve().parents[1]
 YUZHENG_NAME = "YZ｜立正"
 EMAIL = re.compile(r"\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b", re.IGNORECASE)
 MAINLAND_PHONE = re.compile(r"(?<!\d)1[3-9]\d{9}(?!\d)")
+# A WeChat id written after the word: 微信Yennefer_03, 微信：samzeng1124, WeChat ID: abc_123. Written
+# straight after the word with no colon, the id must hold a digit, an underscore or a hyphen, so that
+# 微信Pay and "WeChat message" stay as they are.
+WECHAT_ID = re.compile(
+    r"(?<![A-Za-z0-9])(?:微信号?|wechat(?:[ \t]*id)?|weixin|vx)[ \t]*"
+    r"(?:(?:是|为|[:：])[ \t]*|(?=[-_A-Za-z]*[0-9_-]))"
+    r"[A-Za-z][-_A-Za-z0-9]{5,19}(?![-_A-Za-z0-9])",
+    re.IGNORECASE,
+)
 MACOS_ABSOLUTE_PATH = re.compile(r"/Users/[A-Za-z0-9._-]+/[^\s<>()\[\]{}\"']+")
 WINDOWS_ABSOLUTE_PATH = re.compile(
     r"[A-Za-z]:\\Users\\[^\\\s]+\\[^\s<>()\[\]{}\"']+",
@@ -278,6 +287,7 @@ def sanitize_first_party_text(value: str, *, comment: bool = False) -> str:
     """Remove contact data; comments also drop member handles and external deep links."""
     value = EMAIL.sub("[邮箱已省略；请查看原帖]", value)
     value = MAINLAND_PHONE.sub("[手机号已省略；请查看原帖]", value)
+    value = WECHAT_ID.sub("[微信号已省略；请查看原帖]", value)
     value = MACOS_ABSOLUTE_PATH.sub("[本地路径已省略]", value)
     value = WINDOWS_ABSOLUTE_PATH.sub("[本地路径已省略]", value)
     if comment:

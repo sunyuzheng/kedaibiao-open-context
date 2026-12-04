@@ -3088,8 +3088,8 @@
     },
     {
       "path": "corpus/community-posts/20240825-logo-14240000.md",
-      "bytes": 8296,
-      "sha256": "92246f1f54eac983dc302dadb31b6614eee3e6686f092a1a22b4610bdf5714e6",
+      "bytes": 8314,
+      "sha256": "2beb299f60a8d30a9bcfe6bb19cfd8f0d66154ec67be345001d0836558474c32",
       "license": "CC-BY-4.0"
     },
     {
@@ -3604,8 +3604,8 @@
     },
     {
       "path": "corpus/community-posts/20251216-affiliate-27845795.md",
-      "bytes": 6693,
-      "sha256": "c91939175ce8cf16876e165898793ff900927efd4ca97b24c986bc30a4276603",
+      "bytes": 6714,
+      "sha256": "a4cf8ace9ff70e77f36d18520a04510298cd7e876b7db786174b486a67aca757",
       "license": "CC-BY-4.0"
     },
     {
@@ -3676,8 +3676,8 @@
     },
     {
       "path": "corpus/community-posts/20260214-podcast-29680527.md",
-      "bytes": 6631,
-      "sha256": "e08db2d006c4a8959ca789d548cbd2022ec720d876716571702b36ba2485eb0a",
+      "bytes": 6649,
+      "sha256": "298034a1a71dd5e1d20cc5956d251828ee0f76c822194935ecbefe7a8b31c277",
       "license": "CC-BY-4.0"
     },
     {
@@ -4402,8 +4402,8 @@
     },
     {
       "path": "corpus/community-posts/20260910-aie-shanghai-2026-36240239.md",
-      "bytes": 10429,
-      "sha256": "59179615c23d33abcec98ddec8ea38509de6bb2a288a0f7cb4c83c673218a07a",
+      "bytes": 10451,
+      "sha256": "cddfc8a4d32a665e3555cc06aeeb1317d4d993ab0f15374bc9820b9d243e5962",
       "license": "CC-BY-4.0"
     },
     {
@@ -11464,8 +11464,8 @@
     },
     {
       "path": "scripts/export_public_corpus.py",
-      "bytes": 56622,
-      "sha256": "68d1b3fb3b4c32c7397b06098afe36dfb2ef6bcac58236bc7b8662e2686fbc03",
+      "bytes": 57188,
+      "sha256": "8066770669b483e51f63fae23b53a8be768639d0b975302228797a99b27a5cec",
       "license": "MIT"
     },
     {
@@ -11632,8 +11632,8 @@
     },
     {
       "path": "tests/test_export.py",
-      "bytes": 14792,
-      "sha256": "6675d3ed9bdc7661f7ae70d4b05c6d7f8e6b7faf1e5d4c5c834f37b8d4ed1a7c",
+      "bytes": 16228,
+      "sha256": "281d159286e8eec5f0580d62bed2604bf005fb9702e1c95cd3ee6913b347a694",
       "license": "MIT"
     },
     {

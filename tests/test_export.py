@@ -141,6 +141,24 @@ class ExportTests(unittest.TestCase):
         self.assertEqual(result, "[社区成员] 这是正文。")
         self.assertNotIn("Sample", result)
 
+    def test_first_party_sanitizer_removes_wechat_ids(self):
+        # Four published posts carried another person's WeChat id after e-mail addresses and phone
+        # numbers had been removed from them (found 2026-12-04).
+        for source in ("负责人 [社区成员] ，微信Yennefer_03", "我的联系方式：微信：samzeng1124", "先联系**姜喵，微信FM13870617**",
+                       "微信号 abc_def9", "WeChat ID: some-one_1", "加我vx：abcdefg"):
+            result = MODULE.sanitize_first_party_text(source)
+            self.assertIn("[微信号已省略；请查看原帖]", result, source)
+            self.assertIsNone(MODULE.WECHAT_ID.search(result), source)
+        for source in ("微信／支付宝走国内专属链接", "微信Pay和支付宝都可以", "send a WeChat message", "WeChat conversation exports",
+                       "微信群里的讨论", "https://assets-v2.circle.so/hw7vntxz3ruwjvxabhj4dkbe518z", "微信公众号课代表立正"):
+            self.assertEqual(MODULE.sanitize_first_party_text(source), source)
+
+    def test_no_published_text_carries_a_wechat_id(self):
+        root = Path(__file__).resolve().parents[1] / "corpus"
+        found = [str(path.relative_to(root)) for path in sorted(root.rglob("*"))
+                 if path.suffix in {".md", ".json", ".jsonl"} and MODULE.WECHAT_ID.search(path.read_text(encoding="utf-8"))]
+        self.assertEqual(found, [])
+
     def test_first_party_sanitizer_removes_local_paths(self):
         source = "本地文件在 /Users/example/private/project/notes.md 和 C:\\Users\\example\\secret.txt"
         result = MODULE.sanitize_first_party_text(source)
