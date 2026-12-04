@@ -377,7 +377,7 @@
     {
       "path": "config/public-dialogue-policy.json",
       "bytes": 6812796,
-      "sha256": "7e30c6af4134fef1aa3b526c9bab368b5a5bd755fe65e6c5435e891afabae973",
+      "sha256": "2343e58e33739e16914574bcce1d348168b4f7f9d32db9e1d3932ed4c4ca9dd2",
       "license": "CC0-1.0"
     },
     {
@@ -5644,8 +5644,8 @@
     },
     {
       "path": "corpus/dialogues/youtube-BRr5G2zNJGY.json",
-      "bytes": 443182,
-      "sha256": "584d63e29cc7b55b24048c4ac865eded049d1f1e9be736e812bc217d97f76797",
+      "bytes": 443187,
+      "sha256": "5871c13b7efee51bdf55351b0ae1a7e9e50367a92b4e9d9d6c7e62385cc06711",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -5812,8 +5812,8 @@
     },
     {
       "path": "corpus/dialogues/youtube-F5-isewu-ww.json",
-      "bytes": 220694,
-      "sha256": "4406ceeebe80b7ffdbb2a07a1840ac1f957047c4ec4574725c9e7dcdb334fd78",
+      "bytes": 220699,
+      "sha256": "f6dd6d0dc36d2add15efcfa149e92172a8b445c2ded4437edc440d2aee41914d",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -6106,8 +6106,8 @@
     },
     {
       "path": "corpus/dialogues/youtube-LZlbXApG60E.json",
-      "bytes": 700809,
-      "sha256": "c5cab254aa46688f88e6cf893a07998ae6303ba447963e3365197007651f4a87",
+      "bytes": 700788,
+      "sha256": "b023f8d5b065760f5e3249e41f4830d77cb9bc429a6212c62a851b45ab29bdef",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -7042,8 +7042,8 @@
     },
     {
       "path": "corpus/dialogues/youtube-gsK1UTt0Qiw.json",
-      "bytes": 432460,
-      "sha256": "cb23b513030461fb6fdee5d72ff95242e15f8db1367e62c2fe5327bfdaccdcc4",
+      "bytes": 432438,
+      "sha256": "9f614f31e9d9f3452604dfa091c667c04ac2c320762736c75c568239d9ffccc3",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -7174,8 +7174,8 @@
     },
     {
       "path": "corpus/dialogues/youtube-knTP07tE89Y.json",
-      "bytes": 343583,
-      "sha256": "90fc2ffd41414313645760d0a2395e01213e454cd0c597b37502f2b0bc250ac0",
+      "bytes": 343589,
+      "sha256": "088cd5ec9ba962ebb864af3b2f636964dd02f79e3f4497a57e9b3d5580891e1d",
       "license": "LicenseRef-Lizheng-Reference-Use-1.0"
     },
     {
@@ -11374,8 +11374,8 @@
     },
     {
       "path": "index/dialogues.md",
-      "bytes": 146533,
-      "sha256": "6e68a242dac9238f1507d44dddd34d76feb0aed94e7d2095aabc49fce9063e8f",
+      "bytes": 146502,
+      "sha256": "d43b47aa86ccd4bf98e873790be54d745623b7150d344ad5fe9f893d0183f22c",
       "license": "CC0-1.0"
     },
     {
