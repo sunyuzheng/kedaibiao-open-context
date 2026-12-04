@@ -27,13 +27,21 @@ ROOT = Path(__file__).resolve().parents[1]
 YUZHENG_NAME = "YZ｜立正"
 EMAIL = re.compile(r"\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b", re.IGNORECASE)
 MAINLAND_PHONE = re.compile(r"(?<!\d)1[3-9]\d{9}(?!\d)")
-# A WeChat id written after the word: 微信Yennefer_03, 微信：samzeng1124, WeChat ID: abc_123. Written
+# A WeChat id written after the word: 微信Sample_03, 微信：sample1124, WeChat ID: abc_123. Written
 # straight after the word with no colon, the id must hold a digit, an underscore or a hyphen, so that
-# 微信Pay and "WeChat message" stay as they are.
+# 微信Pay and "WeChat message" stay as they are. Two more ways of writing one were found in published
+# posts on 2026-12-04: in brackets after the word, 微信（SampleName）, where letters alone are an id
+# unless they spell the word itself, 微信（WeChat）; and after a contact verb and a name,
+# 微信联系某老师：AB12345678, where the id must again hold a digit, an underscore or a hyphen.
+_WECHAT_WORD = r"(?<![A-Za-z0-9])(?:微信号?|wechat(?:[ \t]*id)?|weixin|vx)"
+_WECHAT_TOKEN = r"[A-Za-z][-_A-Za-z0-9]{5,19}(?![-_A-Za-z0-9])"
+_WECHAT_MARKED = r"(?=[-_A-Za-z]*[0-9_-])"
 WECHAT_ID = re.compile(
-    r"(?<![A-Za-z0-9])(?:微信号?|wechat(?:[ \t]*id)?|weixin|vx)[ \t]*"
-    r"(?:(?:是|为|[:：])[ \t]*|(?=[-_A-Za-z]*[0-9_-]))"
-    r"[A-Za-z][-_A-Za-z0-9]{5,19}(?![-_A-Za-z0-9])",
+    _WECHAT_WORD + r"(?:"
+    r"[ \t]*(?:(?:是|为|[:：])[ \t]*|" + _WECHAT_MARKED + r")" + _WECHAT_TOKEN +
+    r"|[ \t]*[（(][ \t]*(?!(?:wechat|weixin)(?![A-Za-z]))" + _WECHAT_TOKEN + r"[ \t]*[）)]"
+    r"|[ \t]*(?:联系|添加|加|找|搜索|搜)[^\n:：，。,.;；!！?？（）()\[\]]{0,10}[:：][ \t]*" + _WECHAT_MARKED + _WECHAT_TOKEN +
+    r")",
     re.IGNORECASE,
 )
 MACOS_ABSOLUTE_PATH = re.compile(r"/Users/[A-Za-z0-9._-]+/[^\s<>()\[\]{}\"']+")

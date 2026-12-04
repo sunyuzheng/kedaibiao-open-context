@@ -143,14 +143,19 @@ class ExportTests(unittest.TestCase):
 
     def test_first_party_sanitizer_removes_wechat_ids(self):
         # Four published posts carried another person's WeChat id after e-mail addresses and phone
-        # numbers had been removed from them (found 2026-12-04).
-        for source in ("负责人 [社区成员] ，微信Yennefer_03", "我的联系方式：微信：samzeng1124", "先联系**姜喵，微信FM13870617**",
-                       "微信号 abc_def9", "WeChat ID: some-one_1", "加我vx：abcdefg"):
+        # numbers had been removed from them (found 2026-12-04). The ids below are made up: the first
+        # version of this test spelled out the real ones, which put them back in the repository.
+        for source in ("负责人 [社区成员] ，微信Sample_03", "我的联系方式：微信：sample1124", "先联系**某某，微信AB12345678**",
+                       "微信号 abc_def9", "WeChat ID: some-one_1", "加我vx：abcdefg",
+                       # Two more ways of writing one, found in two published posts the same day.
+                       "加 [社区成员] 微信（SampleName），并转给他100RMB", "可以微信联系某老师：AB12345678", "wechat (some_one1)"):
             result = MODULE.sanitize_first_party_text(source)
             self.assertIn("[微信号已省略；请查看原帖]", result, source)
             self.assertIsNone(MODULE.WECHAT_ID.search(result), source)
         for source in ("微信／支付宝走国内专属链接", "微信Pay和支付宝都可以", "send a WeChat message", "WeChat conversation exports",
-                       "微信群里的讨论", "https://assets-v2.circle.so/hw7vntxz3ruwjvxabhj4dkbe518z", "微信公众号课代表立正"):
+                       "微信群里的讨论", "https://assets-v2.circle.so/hw7vntxz3ruwjvxabhj4dkbe518z", "微信公众号课代表立正",
+                       "微信（WeChat）是腾讯的产品", "微信公众号：kedaibiao2020", "微信里商量：Notion2026这个方案",
+                       "微信支付的文档见：docs-v3_api", "微信联系他：晚上再说"):
             self.assertEqual(MODULE.sanitize_first_party_text(source), source)
 
     def test_no_published_text_carries_a_wechat_id(self):

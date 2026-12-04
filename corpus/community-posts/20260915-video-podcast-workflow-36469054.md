@@ -332,4 +332,4 @@ OBS是一款装在电脑上的软件，也可以用来录制和直播。
 
 ## 串台邀请
 
-另外，我最近打算多跟播客同行们串串台，如果感兴趣的话，这里是我的合作页面，可以看到我的选题和合作方式：[https://www.lizheng.ai/zh/collab/creators](https://www.lizheng.ai/zh/collab/creators) ； 感兴趣的话，可以微信联系喵老师：FM13870617
+另外，我最近打算多跟播客同行们串串台，如果感兴趣的话，这里是我的合作页面，可以看到我的选题和合作方式：[https://www.lizheng.ai/zh/collab/creators](https://www.lizheng.ai/zh/collab/creators) ； 感兴趣的话，可以[微信号已省略；请查看原帖]
