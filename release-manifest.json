@@ -268,8 +268,8 @@
     },
     {
       "path": "catalog/guest-names.json",
-      "bytes": 85733,
-      "sha256": "9e9bf449d184900a8350dfafa95d5e897de6ce935b3427dfa17ebe15bc803195",
+      "bytes": 85814,
+      "sha256": "0e93a2d85ef315ea72d22141a6121e98737a8744338cc924f331b8c2adeec1d1",
       "license": "CC0-1.0"
     },
     {
@@ -400,8 +400,8 @@
     },
     {
       "path": "config/speaker-names.json",
-      "bytes": 402,
-      "sha256": "a1435e76261fb86e03c149e50c685d8509761ec9549afad21b1aad88a414e1a4",
+      "bytes": 415,
+      "sha256": "a7fb54f8cc37d34b6d1d5e6fa2358076ca189fc3cf7a7f8c9081acd3e3e42b60",
       "license": "CC0-1.0"
     },
     {
@@ -11332,8 +11332,8 @@
     },
     {
       "path": "docs/source-model.md",
-      "bytes": 9399,
-      "sha256": "0a38fb58091921580d8fea998f5abc7b1b43949a04ee2fa615bddaa47b54fe3f",
+      "bytes": 9546,
+      "sha256": "2c320be1bc3ef3ae32cd12d2f5a7434abaf28b055e11cacd3fc901e0285a1cb8",
       "license": "MIT"
     },
     {
@@ -11608,8 +11608,8 @@
     },
     {
       "path": "tests/test_derive_catalogs.py",
-      "bytes": 11434,
-      "sha256": "0ff0c2a3d626fff7f094c912ee01571e7659d75e3e0da3679d8cd38cd1265de7",
+      "bytes": 12220,
+      "sha256": "a9dee4adb907852c09f864ef6f6fc959308d9827f77b7283f38df48c08822b23",
       "license": "MIT"
     },
     {

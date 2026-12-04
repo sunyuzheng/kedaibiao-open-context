@@ -171,6 +171,16 @@ class RepositoryTests(unittest.TestCase):
         derive.validate(errors, ROOT)
         self.assertEqual(errors, [])
 
+    def test_the_host_is_named_by_the_nickname_alone(self):
+        # His audience writes 「课代表」 on its own far more than 「课代表立正」: 49 questions against 5 of the
+        # 1,444 public ones on 2026-12-04. While only the long form was his name, the answer service
+        # read 课代表 as a topic and ranked whatever carried it in a title, mostly podcasts that had
+        # him as a guest, ahead of what he wrote or said on the question itself.
+        names = json.loads((ROOT / derive.SPEAKERS).read_text(encoding="utf-8"))["speakers"][0]["names"]
+        self.assertIn("课代表", names)
+        table = json.loads((ROOT / derive.NAMES).read_text(encoding="utf-8"))
+        self.assertIn("课代表", [row["key"] for row in table["speakers"][0]["names"]])
+
     def test_write_is_idempotent(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
