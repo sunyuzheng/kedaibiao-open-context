@@ -532,6 +532,47 @@ def appearance_transcript_bindings(appearances: list[dict]) -> dict[str, dict]:
     return bindings
 
 
+RULE_LINE = re.compile(r"[─━—–=_*-]{8,}")
+LINK = re.compile(r"(?:https?://|www\.)\S+")
+
+
+def programme_notes(catalog: dict) -> dict[str, str]:
+    """What each programme's published description says about that programme, for discovery.
+
+    A description also carries what the channel puts under every video: the block it once
+    generated from this catalog (嘉宾 / Guest：… between two rules), and invitations to its
+    membership, courses and community. None of that describes the programme, and matched as
+    programme notes it would make every passage of the programme answer to those words. A line
+    is the channel's when three or more programmes carry it and no guest is in all of them; a
+    series with one guest keeps the lines its parts share. Links locate, they do not describe.
+    """
+    guests: dict[str, set] = {}
+    for row in catalog["appearances"]:
+        guests.setdefault(row["source_id"], set()).add(row["entity_id"])
+    own: dict[str, list[str]] = {}
+    carriers: dict[str, list[str]] = {}
+    for source in catalog["sources"]:
+        lines = [line.strip() for line in source.get("description", "").splitlines()]
+        rules = [index for index, line in enumerate(lines) if RULE_LINE.fullmatch(line)]
+        for start, end in zip(rules, rules[1:]):
+            if any(line.startswith("嘉宾 / Guest") for line in lines[start + 1:end]):
+                lines = lines[:start] + lines[end + 1:]
+                break
+        own[source["source_id"]] = lines = [line for line in lines if line]
+        for line in set(lines):
+            carriers.setdefault(line, []).append(source["source_id"])
+
+    def channel_line(line: str) -> bool:
+        programmes = carriers[line]
+        return len(programmes) >= 3 and not set.intersection(*(guests.get(p, set()) for p in programmes))
+
+    notes = {}
+    for source_id, lines in own.items():
+        kept = (" ".join(LINK.sub(" ", line).split()) for line in lines if not channel_line(line))
+        notes[source_id] = "\n".join(line for line in kept if line)[:2000]
+    return notes
+
+
 def apply_guest_catalog(documents: list[Document]) -> list[Document]:
     """Join participants and edition families without changing version provenance."""
     path = ROOT / "catalog/guests.json"
@@ -545,10 +586,10 @@ def apply_guest_catalog(documents: list[Document]) -> list[Document]:
         rows = participants.setdefault(row["source_id"], [])
         if row["entity_id"] not in rows:
             rows.append(row["entity_id"])
+    notes = programme_notes(catalog)
     for doc in documents:
         source = doc.source_id if doc.source_id in sources else by_url.get(doc.source_family)
-        description = sources.get(source, {}).get("description", "")
-        doc.programme_description = description[:2000]
+        doc.programme_description = notes.get(source, "")
         ids = participants.get(source, [])
         if not ids:
             continue

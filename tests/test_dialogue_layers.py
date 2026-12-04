@@ -121,6 +121,30 @@ speaker_classification: "mixed-or-unresolved"
         self.assertIn("Synthetic programme topic", docs[0].programme_description)
         self.assertNotIn("Synthetic programme topic", docs[0].text)
 
+    def test_programme_notes_keep_what_the_description_says_about_the_programme(self):
+        rule = "─" * 36
+        invite = "加入会员：三美元一个月"
+        block = f"{rule}\n嘉宾 / Guest：甲\n总监 @ 公司\n更多嘉宾访谈：https://example.com/guests\n{rule}"
+        def source(name, text):
+            return {"source_id": "youtube-" + name, "description": text}
+        def appearance(name, guest):
+            return {"source_id": "youtube-" + name, "entity_id": guest}
+        catalog = {"entities": [], "sources": [
+            source("a1", f"甲谈定价 https://youtu.be/a1\n完整版：https://youtu.be/full\n系列说明\n{invite}\n\n{block}"),
+            source("a2", f"甲谈增长\n系列说明\n{invite}"), source("a3", "甲谈招聘\n系列说明"),
+            source("b1", f"乙谈写作\n{invite}"), source("c1", block), source("d1", "")],
+            "appearances": [appearance("a1", "guest-a"), appearance("a2", "guest-a"), appearance("a3", "guest-a"),
+                            appearance("b1", "guest-b"), appearance("c1", "guest-c")]}
+        notes = search.programme_notes(catalog)
+        # The catalog block, the invitation three guests' programmes share and the links are the
+        # channel's; the line a one-guest series repeats is that series' own.
+        self.assertEqual(notes["youtube-a1"], "甲谈定价\n完整版：\n系列说明")
+        self.assertEqual(notes["youtube-a2"], "甲谈增长\n系列说明")
+        self.assertEqual(notes["youtube-b1"], "乙谈写作")
+        self.assertEqual((notes["youtube-c1"], notes["youtube-d1"]), ("", ""))
+        self.assertLessEqual(len(search.programme_notes({"entities": [], "appearances": [],
+                                                         "sources": [source("e1", "长" * 5000)]})["youtube-e1"]), 2000)
+
     def test_contiguous_windows_never_cross_a_source_time_reset(self):
         path, data = self.structured()
         for unit, start in zip(data["units"], (10,20,1)):
