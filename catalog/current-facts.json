@@ -500,6 +500,64 @@
         "quote": "原来的选修课Agentic AI不再更新，同样的内容AI Builders模块6讲得更深；老版课程购买后仍可回看。",
         "url": "https://ai-builders.com/"
       }
+    },
+    {
+      "id": "free-community-entry",
+      "subject": "超线性学院免费社区",
+      "aliases": [
+        "免费社区",
+        "课代表社区",
+        "课代表的社区",
+        "课代表社群",
+        "课代表的社群",
+        "立正的社区",
+        "立正社区",
+        "超线性学院社区",
+        "超线性学院的社区",
+        "超线性社区"
+      ],
+      "facet": "entry",
+      "scope": "current",
+      "match_terms": [
+        "怎么加入",
+        "如何加入",
+        "怎样加入",
+        "在哪加入",
+        "哪里加入",
+        "怎么注册",
+        "如何注册",
+        "怎样注册",
+        "在哪注册",
+        "哪里注册",
+        "怎么进",
+        "如何进入",
+        "怎样进入",
+        "网址",
+        "入口",
+        "要钱",
+        "收费",
+        "花钱",
+        "多少钱",
+        "免费吗",
+        "是免费",
+        "免费的",
+        "付费吗",
+        "要付费",
+        "门槛",
+        "限时",
+        "还能注册",
+        "还能加入",
+        "邀请码",
+        "美元",
+        "开放"
+      ],
+      "value": "想先看看？ · 免费社区：3万多人在这里认真用AI做事，免费进。先逛免费社区（https://www.superlinear.academy/community）",
+      "as_of": "2026-12-04",
+      "source": {
+        "path": "corpus/course-pages/stay-superlinear-membership.md",
+        "quote": "想先看看？ · 免费社区：3万多人在这里认真用AI做事，免费进。先逛免费社区（https://www.superlinear.academy/community）",
+        "url": "https://stay.superlinear.academy/"
+      }
     }
   ]
 }

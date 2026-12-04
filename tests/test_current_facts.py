@@ -21,6 +21,25 @@ class CurrentFactTests(unittest.TestCase):
             self.assertTrue(any(doc.source_url == ref["url"] and ref["quote"] in doc.text for doc in docs), fact["id"])
         facts.sync(ROOT)
 
+    def test_the_free_community_entry_carries_the_address_the_page_links_to(self):
+        # The answer service matches a question to a subject's facts by kind. Under "access" this line made
+        # 「怎么加入 Stay Superlinear」 a fact the catalogue should hold about Stay and does not, and the reader
+        # was told the first-party material was insufficient (measured 2026-12-04). Its own kind avoids that.
+        rows = {row["id"]: row for row in json.loads(facts.outputs(ROOT)[facts.FACTS_PATH])["facts"]}
+        entry = rows["free-community-entry"]
+        self.assertEqual(entry["facet"], "entry")
+        self.assertEqual([row["id"] for row in rows.values() if row["facet"] == "entry"], ["free-community-entry"])
+        policy = json.loads((ROOT / "config/course-pages-policy.json").read_text(encoding="utf-8"))
+        page = next(page for page in policy["pages"] if entry["source"]["path"].endswith(page["key"] + ".md"))
+        self.assertTrue(any(f"（{target}）" in entry["value"] for target in page["link_targets"]))
+        # A bare 加入 or 社区 would answer 加入课代表社区有什么好处 or 怎么加入付费社区 with this one line.
+        self.assertFalse({"加入", "注册", "在哪", "链接", "地址"} & set(entry["match_terms"]))
+        self.assertNotIn("社区", entry["aliases"])
+        # 超线性学院 names the whole school, courses included: as a name of this fact it answered
+        # 「超线性学院的课程怎么加入」 with the free community's line alone (measured 2026-12-04).
+        self.assertNotIn("超线性学院", entry["aliases"])
+        self.assertIn("超线性学院社区", entry["aliases"])
+
     def test_product_value_tracks_owner_window_not_earlier_update(self):
         source = "## 更新记录\n课程需要90小时。\n## 学习投入\n课程需要12小时。实践为主。"
         fetch = lambda text: facts.course_value(text, "学习投入", "课程需要", "sentence")
